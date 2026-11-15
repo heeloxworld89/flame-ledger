@@ -1,0 +1,10 @@
+[project]
+name = "flame-in-freefall-pipeline"
+version = "0.1.0"
+description = "Offline data pipeline: PSI combustion investigations -> schema-valid static JSON"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["pipeline/tests"]
+norecursedirs = ["legacy codebase", "legacy research", "node_modules", "app", "docs", "data", ".git", ".claude"]
+addopts = "-ra"

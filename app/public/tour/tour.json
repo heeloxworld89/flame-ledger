@@ -1,0 +1,758 @@
+{
+ "version": 1,
+ "duration": 28.147,
+ "voice": {
+  "id": "JBFqnCBsd6RMkjVDRZzb",
+  "name": "George (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "speed": 1.05
+  },
+  "takes": [
+   "5da86d63b9310ad7",
+   "ebc6124a1b514f71",
+   "8188517b87c3f769",
+   "b9b81d0754ae5e84",
+   "0ad9cd3497bc948e",
+   "a9e66138754b012f",
+   "a10b1352cdde0719"
+  ],
+  "file": "voice.mp3"
+ },
+ "numbers": {
+  "o2_floor_pct": 30,
+  "n_cards": 24,
+  "flex2": {
+   "acronym": "FLEX-2",
+   "iss": 4,
+   "lunar": 2
+  },
+  "cf_hi": "1.96",
+  "cf_lo": "0.95",
+  "cf_printed": "1.9",
+  "ub_hi": 35,
+  "ub_lo": 17,
+  "blind": 99,
+  "n": 110,
+  "blind_ci": [
+   83,
+   94
+  ],
+  "run": "O4",
+  "tm_table": "A.5",
+  "lunar": {
+   "id": "PSI-25",
+   "preset": 34,
+   "hi": 22.2,
+   "lo": 13.6,
+   "gap": 11.8
+  }
+ },
+ "tags": {
+  "air": "Thinner air, bigger oxygen share",
+  "why": "More oxygen share, more flammable",
+  "who": "Summarize, rank, interpret: for habitat engineers",
+  "gap": "Ranked first: 22% vs 34%, by volume",
+  "cached": "Cached answer, every quote checked",
+  "refusal": "This air, Moon gravity: not in sources"
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "cue": "title",
+   "start": 0.15,
+   "end": 3.188,
+   "words": [
+    {
+     "say": "Moon-base",
+     "start": 0.15,
+     "end": 0.73
+    },
+    {
+     "say": "air:",
+     "start": 0.777,
+     "end": 1.125
+    },
+    {
+     "say": "likely",
+     "start": 1.22,
+     "end": 1.568
+    },
+    {
+     "say": "thinner,",
+     "start": 1.626,
+     "end": 1.916
+    },
+    {
+     "say": "but",
+     "start": 1.939,
+     "end": 2.056
+    },
+    {
+     "say": "more",
+     "start": 2.102,
+     "end": 2.288
+    },
+    {
+     "say": "of",
+     "start": 2.323,
+     "end": 2.369
+    },
+    {
+     "say": "it",
+     "start": 2.427,
+     "end": 2.508
+    },
+    {
+     "say": "oxygen.",
+     "start": 2.555,
+     "end": 3.188
+    }
+   ],
+   "show": [
+    {
+     "text": "Moon-base",
+     "from": 0,
+     "to": 0
+    },
+    {
+     "text": "air:",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "text": "likely",
+     "from": 2,
+     "to": 2
+    },
+    {
+     "text": "thinner,",
+     "from": 3,
+     "to": 3
+    },
+    {
+     "text": "but",
+     "from": 4,
+     "to": 4
+    },
+    {
+     "text": "more",
+     "from": 5,
+     "to": 5
+    },
+    {
+     "text": "of",
+     "from": 6,
+     "to": 6
+    },
+    {
+     "text": "it",
+     "from": 7,
+     "to": 7
+    },
+    {
+     "text": "oxygen.",
+     "from": 8,
+     "to": 8
+    }
+   ],
+   "sayText": "Moon-base air: likely thinner, but more of it oxygen.",
+   "showText": "Moon-base air: likely thinner, but more of it oxygen."
+  },
+  {
+   "id": "L2",
+   "cue": "why",
+   "start": 3.365,
+   "end": 5.685,
+   "words": [
+    {
+     "say": "That",
+     "start": 3.365,
+     "end": 3.62
+    },
+    {
+     "say": "makes",
+     "start": 3.678,
+     "end": 3.911
+    },
+    {
+     "say": "materials",
+     "start": 3.957,
+     "end": 4.514
+    },
+    {
+     "say": "much",
+     "start": 4.584,
+     "end": 4.77
+    },
+    {
+     "say": "more",
+     "start": 4.816,
+     "end": 4.979
+    },
+    {
+     "say": "flammable.",
+     "start": 5.025,
+     "end": 5.685
+    }
+   ],
+   "show": [
+    {
+     "text": "That",
+     "from": 0,
+     "to": 0
+    },
+    {
+     "text": "makes",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "text": "materials",
+     "from": 2,
+     "to": 2
+    },
+    {
+     "text": "much",
+     "from": 3,
+     "to": 3
+    },
+    {
+     "text": "more",
+     "from": 4,
+     "to": 4
+    },
+    {
+     "text": "flammable.",
+     "from": 5,
+     "to": 5
+    }
+   ],
+   "sayText": "That makes materials much more flammable.",
+   "showText": "That makes materials much more flammable."
+  },
+  {
+   "id": "L3",
+   "cue": "name",
+   "start": 6.183,
+   "end": 9.632,
+   "words": [
+    {
+     "say": "Flame",
+     "start": 6.183,
+     "end": 6.543
+    },
+    {
+     "say": "Ledger",
+     "start": 6.578,
+     "end": 6.868
+    },
+    {
+     "say": "ranks",
+     "start": 6.938,
+     "end": 7.205
+    },
+    {
+     "say": "NASA's",
+     "start": 7.274,
+     "end": 7.634
+    },
+    {
+     "say": "fire",
+     "start": 7.704,
+     "end": 8.006
+    },
+    {
+     "say": "studies",
+     "start": 8.041,
+     "end": 8.412
+    },
+    {
+     "say": "against",
+     "start": 8.482,
+     "end": 8.877
+    },
+    {
+     "say": "that",
+     "start": 8.923,
+     "end": 9.097
+    },
+    {
+     "say": "air.",
+     "start": 9.167,
+     "end": 9.632
+    }
+   ],
+   "show": [
+    {
+     "text": "Flame",
+     "from": 0,
+     "to": 0
+    },
+    {
+     "text": "Ledger",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "text": "ranks",
+     "from": 2,
+     "to": 2
+    },
+    {
+     "text": "NASA's",
+     "from": 3,
+     "to": 3
+    },
+    {
+     "text": "fire",
+     "from": 4,
+     "to": 4
+    },
+    {
+     "text": "studies",
+     "from": 5,
+     "to": 5
+    },
+    {
+     "text": "against",
+     "from": 6,
+     "to": 6
+    },
+    {
+     "text": "that",
+     "from": 7,
+     "to": 7
+    },
+    {
+     "text": "air.",
+     "from": 8,
+     "to": 8
+    }
+   ],
+   "sayText": "Flame Ledger ranks NASA's fire studies against that air.",
+   "showText": "Flame Ledger ranks NASA's fire studies against that air."
+  },
+  {
+   "id": "L4",
+   "cue": "gap",
+   "start": 9.79,
+   "end": 13.824,
+   "words": [
+    {
+     "say": "Pick",
+     "start": 9.79,
+     "end": 10.045
+    },
+    {
+     "say": "Moon-base",
+     "start": 10.103,
+     "end": 10.614
+    },
+    {
+     "say": "air.",
+     "start": 10.661,
+     "end": 11.067
+    },
+    {
+     "say": "Ranked",
+     "start": 11.163,
+     "end": 11.453
+    },
+    {
+     "say": "first?",
+     "start": 11.511,
+     "end": 12.01
+    },
+    {
+     "say": "A",
+     "start": 12.057,
+     "end": 12.126
+    },
+    {
+     "say": "far",
+     "start": 12.207,
+     "end": 12.405
+    },
+    {
+     "say": "smaller",
+     "start": 12.463,
+     "end": 12.8
+    },
+    {
+     "say": "oxygen",
+     "start": 12.858,
+     "end": 13.276
+    },
+    {
+     "say": "share.",
+     "start": 13.334,
+     "end": 13.824
+    }
+   ],
+   "show": [
+    {
+     "text": "Pick",
+     "from": 0,
+     "to": 0
+    },
+    {
+     "text": "Moon-base",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "text": "air.",
+     "from": 2,
+     "to": 2
+    },
+    {
+     "text": "Ranked",
+     "from": 3,
+     "to": 3
+    },
+    {
+     "text": "first?",
+     "from": 4,
+     "to": 4
+    },
+    {
+     "text": "A",
+     "from": 5,
+     "to": 5
+    },
+    {
+     "text": "far",
+     "from": 6,
+     "to": 6
+    },
+    {
+     "text": "smaller",
+     "from": 7,
+     "to": 7
+    },
+    {
+     "text": "oxygen",
+     "from": 8,
+     "to": 8
+    },
+    {
+     "text": "share.",
+     "from": 9,
+     "to": 9
+    }
+   ],
+   "sayText": "Pick Moon-base air. Ranked first? A far smaller oxygen share.",
+   "showText": "Pick Moon-base air. Ranked first? A far smaller oxygen share."
+  },
+  {
+   "id": "L5",
+   "cue": "interpret",
+   "start": 15.377,
+   "end": 18.302,
+   "words": [
+    {
+     "say": "Ask",
+     "start": 15.377,
+     "end": 15.632
+    },
+    {
+     "say": "its",
+     "start": 15.69,
+     "end": 15.818
+    },
+    {
+     "say": "AI:",
+     "start": 15.876,
+     "end": 16.341
+    },
+    {
+     "say": "every",
+     "start": 16.457,
+     "end": 16.747
+    },
+    {
+     "say": "sentence",
+     "start": 16.793,
+     "end": 17.2
+    },
+    {
+     "say": "cites",
+     "start": 17.235,
+     "end": 17.525
+    },
+    {
+     "say": "its",
+     "start": 17.571,
+     "end": 17.699
+    },
+    {
+     "say": "source.",
+     "start": 17.734,
+     "end": 18.302
+    }
+   ],
+   "show": [
+    {
+     "text": "Ask",
+     "from": 0,
+     "to": 0
+    },
+    {
+     "text": "its",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "text": "AI:",
+     "from": 2,
+     "to": 2
+    },
+    {
+     "text": "every",
+     "from": 3,
+     "to": 3
+    },
+    {
+     "text": "sentence",
+     "from": 4,
+     "to": 4
+    },
+    {
+     "text": "cites",
+     "from": 5,
+     "to": 5
+    },
+    {
+     "text": "its",
+     "from": 6,
+     "to": 6
+    },
+    {
+     "text": "source.",
+     "from": 7,
+     "to": 7
+    }
+   ],
+   "sayText": "Ask its AI: every sentence cites its source.",
+   "showText": "Ask its AI: every sentence cites its source."
+  },
+  {
+   "id": "L6",
+   "cue": "refusal",
+   "start": 18.452,
+   "end": 22.513,
+   "words": [
+    {
+     "say": "Moon-base",
+     "start": 18.452,
+     "end": 19.032
+    },
+    {
+     "say": "oxygen,",
+     "start": 19.079,
+     "end": 19.648
+    },
+    {
+     "say": "Moon",
+     "start": 19.764,
+     "end": 19.996
+    },
+    {
+     "say": "gravity?",
+     "start": 20.054,
+     "end": 20.628
+    },
+    {
+     "say": "Not",
+     "start": 20.924,
+     "end": 21.122
+    },
+    {
+     "say": "in",
+     "start": 21.168,
+     "end": 21.238
+    },
+    {
+     "say": "its",
+     "start": 21.273,
+     "end": 21.4
+    },
+    {
+     "say": "sources,",
+     "start": 21.435,
+     "end": 21.899
+    },
+    {
+     "say": "it",
+     "start": 21.934,
+     "end": 22.016
+    },
+    {
+     "say": "says.",
+     "start": 22.062,
+     "end": 22.513
+    }
+   ],
+   "show": [
+    {
+     "text": "Moon-base",
+     "from": 0,
+     "to": 0
+    },
+    {
+     "text": "oxygen,",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "text": "Moon",
+     "from": 2,
+     "to": 2
+    },
+    {
+     "text": "gravity?",
+     "from": 3,
+     "to": 3
+    },
+    {
+     "text": "Not",
+     "from": 4,
+     "to": 4
+    },
+    {
+     "text": "in",
+     "from": 5,
+     "to": 5
+    },
+    {
+     "text": "its",
+     "from": 6,
+     "to": 6
+    },
+    {
+     "text": "sources,",
+     "from": 7,
+     "to": 7
+    },
+    {
+     "text": "it",
+     "from": 8,
+     "to": 8
+    },
+    {
+     "text": "says.",
+     "from": 9,
+     "to": 9
+    }
+   ],
+   "sayText": "Moon-base oxygen, Moon gravity? Not in its sources, it says.",
+   "showText": "Moon-base oxygen, Moon gravity? Not in its sources, it says."
+  },
+  {
+   "id": "L7",
+   "cue": "future",
+   "start": 22.846,
+   "end": 26.04,
+   "words": [
+    {
+     "say": "Until",
+     "start": 22.846,
+     "end": 23.194
+    },
+    {
+     "say": "tests",
+     "start": 23.276,
+     "end": 23.647
+    },
+    {
+     "say": "fill",
+     "start": 23.694,
+     "end": 23.879
+    },
+    {
+     "say": "that",
+     "start": 23.949,
+     "end": 24.088
+    },
+    {
+     "say": "gap,",
+     "start": 24.146,
+     "end": 24.551
+    },
+    {
+     "say": "see",
+     "start": 24.646,
+     "end": 24.82
+    },
+    {
+     "say": "where",
+     "start": 24.855,
+     "end": 25.018
+    },
+    {
+     "say": "evidence",
+     "start": 25.064,
+     "end": 25.459
+    },
+    {
+     "say": "ends.",
+     "start": 25.505,
+     "end": 26.04
+    }
+   ],
+   "show": [
+    {
+     "text": "Until",
+     "from": 0,
+     "to": 0
+    },
+    {
+     "text": "tests",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "text": "fill",
+     "from": 2,
+     "to": 2
+    },
+    {
+     "text": "that",
+     "from": 3,
+     "to": 3
+    },
+    {
+     "text": "gap,",
+     "from": 4,
+     "to": 4
+    },
+    {
+     "text": "see",
+     "from": 5,
+     "to": 5
+    },
+    {
+     "text": "where",
+     "from": 6,
+     "to": 6
+    },
+    {
+     "text": "evidence",
+     "from": 7,
+     "to": 7
+    },
+    {
+     "text": "ends.",
+     "from": 8,
+     "to": 8
+    }
+   ],
+   "sayText": "Until tests fill that gap, see where evidence ends.",
+   "showText": "Until tests fill that gap, see where evidence ends."
+  }
+ ]
+}

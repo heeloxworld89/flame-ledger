@@ -1,0 +1,22 @@
+{
+  "_source": "Verbatim byte copies of rows from data/raw/psi_experimental_tables (PSI-25 utf-8-sig, PSI-69 cp1252).",
+  "bass2_source_sha256": "71e792bf6b5fb5ea620c5dd70fbbac05515992e12aefcf5dff47312caa48c042",
+  "flex_source_sha256": "37c88ce8ae9391b7544ff630a45ce87543d04d317cdbfbed104fe7d5c27e1b96",
+  "bass2_psi_row_id": {
+    "B2": 2,
+    "O4": 51,
+    "O8b": 57,
+    "O10": 59,
+    "O12": 61,
+    "P22b": 97,
+    "T15": 114
+  },
+  "flex_row_index": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "70": 70,
+    "73": 73,
+    "114": 114
+  }
+}

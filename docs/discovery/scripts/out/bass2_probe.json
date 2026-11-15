@@ -1,0 +1,5265 @@
+[
+ {
+  "test": "B1",
+  "pi": "Bhattacharjee",
+  "material": "100 micron PMMA film   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.1,
+   "width_cm": 2.0
+  },
+  "gmt": 50,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "22.2",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   62.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "62",
+  "raw_air": "5"
+ },
+ {
+  "test": "B2",
+  "pi": "Bhattacharjee",
+  "material": "200 micron PMMA film   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.2,
+   "width_cm": 2.0
+  },
+  "gmt": 50,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "1.6",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   62.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "implausible final O2 1.6 (initial 22.2)"
+  ],
+  "raw_fan": "62",
+  "raw_air": "5"
+ },
+ {
+  "test": "B3",
+  "pi": "Bhattacharjee",
+  "material": "100 micron film   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.1,
+   "width_cm": 2.0
+  },
+  "gmt": 50,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "21.8",
+  "air_cms": [
+   2.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   47.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "47",
+  "raw_air": "2"
+ },
+ {
+  "test": "B4",
+  "pi": "Bhattacharjee",
+  "material": "300 micron PMMA film   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.3,
+   "width_cm": 2.0
+  },
+  "gmt": 50,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "22.2",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   61.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "61",
+  "raw_air": "5"
+ },
+ {
+  "test": "B5",
+  "pi": "Bhattacharjee",
+  "material": "200 micron  2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.2,
+   "width_cm": 2.0
+  },
+  "gmt": 50,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "21.9",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   59.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "59",
+  "raw_air": "5"
+ },
+ {
+  "test": "B6",
+  "pi": "Bhattacharjee",
+  "material": "2 cm 0.1 mm PMMA film",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.1,
+   "width_cm": 2.0
+  },
+  "gmt": 188,
+  "restrictors": 2,
+  "o2_initial": "21",
+  "o2_final": "20.9",
+  "air_cms": [
+   3.0,
+   5.0,
+   10.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.9,
+    "cms": 3.4,
+    "src": "cal188"
+   },
+   {
+    "pot": 1.3,
+    "cms": 4.9,
+    "src": "cal188"
+   },
+   {
+    "pot": 2.75,
+    "cms": 9.3,
+    "src": "cal188"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "0.9   1.3   2.75",
+  "raw_air": "3   5   approaching 10"
+ },
+ {
+  "test": "B7",
+  "pi": "Bhattacharjee",
+  "material": "400 micron film   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.4,
+   "width_cm": 2.0
+  },
+  "gmt": 50,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "22.1",
+  "air_cms": [
+   2.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   47.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "47",
+  "raw_air": "2"
+ },
+ {
+  "test": "B8",
+  "pi": "Bhattacharjee",
+  "material": "2 cm   0.2 mm PMMA film",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.2,
+   "width_cm": 2.0
+  },
+  "gmt": 188,
+  "restrictors": 0,
+  "o2_initial": "21",
+  "o2_final": "20.5",
+  "air_cms": [
+   10.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.4,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT183; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 10.0,
+    "cms": 52.3,
+    "src": "cal183"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (2) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "1.4    incr to 10.0",
+  "raw_air": "10   max"
+ },
+ {
+  "test": "B9",
+  "pi": "Bhattacharjee",
+  "material": "2 cm   0.1 mm PMMA film",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.1,
+   "width_cm": 2.0
+  },
+  "gmt": 188,
+  "restrictors": 2,
+  "o2_initial": "21",
+  "o2_final": "20.9",
+  "air_cms": [
+   2.0,
+   1.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.6,
+    "cms": 1.6,
+    "src": "cal188"
+   },
+   {
+    "pot": 0.35,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT188; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "0.6   0.35",
+  "raw_air": "2   <1"
+ },
+ {
+  "test": "B10",
+  "pi": "Bhattacharjee",
+  "material": "1 cm   0.2 mm PMMA film",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.2,
+   "width_cm": 1.0
+  },
+  "gmt": 188,
+  "restrictors": 2,
+  "o2_initial": "21",
+  "o2_final": "20.8",
+  "air_cms": [
+   5.0,
+   4.0,
+   3.0,
+   2.0,
+   1.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.7,
+    "cms": 6.1,
+    "src": "cal188"
+   },
+   {
+    "pot": 1.25,
+    "cms": 4.8,
+    "src": "cal188"
+   },
+   {
+    "pot": 0.9,
+    "cms": 3.4,
+    "src": "cal188"
+   },
+   {
+    "pot": 0.6,
+    "cms": 1.6,
+    "src": "cal188"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT188; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.35,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT188; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   52.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (5) and pot (6) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "1.7 (52)   1.25   0.9   0.6   0.4   0.35",
+  "raw_air": "5  4  3  2  1"
+ },
+ {
+  "test": "B11",
+  "pi": "Bhattacharjee",
+  "material": "2 cm   0.2 mm PMMA film",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.2,
+   "width_cm": 2.0
+  },
+  "gmt": 188,
+  "restrictors": 2,
+  "o2_initial": "21",
+  "o2_final": "20.7",
+  "air_cms": [
+   5.0,
+   3.0,
+   1.0,
+   1.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.5,
+    "cms": 8.6,
+    "src": "cal188"
+   },
+   {
+    "pot": 1.3,
+    "cms": 4.9,
+    "src": "cal188"
+   },
+   {
+    "pot": 0.7,
+    "cms": 2.2,
+    "src": "cal188"
+   },
+   {
+    "pot": 0.5,
+    "cms": 1.0,
+    "src": "cal188"
+   },
+   {
+    "pot": 0.35,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT188; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   59.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (4) and pot (5) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "2.5 (59)   1.3   0.7   0.5   0.35",
+  "raw_air": "5   3   1   <1"
+ },
+ {
+  "test": "B12",
+  "pi": "Bhattacharjee",
+  "material": "300 micron film   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.3,
+   "width_cm": 2.0
+  },
+  "gmt": 50,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "22.1",
+  "air_cms": [
+   2.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   46.5
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "46.5",
+  "raw_air": "2"
+ },
+ {
+  "test": "B13",
+  "pi": "Bhattacharjee",
+  "material": "2 cm   0.4 mm thick film",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.4,
+   "width_cm": 2.0
+  },
+  "gmt": 188,
+  "restrictors": 2,
+  "o2_initial": "21",
+  "o2_final": "20.5",
+  "air_cms": [
+   10.0,
+   5.0,
+   4.0,
+   3.0,
+   2.0,
+   1.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.5,
+    "cms": 11.6,
+    "src": "cal188"
+   },
+   {
+    "pot": 1.7,
+    "cms": 6.1,
+    "src": "cal188"
+   },
+   {
+    "pot": 1.25,
+    "cms": 4.8,
+    "src": "cal188"
+   },
+   {
+    "pot": 0.9,
+    "cms": 3.4,
+    "src": "cal188"
+   },
+   {
+    "pot": 0.6,
+    "cms": 1.6,
+    "src": "cal188"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT188; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.35,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT188; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   68.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (6) and pot (7) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "3.5 (68)    1.7   1.25   0.9   0.6   0.4   0.35",
+  "raw_air": "10   5  4  3  2  1"
+ },
+ {
+  "test": "B14",
+  "pi": "Bhattacharjee",
+  "material": "1 cm wide 200 micron thick PMMA",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.2,
+   "width_cm": 1.0
+  },
+  "gmt": 183,
+  "restrictors": 2,
+  "o2_initial": "15",
+  "o2_final": "none",
+  "air_cms": [
+   5.0,
+   3.0,
+   2.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.9,
+    "cms": 4.2,
+    "src": "cal183"
+   },
+   {
+    "pot": 0.5,
+    "cms": 2.0,
+    "src": "cal183"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "Air (3) and pot (2) sequences have different lengths; cannot align",
+   "non-numeric O2 ('15', 'none')"
+  ],
+  "raw_fan": "pot 0.9   0.5 and down",
+  "raw_air": "5  3  2   ext"
+ },
+ {
+  "test": "B15",
+  "pi": "Bhattacharjee",
+  "material": "2 cm   0.1 mm PMMA film",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.1,
+   "width_cm": 2.0
+  },
+  "gmt": 188,
+  "restrictors": 0,
+  "o2_initial": "21",
+  "o2_final": "20.8",
+  "air_cms": [
+   10.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.4,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT183; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 10.0,
+    "cms": 52.3,
+    "src": "cal183"
+   }
+  ],
+  "fan_display": [
+   50.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (2) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "1.4 (50) incr to 10.0 pot",
+  "raw_air": "10   max"
+ },
+ {
+  "test": "B16",
+  "pi": "Bhattacharjee",
+  "material": "2 cm 100 micron thick PMMA",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.1,
+   "width_cm": 2.0
+  },
+  "gmt": 183,
+  "restrictors": 2,
+  "o2_initial": "17.3",
+  "o2_final": "17.2",
+  "air_cms": [],
+  "pot_steps": [
+   {
+    "pot": 0.68,
+    "cms": 3.0,
+    "src": "cal183"
+   }
+  ],
+  "fan_display": [
+   44.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "pot settings written in the Air column",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)"
+  ],
+  "raw_fan": "44 (pot 0.68)",
+  "raw_air": "3  0.5 pot   0.4 pot"
+ },
+ {
+  "test": "B17",
+  "pi": "Bhattacharjee",
+  "material": "1 cm wide 200 micron thick PMMA",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.2,
+   "width_cm": 1.0
+  },
+  "gmt": 183,
+  "restrictors": 2,
+  "o2_initial": "17.5",
+  "o2_final": "17.4",
+  "air_cms": [],
+  "pot_steps": [
+   {
+    "pot": 1.2,
+    "cms": 5.3,
+    "src": "cal183"
+   },
+   {
+    "pot": 0.9,
+    "cms": 4.2,
+    "src": "cal183"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT183; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   48.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "pot settings written in the Air column",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "pot 1.2 (48)    0.9   0.4 ",
+  "raw_air": "5   3    pot 0.4"
+ },
+ {
+  "test": "B18",
+  "pi": "Bhattacharjee",
+  "material": "1 cm wide 200 micron thick PMMA",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.2,
+   "width_cm": 1.0
+  },
+  "gmt": 183,
+  "restrictors": 0,
+  "o2_initial": "17.4",
+  "o2_final": "17.4",
+  "air_cms": [
+   10.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.02,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT183; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 7.0,
+    "cms": 37.7,
+    "src": "cal183"
+   }
+  ],
+  "fan_display": [
+   47.0
+  ],
+  "outcome": "blowoff",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (2) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "pot 1.02 (47)   incr to 7.0",
+  "raw_air": "10   blowoff"
+ },
+ {
+  "test": "B19",
+  "pi": "Bhattacharjee",
+  "material": "2 cm 100 micron thick PMMA",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.1,
+   "width_cm": 2.0
+  },
+  "gmt": 183,
+  "restrictors": 0,
+  "o2_initial": "17.3",
+  "o2_final": "17.2",
+  "air_cms": [
+   10.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.05,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT183; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 6.0,
+    "cms": 33.2,
+    "src": "cal183"
+   }
+  ],
+  "fan_display": [
+   47.0
+  ],
+  "outcome": "blowoff",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (2) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "47 (pot 1.05)   incr to pot 6.0",
+  "raw_air": "10   blowoff"
+ },
+ {
+  "test": "B20",
+  "pi": "Bhattacharjee",
+  "material": "2 cm 100 micron thick PMMA",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.1,
+   "width_cm": 2.0
+  },
+  "gmt": 183,
+  "restrictors": 2,
+  "o2_initial": "17.4",
+  "o2_final": "17.4",
+  "air_cms": [],
+  "pot_steps": [
+   {
+    "pot": 0.9,
+    "cms": 4.2,
+    "src": "cal183"
+   },
+   {
+    "pot": 0.5,
+    "cms": 2.0,
+    "src": "cal183"
+   }
+  ],
+  "fan_display": [
+   48.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "pot settings written in the Air column",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)"
+  ],
+  "raw_fan": "48   pot 0.9   0.5",
+  "raw_air": "5   3      pot 0.5"
+ },
+ {
+  "test": "B21",
+  "pi": "Bhattacharjee",
+  "material": "1 cm wide 200 micron thick PMMA",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.2,
+   "width_cm": 1.0
+  },
+  "gmt": 216,
+  "restrictors": 1,
+  "o2_initial": "20.8",
+  "o2_final": "20.6",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   53.0
+  ],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "53   and down",
+  "raw_air": "5 down to ext"
+ },
+ {
+  "test": "B22",
+  "pi": "Bhattacharjee",
+  "material": "1 cm wide 200 micron thick PMMA",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 0.2,
+   "width_cm": 1.0
+  },
+  "gmt": 216,
+  "restrictors": 1,
+  "o2_initial": "20.7",
+  "o2_final": "20.5",
+  "air_cms": [
+   5.0,
+   2.0,
+   0.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   53.0,
+   42.0,
+   41.0,
+   40.5
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "53   42   41   40.5",
+  "raw_air": "5   2   0"
+ },
+ {
+  "test": "F1",
+  "pi": "Ferkul",
+  "material": "Nomex natural (nomex III)",
+  "geometry": {
+   "kind": "Nomex III fabric"
+  },
+  "gmt": 50,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "22.2",
+  "air_cms": [
+   9.5
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   82.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "82",
+  "raw_air": "9.5"
+ },
+ {
+  "test": "F2",
+  "pi": "Ferkul",
+  "material": "Nomex natural (nomex III)",
+  "geometry": {
+   "kind": "Nomex III fabric"
+  },
+  "gmt": 209,
+  "restrictors": 2,
+  "o2_initial": "21",
+  "o2_final": "21",
+  "air_cms": [
+   15.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   92.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "92",
+  "raw_air": "15"
+ },
+ {
+  "test": "F3",
+  "pi": "Ferkul",
+  "material": "Nomex natural (nomex III)",
+  "geometry": {
+   "kind": "Nomex III fabric"
+  },
+  "gmt": 213,
+  "restrictors": 1,
+  "o2_initial": "21.7",
+  "o2_final": "none",
+  "air_cms": [
+   8.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   61.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "non-numeric O2 ('21.7', 'none')"
+  ],
+  "raw_fan": "61",
+  "raw_air": "8"
+ },
+ {
+  "test": "F4",
+  "pi": "Ferkul",
+  "material": "Japan Wax candle",
+  "geometry": {
+   "kind": "candle"
+  },
+  "gmt": 175,
+  "restrictors": 2,
+  "o2_initial": "17.4",
+  "o2_final": "17.4",
+  "air_cms": [
+   3.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "see notes",
+  "raw_air": "3 ign"
+ },
+ {
+  "test": "M1",
+  "pi": "Miller",
+  "material": "1 mm thick PMMA   1 sided   2 cm",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 1.0,
+   "width_cm": 2.0,
+   "sides": 1
+  },
+  "gmt": 51,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "21.9",
+  "air_cms": [
+   10.0,
+   8.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   58.0,
+   54.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "58   54",
+  "raw_air": "10  8"
+ },
+ {
+  "test": "M2",
+  "pi": "Miller",
+  "material": "3 mm thick PMMA 1 sided    2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 3.0,
+   "width_cm": 2.0,
+   "sides": 1
+  },
+  "gmt": 51,
+  "restrictors": 0,
+  "o2_initial": "22.2",
+  "o2_final": "21.2",
+  "air_cms": [
+   20.0,
+   15.0,
+   13.0,
+   14.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 9.3,
+    "cms": 55.9,
+    "src": "cal50"
+   }
+  ],
+  "fan_display": [
+   116.0,
+   89.0,
+   80.0,
+   84.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "Air (4) and pot (1) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "116 (pot 9.3)    89   80   84",
+  "raw_air": "20  15  13   14"
+ },
+ {
+  "test": "M3",
+  "pi": "Miller",
+  "material": "2 cm wide   5 mm thick 1 sided PMMA",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 5.0,
+   "width_cm": 2.0,
+   "sides": 1
+  },
+  "gmt": 192,
+  "restrictors": 2,
+  "o2_initial": "20.8",
+  "o2_final": "19.7",
+  "air_cms": [
+   10.0,
+   20.0,
+   18.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.0,
+    "cms": 10.1,
+    "src": "cal192"
+   },
+   {
+    "pot": 3.1,
+    "cms": 10.4,
+    "src": "cal192"
+   },
+   {
+    "pot": 3.2,
+    "cms": 10.7,
+    "src": "cal192"
+   },
+   {
+    "pot": 6.4,
+    "cms": 21.7,
+    "src": "cal192"
+   },
+   {
+    "pot": 5.5,
+    "cms": 18.4,
+    "src": "cal192"
+   },
+   {
+    "pot": 5.4,
+    "cms": 18.0,
+    "src": "cal192"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "Air (3) and pot (6) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "3.0  3.1  3.2  6.4  5.5  5.4",
+  "raw_air": "10   20  18"
+ },
+ {
+  "test": "M4",
+  "pi": "Miller",
+  "material": "5 mm thick PMMA   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 5.0,
+   "width_cm": 2.0
+  },
+  "gmt": 212,
+  "restrictors": 1,
+  "o2_initial": "21.8",
+  "o2_final": "19.8",
+  "air_cms": [
+   5.0,
+   4.0,
+   3.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   52.0,
+   47.0,
+   43.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "52   47   43",
+  "raw_air": "5   4   3"
+ },
+ {
+  "test": "M5",
+  "pi": "Miller",
+  "material": "3 mm thick PMMA   2 sided   2 cm thick",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 3.0,
+   "width_cm": 2.0,
+   "sides": 2
+  },
+  "gmt": 51,
+  "restrictors": 0,
+  "o2_initial": "22.2",
+  "o2_final": "19",
+  "air_cms": [
+   20.0,
+   13.0,
+   10.0,
+   8.0,
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "",
+  "raw_air": "20  13  10  8  5"
+ },
+ {
+  "test": "M6",
+  "pi": "Miller",
+  "material": "1 mm thick PMMA   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 1.0,
+   "width_cm": 2.0
+  },
+  "gmt": 212,
+  "restrictors": 1,
+  "o2_initial": "21.8",
+  "o2_final": "20.7",
+  "air_cms": [
+   10.0,
+   5.0,
+   3.0,
+   0.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   68.0,
+   52.0,
+   47.0,
+   43.0,
+   42.0,
+   41.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "68   52   47   43   42   41",
+  "raw_air": "10   5   3   0"
+ },
+ {
+  "test": "M7",
+  "pi": "Miller",
+  "material": "1 cm wide PMMA 1 mm thick",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 1.0,
+   "width_cm": 1.0
+  },
+  "gmt": 192,
+  "restrictors": 2,
+  "o2_initial": "18.9",
+  "o2_final": "18.4",
+  "air_cms": [
+   10.0,
+   6.0,
+   5.0,
+   4.5,
+   4.0,
+   3.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.6,
+    "cms": 8.9,
+    "src": "cal192"
+   },
+   {
+    "pot": 1.3,
+    "cms": 5.6,
+    "src": "cal192"
+   },
+   {
+    "pot": 0.8,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT192; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.7,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT192; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.6,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT192; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.5,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT192; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   60.0,
+   49.0,
+   45.0,
+   44.0,
+   43.0,
+   42.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "2.6   1.3   0.8  0.7  0.6  0.5; 60   49  45  44  43  42",
+  "raw_air": "10   6  5  4.5  4  3"
+ },
+ {
+  "test": "M8",
+  "pi": "Miller",
+  "material": "1 cm wide PMMA 2 mm thick",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 2.0,
+   "width_cm": 1.0
+  },
+  "gmt": 192,
+  "restrictors": 2,
+  "o2_initial": "19.1",
+  "o2_final": "18.2",
+  "air_cms": [
+   10.0,
+   5.0,
+   7.0,
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.3,
+    "cms": 11.0,
+    "src": "cal192"
+   },
+   {
+    "pot": 1.6,
+    "cms": 6.2,
+    "src": "cal192"
+   },
+   {
+    "pot": 1.0,
+    "cms": 5.0,
+    "src": "cal192"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "Air (4) and pot (3) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "3.3   1.6  1.0   decr",
+  "raw_air": "10   5>7  5 decr"
+ },
+ {
+  "test": "M9",
+  "pi": "Miller",
+  "material": "1 cm wide PMMA 3 mm thick",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 3.0,
+   "width_cm": 1.0
+  },
+  "gmt": 192,
+  "restrictors": 2,
+  "o2_initial": "18",
+  "o2_final": "17.6",
+  "air_cms": [
+   10.0,
+   14.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.3,
+    "cms": 11.0,
+    "src": "cal192"
+   },
+   {
+    "pot": 4.8,
+    "cms": 15.9,
+    "src": "cal192"
+   }
+  ],
+  "fan_display": [
+   66.0,
+   79.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)"
+  ],
+  "raw_fan": "3.3   4.8;66  79",
+  "raw_air": "10   14"
+ },
+ {
+  "test": "M10",
+  "pi": "Miller",
+  "material": "4 mm thick   1 cm wide PMMA slab",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 4.0,
+   "width_cm": 1.0
+  },
+  "gmt": 204,
+  "restrictors": 2,
+  "o2_initial": "20.1",
+  "o2_final": "18.6",
+  "air_cms": [
+   10.0,
+   17.0,
+   14.0,
+   10.0,
+   8.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 4.4,
+    "cms": 12.3,
+    "src": "cal203"
+   },
+   {
+    "pot": 8.0,
+    "cms": 23.7,
+    "src": "cal203"
+   },
+   {
+    "pot": 6.6,
+    "cms": 19.1,
+    "src": "cal203"
+   },
+   {
+    "pot": 6.3,
+    "cms": 18.1,
+    "src": "cal203"
+   },
+   {
+    "pot": 4.0,
+    "cms": 11.1,
+    "src": "cal203"
+   },
+   {
+    "pot": 3.7,
+    "cms": 10.3,
+    "src": "cal203"
+   },
+   {
+    "pot": 3.0,
+    "cms": 8.6,
+    "src": "cal203"
+   },
+   {
+    "pot": 0.0,
+    "cms": 0.0,
+    "src": "cal203"
+   },
+   {
+    "pot": 2.7,
+    "cms": 7.8,
+    "src": "cal203"
+   }
+  ],
+  "fan_display": [
+   75.0,
+   105.0,
+   94.0,
+   91.0,
+   72.0,
+   69.0,
+   63.0,
+   61.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "Air (5) and pot (9) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "75   105   94/91   72/69   63/61  (4.4   8.0   6.6/6.3   4.0/3.7   3/0/2.7)",
+  "raw_air": "10  17  14  10  8"
+ },
+ {
+  "test": "M11",
+  "pi": "Miller",
+  "material": "1 cm wide PMMA 5 mm thick",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 5.0,
+   "width_cm": 1.0
+  },
+  "gmt": 192,
+  "restrictors": 2,
+  "o2_initial": "20",
+  "o2_final": "18.5",
+  "air_cms": [
+   10.0,
+   20.0,
+   15.0,
+   12.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.9,
+    "cms": 12.8,
+    "src": "cal192"
+   },
+   {
+    "pot": 6.5,
+    "cms": 22.1,
+    "src": "cal192"
+   },
+   {
+    "pot": 4.6,
+    "cms": 15.2,
+    "src": "cal192"
+   },
+   {
+    "pot": 3.3,
+    "cms": 11.0,
+    "src": "cal192"
+   },
+   {
+    "pot": 2.9,
+    "cms": 9.8,
+    "src": "cal192"
+   },
+   {
+    "pot": 2.8,
+    "cms": 9.5,
+    "src": "cal192"
+   }
+  ],
+  "fan_display": [
+   62.5,
+   93.0,
+   77.0,
+   66.0,
+   63.0,
+   62.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "Air (4) and pot (6) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "3.9  6.5  4.6  3.3  2.9  2.8; 62.5  93  77  66  63  62",
+  "raw_air": "10   20   15  12"
+ },
+ {
+  "test": "M12",
+  "pi": "Miller",
+  "material": "2 mm thick PMMA   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 2.0,
+   "width_cm": 2.0
+  },
+  "gmt": 212,
+  "restrictors": 1,
+  "o2_initial": "21.7",
+  "o2_final": "20.4",
+  "air_cms": [
+   1.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   41.0,
+   42.0,
+   41.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "41   42   41",
+  "raw_air": "<1"
+ },
+ {
+  "test": "M13",
+  "pi": "Miller",
+  "material": "4 mm thick PMMA   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 4.0,
+   "width_cm": 2.0
+  },
+  "gmt": 212,
+  "restrictors": 1,
+  "o2_initial": "20.8",
+  "o2_final": "19",
+  "air_cms": [
+   6.0,
+   5.0,
+   4.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   52.0,
+   47.0,
+   43.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "52   47   43",
+  "raw_air": "6   5   4"
+ },
+ {
+  "test": "M14",
+  "pi": "Miller",
+  "material": "2mm thick PMMA   1 sided   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 2.0,
+   "width_cm": 2.0,
+   "sides": 1
+  },
+  "gmt": 51,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "21.6",
+  "air_cms": [
+   10.0,
+   8.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.4,
+    "cms": 5.8,
+    "src": "cal50"
+   },
+   {
+    "pot": 1.87,
+    "cms": 4.7,
+    "src": "cal50"
+   }
+  ],
+  "fan_display": [
+   54.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)"
+  ],
+  "raw_fan": "pot 2.4   1.87  (54)",
+  "raw_air": "10   ~8"
+ },
+ {
+  "test": "M15",
+  "pi": "Miller",
+  "material": "2 cm   4 mm 1 sided PMMA slab",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 4.0,
+   "width_cm": 2.0,
+   "sides": 1
+  },
+  "gmt": 188,
+  "restrictors": 2,
+  "o2_initial": "21",
+  "o2_final": "20",
+  "air_cms": [
+   10.0,
+   8.0,
+   7.0,
+   8.0,
+   10.0,
+   20.0,
+   18.0,
+   16.0,
+   15.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 10.0,
+    "cms": 35.2,
+    "src": "cal188"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "impossible fan value(s) [20.0, 15.0] (fan display max 122; e.g. '80122' = '80 122' merged, '233')",
+   "Air (9) and pot (1) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "ignited 10   adjusted down then up to 20   down in incrments to 15",
+  "raw_air": "10   8  7  8  10  20  18  16  15"
+ },
+ {
+  "test": "M16",
+  "pi": "Miller",
+  "material": "1 mm thick PMMA   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 1.0,
+   "width_cm": 2.0
+  },
+  "gmt": 204,
+  "restrictors": 2,
+  "o2_initial": "19.2",
+  "o2_final": "18.7",
+  "air_cms": [
+   10.0,
+   6.0,
+   3.0,
+   2.0,
+   1.0,
+   10.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 4.2,
+    "cms": 11.7,
+    "src": "cal203"
+   },
+   {
+    "pot": 2.2,
+    "cms": 6.5,
+    "src": "cal203"
+   },
+   {
+    "pot": 2.4,
+    "cms": 7.0,
+    "src": "cal203"
+   },
+   {
+    "pot": 1.2,
+    "cms": 4.0,
+    "src": "cal203"
+   },
+   {
+    "pot": 0.8,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.5,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 4.4,
+    "cms": 12.3,
+    "src": "cal203"
+   }
+  ],
+  "fan_display": [
+   73.0,
+   57.0,
+   59.0,
+   48.0,
+   45.0,
+   43.0,
+   75.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (6) and pot (7) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "73  57  59  48  45  43  75 (4.2  2.2  2.4  1.2  0.8  0.5  4.4)",
+  "raw_air": "10  6  3  2  1  10"
+ },
+ {
+  "test": "M17",
+  "pi": "Miller",
+  "material": "2 cm wide PMMA 2 mm thick",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 2.0,
+   "width_cm": 2.0
+  },
+  "gmt": 196,
+  "restrictors": 2,
+  "o2_initial": "18.8",
+  "o2_final": "17.1",
+  "air_cms": [
+   10.0,
+   5.0,
+   3.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.7,
+    "cms": 12.7,
+    "src": "cal196"
+   },
+   {
+    "pot": 1.7,
+    "cms": 6.8,
+    "src": "cal196"
+   },
+   {
+    "pot": 1.5,
+    "cms": 6.3,
+    "src": "cal196"
+   },
+   {
+    "pot": 1.3,
+    "cms": 5.8,
+    "src": "cal196"
+   },
+   {
+    "pot": 0.8,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT196; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.6,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT196; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.5,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT196; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.3,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT196; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (4) and pot (8) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "Fan pot 3.7   1.7   1.5   1.3   0.8   0.6   0.5   0.3ext",
+  "raw_air": "10   5   3   0ext"
+ },
+ {
+  "test": "M18",
+  "pi": "Miller",
+  "material": "2 cm wide PMMA 3 mm thick",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 3.0,
+   "width_cm": 2.0
+  },
+  "gmt": 196,
+  "restrictors": 2,
+  "o2_initial": "17.9",
+  "o2_final": "16.8",
+  "air_cms": [
+   10.0,
+   15.0,
+   10.0,
+   8.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.5,
+    "cms": 12.1,
+    "src": "cal196"
+   },
+   {
+    "pot": 5.0,
+    "cms": 17.1,
+    "src": "cal196"
+   },
+   {
+    "pot": 3.0,
+    "cms": 10.6,
+    "src": "cal196"
+   },
+   {
+    "pot": 5.0,
+    "cms": 17.1,
+    "src": "cal196"
+   },
+   {
+    "pot": 2.2,
+    "cms": 8.2,
+    "src": "cal196"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)",
+   "Air (4) and pot (5) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "Fan pot 3.5   5 (brief)   3  5   2.2",
+  "raw_air": "10   15 (brief)   10   8"
+ },
+ {
+  "test": "M19",
+  "pi": "Miller",
+  "material": "4 mm thick   2 cm 2ide PMMA slab",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 4.0,
+   "width_cm": 2.0
+  },
+  "gmt": 204,
+  "restrictors": 2,
+  "o2_initial": "19",
+  "o2_final": "17.4",
+  "air_cms": [
+   10.0,
+   17.0,
+   14.0,
+   10.0,
+   7.0,
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 4.4,
+    "cms": 12.3,
+    "src": "cal203"
+   },
+   {
+    "pot": 8.0,
+    "cms": 23.7,
+    "src": "cal203"
+   },
+   {
+    "pot": 6.6,
+    "cms": 19.1,
+    "src": "cal203"
+   },
+   {
+    "pot": 4.4,
+    "cms": 12.3,
+    "src": "cal203"
+   },
+   {
+    "pot": 4.6,
+    "cms": 12.9,
+    "src": "cal203"
+   },
+   {
+    "pot": 4.8,
+    "cms": 13.5,
+    "src": "cal203"
+   },
+   {
+    "pot": 2.5,
+    "cms": 7.3,
+    "src": "cal203"
+   },
+   {
+    "pot": 2.7,
+    "cms": 7.8,
+    "src": "cal203"
+   },
+   {
+    "pot": 2.2,
+    "cms": 6.5,
+    "src": "cal203"
+   },
+   {
+    "pot": 2.0,
+    "cms": 6.0,
+    "src": "cal203"
+   },
+   {
+    "pot": 1.8,
+    "cms": 5.5,
+    "src": "cal203"
+   }
+  ],
+  "fan_display": [
+   75.0,
+   105.0,
+   94.0,
+   75.0,
+   77.0,
+   79.0,
+   59.0,
+   61.0,
+   57.0,
+   55.0,
+   53.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "Air (6) and pot (11) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "75  105  94  75  77  79  59  61  57  55  53 (4.4  8.0  6.6  4.4  4.6  4.8  2.5  2.7  2.2  2.0  1.8)",
+  "raw_air": "10  17  14  10  7  5"
+ },
+ {
+  "test": "M20",
+  "pi": "Miller",
+  "material": "5 mm thick PMMA   2 cm wide",
+  "geometry": {
+   "kind": "PMMA sheet/film",
+   "thickness_mm": 5.0,
+   "width_cm": 2.0
+  },
+  "gmt": 213,
+  "restrictors": 1,
+  "o2_initial": "18",
+  "o2_final": "17.4",
+  "air_cms": [
+   10.0,
+   8.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   67.0,
+   58.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "67   58",
+  "raw_air": "10  8"
+ },
+ {
+  "test": "O1",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 49,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "21.7",
+  "air_cms": [
+   20.0,
+   10.0,
+   5.0,
+   2.0,
+   1.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   89.0,
+   62.0,
+   50.0,
+   41.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "89  62  50  41",
+  "raw_air": "20  10  5  2  1"
+ },
+ {
+  "test": "O2",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 49,
+  "restrictors": 2,
+  "o2_initial": "22.2",
+  "o2_final": "21.9",
+  "air_cms": [
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.54,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT49; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.45,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT49; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (2) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": ".54 pot   0.45 pot",
+  "raw_air": "0"
+ },
+ {
+  "test": "O3a",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 164,
+  "restrictors": 2,
+  "o2_initial": "18",
+  "o2_final": "18",
+  "air_cms": [
+   5.0,
+   3.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "",
+  "raw_air": "5  3"
+ },
+ {
+  "test": "O3b",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 164,
+  "restrictors": 2,
+  "o2_initial": "18",
+  "o2_final": "17.7",
+  "air_cms": [
+   5.0,
+   3.0,
+   2.0,
+   1.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "",
+  "raw_air": "5  3  2  1  low"
+ },
+ {
+  "test": "O4",
+  "pi": "Olson",
+  "material": "3/8\"clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "clear"
+  },
+  "gmt": 189,
+  "restrictors": 2,
+  "o2_initial": "14.8",
+  "o2_final": "13.6",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.7,
+    "cms": 2.2,
+    "src": "cal189"
+   },
+   {
+    "pot": 0.5,
+    "cms": 1.0,
+    "src": "cal189"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "leading '5' in Fan cell is probably 5 cm/s (ignition flow), not pot 5",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (4) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "5   0.7   0.5   0.4   0.36 ext",
+  "raw_air": "5   down to ext"
+ },
+ {
+  "test": "O5a",
+  "pi": "Olson",
+  "material": "1/2\" clear PMMA rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.5,
+   "color": "clear"
+  },
+  "gmt": 202,
+  "restrictors": 2,
+  "o2_initial": "15.1",
+  "o2_final": "14.2",
+  "air_cms": [
+   5.0,
+   10.0,
+   5.0,
+   2.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.3,
+    "cms": 5.9,
+    "src": "cal202"
+   },
+   {
+    "pot": 2.7,
+    "cms": 10.2,
+    "src": "cal202"
+   },
+   {
+    "pot": 1.3,
+    "cms": 5.9,
+    "src": "cal202"
+   },
+   {
+    "pot": 0.7,
+    "cms": 3.8,
+    "src": "cal202"
+   },
+   {
+    "pot": 0.45,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT202; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 4.0,
+    "cms": 14.1,
+    "src": "cal202"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (5) and pot (6) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "1.3   2.7   1.3   0.7   0.45. 4.0",
+  "raw_air": "5  10  5   2   0 (49   62   49   44   42)"
+ },
+ {
+  "test": "O5b",
+  "pi": "Olson",
+  "material": "1/2\" clear PMMA rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.5,
+   "color": "clear"
+  },
+  "gmt": 202,
+  "restrictors": 2,
+  "o2_initial": "14.2",
+  "o2_final": "14.1",
+  "air_cms": [
+   49.0,
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.3,
+    "cms": 5.9,
+    "src": "cal202"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "Air (2) and pot (1) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "1.3",
+  "raw_air": "49   5 cm/s"
+ },
+ {
+  "test": "O6",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 177,
+  "restrictors": 2,
+  "o2_initial": "16.7",
+  "o2_final": "16",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.31,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.305,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.275,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "leading '5' in Fan cell is probably 5 cm/s (ignition flow), not pot 5",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (5) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "5   .36  .32  .31  .305   out .275",
+  "raw_air": "see fan"
+ },
+ {
+  "test": "O7",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 177,
+  "restrictors": 2,
+  "o2_initial": "16",
+  "o2_final": "15.5",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 10.0,
+    "cms": 37.2,
+    "src": "cal177"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "blowoff",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "leading '5' in Fan cell is probably 5 cm/s (ignition flow), not pot 5",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (3) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "5   .36  .32  ..305   blowoff fan max 10",
+  "raw_air": ""
+ },
+ {
+  "test": "O8a",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 177,
+  "restrictors": 2,
+  "o2_initial": "15.7",
+  "o2_final": "15.3",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.31,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "leading '5' in Fan cell is probably 5 cm/s (ignition flow), not pot 5",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (3) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "5   .36  .32  .31   extinguished",
+  "raw_air": ""
+ },
+ {
+  "test": "O8b",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 177,
+  "restrictors": 2,
+  "o2_initial": "15.5",
+  "o2_final": "15.2",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.31,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 6.0,
+    "cms": 23.2,
+    "src": "cal177"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "blowoff",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "leading '5' in Fan cell is probably 5 cm/s (ignition flow), not pot 5",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (4) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "5  .36  .32  .31 blowoff fan pot 6.0",
+  "raw_air": ""
+ },
+ {
+  "test": "O9",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 177,
+  "restrictors": 2,
+  "o2_initial": "15",
+  "o2_final": "14.8",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT177; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 4.0,
+    "cms": 15.1,
+    "src": "cal177"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "blowoff",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "leading '5' in Fan cell is probably 5 cm/s (ignition flow), not pot 5",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (3) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "5   .36  .32 blowoff pt 4.0",
+  "raw_air": ""
+ },
+ {
+  "test": "O10",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 213,
+  "restrictors": 2,
+  "o2_initial": "16.7",
+  "o2_final": "16.1",
+  "air_cms": [
+   5.0,
+   2.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.3,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.7,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 10.0,
+    "cms": 20.1,
+    "src": "cal210"
+   }
+  ],
+  "fan_display": [
+   49.0,
+   44.0,
+   41.0,
+   122.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (3) and pot (6) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "49  44  41   122 (1.3   0.7   0.4   0.36   0.32   10)",
+  "raw_air": "5  2   0   max"
+ },
+ {
+  "test": "O11",
+  "pi": "Olson",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 189,
+  "restrictors": 2,
+  "o2_initial": "15.4",
+  "o2_final": "14.8",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.31,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.305,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 6.0,
+    "cms": 20.1,
+    "src": "cal189"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "blowoff",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "leading '5' in Fan cell is probably 5 cm/s (ignition flow), not pot 5",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (5) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "ign 5   0.36   0.32   0.31   0.305   blowoff 6.0",
+  "raw_air": "5   down then blowoff"
+ },
+ {
+  "test": "O12",
+  "pi": "Olson",
+  "material": "3/8\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "clear"
+  },
+  "gmt": 189,
+  "restrictors": 2,
+  "o2_initial": "13.6",
+  "o2_final": "13.5",
+  "air_cms": [],
+  "pot_steps": [
+   {
+    "pot": 1.4,
+    "cms": 5.2,
+    "src": "cal189"
+   },
+   {
+    "pot": 3.0,
+    "cms": 10.1,
+    "src": "cal189"
+   },
+   {
+    "pot": 0.9,
+    "cms": 3.4,
+    "src": "cal189"
+   },
+   {
+    "pot": 0.7,
+    "cms": 2.2,
+    "src": "cal189"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "no-ignition",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "pots 1.4   3   0.9   0.7",
+  "raw_air": "no ign at any flow"
+ },
+ {
+  "test": "O13a",
+  "pi": "Olson",
+  "material": "1/2\" clear PMMA rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.5,
+   "color": "clear"
+  },
+  "gmt": 202,
+  "restrictors": 2,
+  "o2_initial": "15.9",
+  "o2_final": "14.6",
+  "air_cms": [
+   49.0,
+   44.0,
+   42.0,
+   41.0,
+   41.0,
+   40.5
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.3,
+    "cms": 5.9,
+    "src": "cal202"
+   },
+   {
+    "pot": 0.7,
+    "cms": 3.8,
+    "src": "cal202"
+   },
+   {
+    "pot": 0.45,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT202; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT202; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT202; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.31,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT202; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "1.3   0.7   0.45   0.36   0.32   0.31",
+  "raw_air": "49  44  42  41  41  40.5 (5   2   0)"
+ },
+ {
+  "test": "O13b",
+  "pi": "Olson",
+  "material": "1/2\" clear PMMA rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.5,
+   "color": "clear"
+  },
+  "gmt": 202,
+  "restrictors": 2,
+  "o2_initial": "14.6",
+  "o2_final": "14.4",
+  "air_cms": [
+   7.0,
+   4.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.3,
+    "cms": 5.9,
+    "src": "cal202"
+   },
+   {
+    "pot": 0.9,
+    "cms": 4.6,
+    "src": "cal202"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)",
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "1.3   0.9",
+  "raw_air": "7   4? (49   ?)"
+ },
+ {
+  "test": "O14",
+  "pi": "Olson",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 213,
+  "restrictors": 1,
+  "o2_initial": "16.3",
+  "o2_final": "15.3",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   52.0
+  ],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "52   and down",
+  "raw_air": "5 down to ext"
+ },
+ {
+  "test": "O15a",
+  "pi": "Olson",
+  "material": "3/8\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "clear"
+  },
+  "gmt": 209,
+  "restrictors": 2,
+  "o2_initial": "17.1",
+  "o2_final": "16.7",
+  "air_cms": [
+   5.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.3,
+    "cms": 4.6,
+    "src": "cal209"
+   },
+   {
+    "pot": 1.0,
+    "cms": 2.0,
+    "src": "cal209"
+   },
+   {
+    "pot": 0.5,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.35,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   57.5,
+   47.0,
+   42.0,
+   41.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (2) and pot (5) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "57.5   47   42   41 (2.3   1.0   0.5   0.35   0.32)",
+  "raw_air": "5  0"
+ },
+ {
+  "test": "O15b",
+  "pi": "Olson",
+  "material": "3/8\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "clear"
+  },
+  "gmt": 209,
+  "restrictors": 2,
+  "o2_initial": "16.7",
+  "o2_final": "15.6",
+  "air_cms": [
+   5.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.3,
+    "cms": 4.6,
+    "src": "cal209"
+   },
+   {
+    "pot": 0.5,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.35,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.34,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.33,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.31,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.3,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.29,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.28,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.27,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT209; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   57.5,
+   42.0,
+   41.0,
+   40.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (2) and pot (11) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "57.5   42   41   40 (2.3   0.5   0.35   0.34   0.33   0.32   0.31   0.30   0.29   0.28   0.27)",
+  "raw_air": "5   0"
+ },
+ {
+  "test": "O16",
+  "pi": "Olson",
+  "material": "3/8\"clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "clear"
+  },
+  "gmt": 210,
+  "restrictors": 2,
+  "o2_initial": "14.5",
+  "o2_final": "14.5",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.6,
+    "cms": 4.2,
+    "src": "cal210"
+   }
+  ],
+  "fan_display": [
+   60.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)"
+  ],
+  "raw_fan": "60 (2.6)",
+  "raw_air": "5"
+ },
+ {
+  "test": "O17",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 203,
+  "restrictors": 2,
+  "o2_initial": "15.1",
+  "o2_final": "14.3",
+  "air_cms": [
+   3.0,
+   0.0,
+   11.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.3,
+    "cms": 4.3,
+    "src": "cal203"
+   },
+   {
+    "pot": 1.0,
+    "cms": 3.5,
+    "src": "cal203"
+   },
+   {
+    "pot": 0.7,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.5,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 4.0,
+    "cms": 11.1,
+    "src": "cal203"
+   }
+  ],
+  "fan_display": [
+   49.0,
+   46.5,
+   44.0,
+   42.0,
+   41.0,
+   72.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (3) and pot (6) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "49   46.5   44   42  41  72   decr (1.3   1.0   0.7   0.5   0.4   4.0   decr )",
+  "raw_air": "3   0   11"
+ },
+ {
+  "test": "O18",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 209,
+  "restrictors": 2,
+  "o2_initial": "15.2",
+  "o2_final": "14.5",
+  "air_cms": [
+   5.0,
+   2.0,
+   0.0,
+   11.0,
+   2.0,
+   11.0,
+   2.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.3,
+    "cms": 4.6,
+    "src": "cal209"
+   },
+   {
+    "pot": 1.5,
+    "cms": 3.0,
+    "src": "cal209"
+   },
+   {
+    "pot": 1.0,
+    "cms": 2.0,
+    "src": "cal209"
+   },
+   {
+    "pot": 4.0,
+    "cms": 8.1,
+    "src": "cal209"
+   },
+   {
+    "pot": 1.5,
+    "cms": 3.0,
+    "src": "cal209"
+   },
+   {
+    "pot": 4.0,
+    "cms": 8.1,
+    "src": "cal209"
+   },
+   {
+    "pot": 1.5,
+    "cms": 3.0,
+    "src": "cal209"
+   },
+   {
+    "pot": 1.0,
+    "cms": 2.0,
+    "src": "cal209"
+   }
+  ],
+  "fan_display": [
+   57.0,
+   51.0,
+   47.0,
+   72.0,
+   51.0,
+   72.0,
+   51.0,
+   47.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)"
+  ],
+  "raw_fan": "57  51  47  72  51  72  51  47 (2.3   1.5   1.0   4.0   1.5   4.0   1.5   1.0)",
+  "raw_air": "5  2  0  11  2  11  2  0"
+ },
+ {
+  "test": "O19",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 213,
+  "restrictors": 1,
+  "o2_initial": "15.3",
+  "o2_final": "14.6",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   52.0
+  ],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "52   and down",
+  "raw_air": "5 down to ext"
+ },
+ {
+  "test": "O20",
+  "pi": "Olson",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 57,
+  "restrictors": 0,
+  "o2_initial": "16.5",
+  "o2_final": "15.9",
+  "air_cms": [
+   5.0,
+   8.0,
+   38.5
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.3,
+    "cms": 12.9,
+    "src": "cal50"
+   },
+   {
+    "pot": 7.0,
+    "cms": 44.3,
+    "src": "cal50"
+   },
+   {
+    "pot": 8.0,
+    "cms": 49.3,
+    "src": "cal50"
+   },
+   {
+    "pot": 9.0,
+    "cms": 54.4,
+    "src": "cal50"
+   },
+   {
+    "pot": 10.0,
+    "cms": 59.4,
+    "src": "cal50"
+   }
+  ],
+  "fan_display": [
+   49.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "Air (3) and pot (5) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "49 (1.3 pot)   pots 7   8  9   10",
+  "raw_air": "5   8    incr to max 38.5"
+ },
+ {
+  "test": "O21",
+  "pi": "Olson",
+  "material": "3/8\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "clear"
+  },
+  "gmt": 57,
+  "restrictors": 0,
+  "o2_initial": "15.9",
+  "o2_final": "15.4",
+  "air_cms": [
+   28.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.8,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT50; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 7.0,
+    "cms": 44.3,
+    "src": "cal50"
+   },
+   {
+    "pot": 10.0,
+    "cms": 59.4,
+    "src": "cal50"
+   }
+  ],
+  "fan_display": [
+   46.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (3) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "46 (pot 0.8)    pot 7   10",
+  "raw_air": "incr to 28"
+ },
+ {
+  "test": "O22",
+  "pi": "Olson",
+  "material": "1/2\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.5,
+   "color": "clear"
+  },
+  "gmt": 57,
+  "restrictors": 0,
+  "o2_initial": "15.4",
+  "o2_final": "14.9",
+  "air_cms": [
+   4.0,
+   26.5
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.1,
+    "cms": 11.7,
+    "src": "cal50"
+   },
+   {
+    "pot": 5.0,
+    "cms": 33.7,
+    "src": "cal50"
+   }
+  ],
+  "fan_display": [
+   49.0,
+   87.0
+  ],
+  "outcome": "blowoff",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)"
+  ],
+  "raw_fan": "49 (pot 1.1)   blowoff pot 5   out at fan 87",
+  "raw_air": "4 incr to 26.5"
+ },
+ {
+  "test": "P1",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 167,
+  "restrictors": 2,
+  "o2_initial": "17.7",
+  "o2_final": "17.5",
+  "air_cms": [
+   5.0,
+   2.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "",
+  "raw_air": "5  2   slow decr to ext"
+ },
+ {
+  "test": "P2",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 167,
+  "restrictors": 2,
+  "o2_initial": "17.4",
+  "o2_final": "17.2",
+  "air_cms": [],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)",
+   "pot settings written in the Air column"
+  ],
+  "raw_fan": "",
+  "raw_air": "5   2.5   2 (pot .9   .5   .35.  .33)"
+ },
+ {
+  "test": "P3a",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 167,
+  "restrictors": 2,
+  "o2_initial": "17.7",
+  "o2_final": "17.4",
+  "air_cms": [
+   5.0,
+   2.5
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)"
+  ],
+  "raw_fan": "",
+  "raw_air": "5   2.5 (1.15   .5   .35   .33. .32   .315   .31   .3)"
+ },
+ {
+  "test": "P3b",
+  "pi": "Fernandez-Pello",
+  "material": "1/4 clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "clear"
+  },
+  "gmt": 167,
+  "restrictors": 2,
+  "o2_initial": "17.4",
+  "o2_final": "16.8",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)",
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "",
+  "raw_air": "5   very low (0.85   0.32   0.31   0.305   0.30   0.295)"
+ },
+ {
+  "test": "P4",
+  "pi": "Fernandez-Pello",
+  "material": "3/8\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "black"
+  },
+  "gmt": 184,
+  "restrictors": 2,
+  "o2_initial": "18.5",
+  "o2_final": "17.1",
+  "air_cms": [],
+  "pot_steps": [],
+  "fan_display": [
+   48.0,
+   41.0
+  ],
+  "outcome": "unclear('off' = fan off or flame off?)",
+  "issues": [
+   "pot settings written in the Air column"
+  ],
+  "raw_fan": "48   41",
+  "raw_air": "5   pots 0.4   0.36   0.32   0.308   .3   off"
+ },
+ {
+  "test": "P5",
+  "pi": "Fernandez-Pello",
+  "material": "0.5\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.5,
+   "color": "black"
+  },
+  "gmt": 195,
+  "restrictors": 2,
+  "o2_initial": "19.3",
+  "o2_final": "17.6",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.5,
+    "cms": 5.0,
+    "src": "cal195"
+   },
+   {
+    "pot": 5.0,
+    "cms": 14.3,
+    "src": "cal195"
+   },
+   {
+    "pot": 0.9,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.308,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.3,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.29,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.28,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.0,
+    "cms": 0.0,
+    "src": "cal195"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (11) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "Fan pot 1.5 (5cm/s)   0.9   0.4   0.36   0.32   0.308   0.3   0.29   0.28   0 ext",
+  "raw_air": "5 down to ext"
+ },
+ {
+  "test": "P6",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 184,
+  "restrictors": 2,
+  "o2_initial": "18.9",
+  "o2_final": "18.5",
+  "air_cms": [],
+  "pot_steps": [],
+  "fan_display": [
+   48.0,
+   41.0
+  ],
+  "outcome": "unclear('off' = fan off or flame off?)",
+  "issues": [
+   "pot settings written in the Air column"
+  ],
+  "raw_fan": "48   41",
+  "raw_air": "5   pots 0.4   0.36   0.32   0.31   off"
+ },
+ {
+  "test": "P8",
+  "pi": "Fernandez-Pello",
+  "material": "3/8\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "black"
+  },
+  "gmt": 184,
+  "restrictors": 2,
+  "o2_initial": "16.4",
+  "o2_final": "16.3",
+  "air_cms": [
+   5.0,
+   10.0,
+   15.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   48.0,
+   62.0,
+   75.0
+  ],
+  "outcome": "no-ignition",
+  "issues": [],
+  "raw_fan": "48   62   75",
+  "raw_air": "5   would not stay lit   10   15 ibid"
+ },
+ {
+  "test": "P9",
+  "pi": "Fernandez-Pello",
+  "material": "0.5\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.5,
+   "color": "black"
+  },
+  "gmt": 195,
+  "restrictors": 2,
+  "o2_initial": "17.6",
+  "o2_final": "17.1",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.5,
+    "cms": 5.0,
+    "src": "cal195"
+   },
+   {
+    "pot": 5.0,
+    "cms": 14.3,
+    "src": "cal195"
+   },
+   {
+    "pot": 0.9,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.3,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.28,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (8) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "Fan pot 1.5 (5cm/s)   0.9   0.4   0.36   0.32   0.3   0.28 ext",
+  "raw_air": "5 down to ext"
+ },
+ {
+  "test": "P10",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 184,
+  "restrictors": 2,
+  "o2_initial": "17",
+  "o2_final": "16.4",
+  "air_cms": [],
+  "pot_steps": [],
+  "fan_display": [
+   48.0,
+   41.0
+  ],
+  "outcome": "extinguished",
+  "issues": [
+   "pot settings written in the Air column"
+  ],
+  "raw_fan": "48   41",
+  "raw_air": "5   pots 0.4   0.36   0.32   0.31   0.30 extinguished"
+ },
+ {
+  "test": "P12",
+  "pi": "Fernandez-Pello",
+  "material": "3/8\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "black"
+  },
+  "gmt": 210,
+  "restrictors": 2,
+  "o2_initial": "17.5",
+  "o2_final": "16.8",
+  "air_cms": [
+   5.0,
+   3.0,
+   2.0,
+   1.0,
+   0.5
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.6,
+    "cms": 4.2,
+    "src": "cal210"
+   },
+   {
+    "pot": 1.6,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 1.2,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.75,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.5,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.34,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   60.0,
+   52.0,
+   48.0,
+   44.5,
+   42.0,
+   41.5,
+   41.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (5) and pot (8) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "60  52  48  44.5  42  41.5  41 (2.6  1.6  1.2  .75  .5  .4  .36  0.34)",
+  "raw_air": "5   3  2  1   0.5   lower"
+ },
+ {
+  "test": "P13a",
+  "pi": "Fernandez-Pello",
+  "material": "0.5\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.5,
+   "color": "black"
+  },
+  "gmt": 195,
+  "restrictors": 2,
+  "o2_initial": "20.7",
+  "o2_final": "19.1",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.1,
+    "cms": 4.2,
+    "src": "cal195"
+   },
+   {
+    "pot": 5.0,
+    "cms": 14.3,
+    "src": "cal195"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.3,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.28,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.26,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.0,
+    "cms": 0.0,
+    "src": "cal195"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (9) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "Fan pot 1.1 (5cm/s)   0.4   0.36   0.32   0.3   0.28   0.26   0 ext",
+  "raw_air": "5 down to ext"
+ },
+ {
+  "test": "P13b",
+  "pi": "Fernandez-Pello",
+  "material": "0.5\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.5,
+   "color": "black"
+  },
+  "gmt": 195,
+  "restrictors": 2,
+  "o2_initial": "20.6",
+  "o2_final": "20.2",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.3,
+    "cms": 4.6,
+    "src": "cal195"
+   },
+   {
+    "pot": 5.0,
+    "cms": 14.3,
+    "src": "cal195"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT195; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (5) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "Fan pot 1.3 (5cm/s)   0.4   0.36   0.32 ext",
+  "raw_air": "5 down to ext"
+ },
+ {
+  "test": "P14",
+  "pi": "Fernandez-Pello",
+  "material": "1/4 blac rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 174,
+  "restrictors": 2,
+  "o2_initial": "18.4",
+  "o2_final": "18",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   46.0,
+   41.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)",
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "46   41",
+  "raw_air": "5   low (.85   .4   .32)"
+ },
+ {
+  "test": "P15",
+  "pi": "Fernandez-Pello",
+  "material": "1/4 black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 174,
+  "restrictors": 2,
+  "o2_initial": "18",
+  "o2_final": "17.5",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   46.0,
+   41.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)"
+  ],
+  "raw_fan": "46   41",
+  "raw_air": "5   (0.36)"
+ },
+ {
+  "test": "P16",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 203,
+  "restrictors": 2,
+  "o2_initial": "18.2",
+  "o2_final": "17.4",
+  "air_cms": [
+   5.0,
+   8.0,
+   2.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.3,
+    "cms": 4.3,
+    "src": "cal203"
+   },
+   {
+    "pot": 2.8,
+    "cms": 8.1,
+    "src": "cal203"
+   },
+   {
+    "pot": 0.7,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   49.0,
+   62.0,
+   44.0,
+   41.5,
+   41.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (3) and pot (6) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "49  62  44  41.5  41 (pots 1.3   2.8   0.7   0.4   0.36   0.32)",
+  "raw_air": "5  8  2  low"
+ },
+ {
+  "test": "P17",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\"  black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 210,
+  "restrictors": 2,
+  "o2_initial": "16.8",
+  "o2_final": "16.5",
+  "air_cms": [
+   5.0,
+   3.0,
+   2.0,
+   22.0,
+   2.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.6,
+    "cms": 4.2,
+    "src": "cal210"
+   },
+   {
+    "pot": 1.6,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 1.2,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 10.0,
+    "cms": 20.1,
+    "src": "cal210"
+   },
+   {
+    "pot": 1.2,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.34,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   60.0,
+   52.0,
+   48.0,
+   48.0,
+   41.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "impossible fan value(s) [233.0] (fan display max 122; e.g. '80122' = '80 122' merged, '233')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (5) and pot (7) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "60  52  48  233  48  41 (2.6   1.6   1.2   10   1.2   0.36   0.34)",
+  "raw_air": "5   3   2   22   2   low"
+ },
+ {
+  "test": "P18",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 211,
+  "restrictors": 2,
+  "o2_initial": "20",
+  "o2_final": "19",
+  "air_cms": [
+   2.0,
+   0.0,
+   2.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.0,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 2.0,
+    "cms": 3.0,
+    "src": "cal210"
+   },
+   {
+    "pot": 1.0,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 2.0,
+    "cms": 3.0,
+    "src": "cal210"
+   }
+  ],
+  "fan_display": [
+   55.0,
+   47.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "55  47  etc (pot 1  2  1  2   etc)",
+  "raw_air": "2  0  2  0  etc"
+ },
+ {
+  "test": "P19",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 203,
+  "restrictors": 2,
+  "o2_initial": "17.5",
+  "o2_final": "16.7",
+  "air_cms": [
+   5.0,
+   8.0,
+   2.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.3,
+    "cms": 4.3,
+    "src": "cal203"
+   },
+   {
+    "pot": 2.8,
+    "cms": 8.1,
+    "src": "cal203"
+   },
+   {
+    "pot": 0.7,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.4,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 10.0,
+    "cms": 32.2,
+    "src": "cal203"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT203; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   49.0,
+   62.0,
+   44.0,
+   41.5,
+   122.0,
+   41.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (4) and pot (7) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "49  62  44  41.5  122   41 (pots 1.3   2.8   0.7   0.4   0.36   10.   0.32)",
+  "raw_air": "5  8  2  max   0"
+ },
+ {
+  "test": "P20",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 211,
+  "restrictors": 2,
+  "o2_initial": "19",
+  "o2_final": "18.2",
+  "air_cms": [
+   2.0,
+   0.0,
+   2.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.0,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 2.0,
+    "cms": 3.0,
+    "src": "cal210"
+   },
+   {
+    "pot": 1.0,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 2.0,
+    "cms": 3.0,
+    "src": "cal210"
+   }
+  ],
+  "fan_display": [
+   55.0,
+   47.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "55  47  etc (pot 1  2  1  2   etc)",
+  "raw_air": "2  0  2  0  etc"
+ },
+ {
+  "test": "P21a",
+  "pi": "Fernandez-Pello",
+  "material": "1/4 black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 174,
+  "restrictors": 2,
+  "o2_initial": "16.3",
+  "o2_final": "16.3",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   46.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "46",
+  "raw_air": "5"
+ },
+ {
+  "test": "P21b",
+  "pi": "Fernandez-Pello",
+  "material": "1/4\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.25,
+   "color": "black"
+  },
+  "gmt": 174,
+  "restrictors": 2,
+  "o2_initial": "16.3",
+  "o2_final": "16.3",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   46.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "46",
+  "raw_air": "5"
+ },
+ {
+  "test": "P22a",
+  "pi": "Fernandez-Pello",
+  "material": "3/8\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "black"
+  },
+  "gmt": 189,
+  "restrictors": 2,
+  "o2_initial": "20.8",
+  "o2_final": "0.6",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "leading '5' in Fan cell is probably 5 cm/s (ignition flow), not pot 5",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (2) sequences have different lengths; cannot align",
+   "implausible final O2 0.6 (initial 20.8)"
+  ],
+  "raw_fan": "5   0.36   0.32 ext after some time",
+  "raw_air": "5   down to ext"
+ },
+ {
+  "test": "P22b",
+  "pi": "Fernandez-Pello",
+  "material": "3/8\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "black"
+  },
+  "gmt": 189,
+  "restrictors": 2,
+  "o2_initial": "20",
+  "o2_final": "39.1",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.34,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.33,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.31,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "leading '5' in Fan cell is probably 5 cm/s (ignition flow), not pot 5",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (5) sequences have different lengths; cannot align",
+   "implausible final O2 39.1 (initial 20)"
+  ],
+  "raw_fan": "5   p.36   0.34   0.33   0.32   0.31 ext",
+  "raw_air": "5 down to ext"
+ },
+ {
+  "test": "P23",
+  "pi": "Fernandez-Pello",
+  "material": "3/8\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "black"
+  },
+  "gmt": 211,
+  "restrictors": 2,
+  "o2_initial": "18.2",
+  "o2_final": "17",
+  "air_cms": [
+   2.0,
+   0.0,
+   2.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.0,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 2.0,
+    "cms": 3.0,
+    "src": "cal210"
+   },
+   {
+    "pot": 1.0,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 2.0,
+    "cms": 3.0,
+    "src": "cal210"
+   }
+  ],
+  "fan_display": [
+   55.0,
+   47.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "55  47  etc (pot 1  2  1  2   etc)",
+  "raw_air": "2  0  2  0  etc"
+ },
+ {
+  "test": "P24",
+  "pi": "Fernandez-Pello",
+  "material": "3/8\" black rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "black"
+  },
+  "gmt": 211,
+  "restrictors": 2,
+  "o2_initial": "19",
+  "o2_final": "17.5",
+  "air_cms": [
+   2.0,
+   0.0,
+   2.0,
+   0.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.0,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 2.0,
+    "cms": 3.0,
+    "src": "cal210"
+   },
+   {
+    "pot": 1.0,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT210; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 2.0,
+    "cms": 3.0,
+    "src": "cal210"
+   }
+  ],
+  "fan_display": [
+   55.0,
+   47.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "55  47  etc (pot 1  2  1  2   etc)",
+  "raw_air": "2  0  2  0  etc"
+ },
+ {
+  "test": "P25",
+  "pi": "Fernandez-Pello",
+  "material": "3/8\" clear rod",
+  "geometry": {
+   "kind": "PMMA rod",
+   "diameter_in": 0.375,
+   "color": "clear"
+  },
+  "gmt": 189,
+  "restrictors": 2,
+  "o2_initial": "20.9",
+  "o2_final": "20.2",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 0.36,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.34,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.33,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.32,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.31,
+    "cms": null,
+    "src": "below-cal-range(pot<0.5 on GMT189; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "extinguished",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "leading '5' in Fan cell is probably 5 cm/s (ignition flow), not pot 5",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)",
+   "Air (1) and pot (5) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "5   p.36   0.34   0.33   0.32   0.31 ext",
+  "raw_air": "5 down to ext"
+ },
+ {
+  "test": "T1",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 45,
+  "restrictors": 2,
+  "o2_initial": "18.5",
+  "o2_final": "18.5",
+  "air_cms": [
+   10.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   80.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "80",
+  "raw_air": "10"
+ },
+ {
+  "test": "T2",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 45,
+  "restrictors": 2,
+  "o2_initial": "18.5",
+  "o2_final": "18.5",
+  "air_cms": [
+   9.0,
+   5.0,
+   4.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   80.0,
+   59.0,
+   55.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "80   59   55",
+  "raw_air": "9   5   4"
+ },
+ {
+  "test": "T3",
+  "pi": "T'ien",
+  "material": "4 cm spherical section",
+  "geometry": {
+   "kind": "PMMA sphere section"
+  },
+  "gmt": 178,
+  "restrictors": 2,
+  "o2_initial": "17.2",
+  "o2_final": "16.8",
+  "air_cms": [
+   10.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   63.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "63",
+  "raw_air": "10"
+ },
+ {
+  "test": "T4",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 45,
+  "restrictors": 2,
+  "o2_initial": "18.7",
+  "o2_final": "18.7",
+  "air_cms": [
+   9.0,
+   1.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   80.0,
+   46.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "80   46",
+  "raw_air": "9  1"
+ },
+ {
+  "test": "T5",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 100,
+  "restrictors": 2,
+  "o2_initial": "18.8",
+  "o2_final": "18.9",
+  "air_cms": [
+   10.0,
+   2.0,
+   1.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.72,
+    "cms": 10.9,
+    "src": "cal100"
+   },
+   {
+    "pot": 0.5,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT100; fan stalls near 3.8 V)"
+   },
+   {
+    "pot": 0.42,
+    "cms": null,
+    "src": "below-cal-range(pot<1.0 on GMT100; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "2.72   0.50   0.42",
+  "raw_air": "10   2   1"
+ },
+ {
+  "test": "T6",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 100,
+  "restrictors": 2,
+  "o2_initial": "18.8",
+  "o2_final": "18.8",
+  "air_cms": [
+   5.0,
+   2.0,
+   1.0,
+   1.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "",
+  "raw_air": "5  2  1   <1"
+ },
+ {
+  "test": "T7",
+  "pi": "T'ien",
+  "material": "4 cm spherical section",
+  "geometry": {
+   "kind": "PMMA sphere section"
+  },
+  "gmt": 190,
+  "restrictors": 2,
+  "o2_initial": "17.3",
+  "o2_final": "17.1",
+  "air_cms": [
+   10.0,
+   5.0,
+   3.0,
+   1.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.4,
+    "cms": 10.6,
+    "src": "cal190"
+   }
+  ],
+  "fan_display": [
+   67.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "Air (4) and pot (1) sequences have different lengths; cannot align"
+  ],
+  "raw_fan": "3.4   67",
+  "raw_air": "10   5  3  1   decr"
+ },
+ {
+  "test": "T9",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 175,
+  "restrictors": 2,
+  "o2_initial": "16.4",
+  "o2_final": "16.4",
+  "air_cms": [
+   10.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 2.5,
+    "cms": 10.8,
+    "src": "cal175"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "date year 2018 contradicts GMT 2014"
+  ],
+  "raw_fan": "pot 2.5",
+  "raw_air": "10"
+ },
+ {
+  "test": "T10",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 175,
+  "restrictors": 2,
+  "o2_initial": "16.4",
+  "o2_final": "16.5",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.1,
+    "cms": 6.1,
+    "src": "cal175"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "pot 1.1",
+  "raw_air": "5"
+ },
+ {
+  "test": "T11",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 178,
+  "restrictors": 2,
+  "o2_initial": "17.1",
+  "o2_final": "17",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   48.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "48",
+  "raw_air": "5"
+ },
+ {
+  "test": "T12",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 178,
+  "restrictors": 2,
+  "o2_initial": "16.8",
+  "o2_final": "16.9",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.1,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT178; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "pot 1.1",
+  "raw_air": "5"
+ },
+ {
+  "test": "T13",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 100,
+  "restrictors": 2,
+  "o2_initial": "17.5",
+  "o2_final": "17.6",
+  "air_cms": [
+   5.0,
+   1.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "",
+  "raw_air": "5  1"
+ },
+ {
+  "test": "T14",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 178,
+  "restrictors": 2,
+  "o2_initial": "16.9",
+  "o2_final": "16.9",
+  "air_cms": [
+   5.0,
+   3.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "",
+  "raw_air": "5  3"
+ },
+ {
+  "test": "T15",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 45,
+  "restrictors": 0,
+  "o2_initial": "18.7",
+  "o2_final": "18.7",
+  "air_cms": [
+   9.0,
+   29.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "impossible fan value(s) [80122.0] (fan display max 122; e.g. '80122' = '80 122' merged, '233')"
+  ],
+  "raw_fan": "80122",
+  "raw_air": "9   29"
+ },
+ {
+  "test": "T16",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 100,
+  "restrictors": 2,
+  "o2_initial": "17.6",
+  "o2_final": "17.5",
+  "air_cms": [
+   5.0,
+   3.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "",
+  "raw_air": "5  3"
+ },
+ {
+  "test": "T17",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 178,
+  "restrictors": 0,
+  "o2_initial": "16.9",
+  "o2_final": "16.9",
+  "air_cms": [
+   6.0,
+   53.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "",
+  "raw_air": "6   53"
+ },
+ {
+  "test": "T18",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 175,
+  "restrictors": 2,
+  "o2_initial": "17.4",
+  "o2_final": "17.4",
+  "air_cms": [
+   5.0,
+   2.0
+  ],
+  "pot_steps": [],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [
+   "date year 2018 contradicts GMT 2014"
+  ],
+  "raw_fan": "",
+  "raw_air": "5  2"
+ },
+ {
+  "test": "T19",
+  "pi": "T'ien",
+  "material": "1 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 1.0
+  },
+  "gmt": 190,
+  "restrictors": 2,
+  "o2_initial": "17.2",
+  "o2_final": "17.2",
+  "air_cms": [
+   11.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.6,
+    "cms": 11.1,
+    "src": "cal190"
+   }
+  ],
+  "fan_display": [
+   68.5
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)"
+  ],
+  "raw_fan": "68.5   pot 3.6",
+  "raw_air": "11"
+ },
+ {
+  "test": "T20",
+  "pi": "T'ien",
+  "material": "1 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 1.0
+  },
+  "gmt": 190,
+  "restrictors": 2,
+  "o2_initial": "17.2",
+  "o2_final": "17.2",
+  "air_cms": [
+   11.0,
+   3.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.6,
+    "cms": 11.1,
+    "src": "cal190"
+   },
+   {
+    "pot": 0.9,
+    "cms": 3.3,
+    "src": "cal190"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "3.6   0.9",
+  "raw_air": "11   3"
+ },
+ {
+  "test": "T21",
+  "pi": "T'ien",
+  "material": "1 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 1.0
+  },
+  "gmt": 190,
+  "restrictors": 0,
+  "o2_initial": "17.2",
+  "o2_final": "17.2",
+  "air_cms": [
+   11.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 1.6,
+    "cms": null,
+    "src": "below-cal-range(pot<2.0 on GMT183; fan stalls near 3.8 V)"
+   }
+  ],
+  "fan_display": [
+   52.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)",
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)",
+   "pot setting(s) below calibrated range -> flow only bounded (~0-3.75 cm/s)"
+  ],
+  "raw_fan": "1.6 pot   52",
+  "raw_air": "11   max(47)"
+ },
+ {
+  "test": "T22",
+  "pi": "T'ien",
+  "material": "1 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 1.0
+  },
+  "gmt": 190,
+  "restrictors": 2,
+  "o2_initial": "17.1",
+  "o2_final": "17",
+  "air_cms": [
+   10.0,
+   5.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.4,
+    "cms": 10.6,
+    "src": "cal190"
+   },
+   {
+    "pot": 1.7,
+    "cms": 6.1,
+    "src": "cal190"
+   }
+  ],
+  "fan_display": [],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "3.4   1.7",
+  "raw_air": "10   5"
+ },
+ {
+  "test": "T23",
+  "pi": "T'ien",
+  "material": "2 cm Sibal   moved igniter",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 190,
+  "restrictors": 2,
+  "o2_initial": "17.2",
+  "o2_final": "17.3",
+  "air_cms": [
+   10.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.3,
+    "cms": 10.3,
+    "src": "cal190"
+   }
+  ],
+  "fan_display": [
+   66.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)"
+  ],
+  "raw_fan": "3.3   66",
+  "raw_air": "10"
+ },
+ {
+  "test": "T24",
+  "pi": "T'ien",
+  "material": "1 cm SIBAL   top side ign",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 1.0
+  },
+  "gmt": 190,
+  "restrictors": 2,
+  "o2_initial": "18.2",
+  "o2_final": "18.2",
+  "air_cms": [
+   10.0
+  ],
+  "pot_steps": [
+   {
+    "pot": 3.3,
+    "cms": 10.3,
+    "src": "cal190"
+   }
+  ],
+  "fan_display": [
+   66.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "fan cell mixes pot settings and fan displays (parenthetical = the other unit)"
+  ],
+  "raw_fan": "3.3 66",
+  "raw_air": "10"
+ },
+ {
+  "test": "T25",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 216,
+  "restrictors": 1,
+  "o2_initial": "20.8",
+  "o2_final": "20.7",
+  "air_cms": [
+   5.0,
+   2.5
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   53.0,
+   45.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "53   45",
+  "raw_air": "5   2.5"
+ },
+ {
+  "test": "T26",
+  "pi": "T'ien",
+  "material": "2 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 2.0
+  },
+  "gmt": 216,
+  "restrictors": 1,
+  "o2_initial": "20.8",
+  "o2_final": "20.7",
+  "air_cms": [
+   5.0,
+   2.5
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   53.0,
+   45.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "53   45",
+  "raw_air": "5   2.5"
+ },
+ {
+  "test": "T27",
+  "pi": "T'ien",
+  "material": "1 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 1.0
+  },
+  "gmt": 216,
+  "restrictors": 1,
+  "o2_initial": "20.7",
+  "o2_final": "20.6",
+  "air_cms": [
+   5.0,
+   2.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   53.0,
+   45.0
+  ],
+  "outcome": "not-stated",
+  "issues": [],
+  "raw_fan": "53   45",
+  "raw_air": "5   2"
+ },
+ {
+  "test": "T28a",
+  "pi": "T'ien",
+  "material": "1 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 1.0
+  },
+  "gmt": 216,
+  "restrictors": 1,
+  "o2_initial": "20.7",
+  "o2_final": "0.9",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   53.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "implausible final O2 0.9 (initial 20.7)"
+  ],
+  "raw_fan": "53",
+  "raw_air": "5"
+ },
+ {
+  "test": "T28b",
+  "pi": "T'ien",
+  "material": "1 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 1.0
+  },
+  "gmt": 216,
+  "restrictors": 1,
+  "o2_initial": "20.7",
+  "o2_final": "40.4",
+  "air_cms": [
+   5.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   53.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "implausible final O2 40.4 (initial 20.7)"
+  ],
+  "raw_fan": "53",
+  "raw_air": "5"
+ },
+ {
+  "test": "T29",
+  "pi": "T'ien",
+  "material": "1 cm SIBAL",
+  "geometry": {
+   "kind": "SIBAL fabric",
+   "width_cm": 1.0
+  },
+  "gmt": 216,
+  "restrictors": 1,
+  "o2_initial": "20.7",
+  "o2_final": "20.5",
+  "air_cms": [
+   5.0,
+   2.0
+  ],
+  "pot_steps": [],
+  "fan_display": [
+   53.0,
+   43.0
+  ],
+  "outcome": "not-stated",
+  "issues": [
+   "Air cell contains a parenthetical (fan displays or pots, not cm/s)",
+   "qualitative step ('down to ext', 'low', 'incr to', 'etc', '<1', '?')"
+  ],
+  "raw_fan": "53   43",
+  "raw_air": "5   2(?)"
+ }
+]

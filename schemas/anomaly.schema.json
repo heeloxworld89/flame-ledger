@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-schema-version": "0.1.0",
+  "additionalProperties": false,
+  "description": "07_data_plan §4. Every null in a required field has >= 1 anomaly naming that field.",
+  "properties": {
+    "anomaly_id": {
+      "pattern": "^A-\\d{4,}$",
+      "title": "Anomaly Id",
+      "type": "string"
+    },
+    "adapter": {
+      "enum": [
+        "bass2",
+        "flex"
+      ],
+      "title": "Adapter",
+      "type": "string"
+    },
+    "run_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Run Id"
+    },
+    "field": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Field"
+    },
+    "source_id": {
+      "title": "Source Id",
+      "type": "string"
+    },
+    "locator": {
+      "title": "Locator",
+      "type": "string"
+    },
+    "raw": {
+      "title": "Raw",
+      "type": "string"
+    },
+    "reason_code": {
+      "enum": [
+        "O2_CORRUPT_BLANK_RAW",
+        "O2_MISSING",
+        "DATE_YEAR_ARTIFACT",
+        "GMT_DATE_CONFLICT",
+        "FAN_MERGED_CELL",
+        "FAN_OUT_OF_RANGE",
+        "UNIT_SWAP_PAREN",
+        "LEADING_5_CMS",
+        "POT_IN_AIR_COL",
+        "SEQ_LENGTH_MISMATCH",
+        "QUALITATIVE_STEP",
+        "TRANSIENT_AIR_READING",
+        "BELOW_CALIBRATION",
+        "CAL_DAY_MISSING",
+        "CAL_RESTRICTOR_MISSING",
+        "CAL_BLOCK_AMBIGUOUS",
+        "CAL_BLOCK_DUPLICATE",
+        "CAL_LABEL_CONFLICT",
+        "SETPOINT_VS_READING",
+        "LE_VS_FULL_BLOWOFF",
+        "NOT_IN_APPENDIX_A",
+        "JOIN_KEY_CONFLICT",
+        "CSV_TM_VALUE_DIFF",
+        "FLOW_CONFIG_CONFLICT",
+        "CENSORED_CO",
+        "NEGATIVE_CO",
+        "SAMPLE_REUSE",
+        "OUTCOME_UNSTATED",
+        "OUTCOME_CONFLICT",
+        "PRESSURE_NOT_STATED",
+        "LIMIT_READING_UNRESOLVED",
+        "FLEX_DUPLICATE_IDENTIFIER",
+        "FLEX_ZERO_PRESSURE",
+        "FLEX_COMPOSITION_SUM",
+        "FLEX_EXTINCTION_NO_DEXT",
+        "FLEX_UNIT_UNTRUSTED",
+        "FLEX_APPROXIMATE_VALUE"
+      ],
+      "title": "Reason Code",
+      "type": "string"
+    },
+    "reason": {
+      "title": "Reason",
+      "type": "string"
+    },
+    "resolution": {
+      "enum": [
+        "excluded_from_panel",
+        "null_with_reason",
+        "value_from_alt_source",
+        "bounded",
+        "flagged_only",
+        "needs_review"
+      ],
+      "title": "Resolution",
+      "type": "string"
+    },
+    "value_used": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Value Used"
+    },
+    "alternatives": {
+      "items": {
+        "additionalProperties": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "type": "object"
+      },
+      "title": "Alternatives",
+      "type": "array"
+    },
+    "severity": {
+      "enum": [
+        "blocks_hero",
+        "affects_field",
+        "cosmetic"
+      ],
+      "title": "Severity",
+      "type": "string"
+    },
+    "detected_by": {
+      "title": "Detected By",
+      "type": "string"
+    },
+    "status": {
+      "default": "open",
+      "enum": [
+        "open",
+        "resolved",
+        "wont_fix"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "reviewer": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reviewer"
+    }
+  },
+  "required": [
+    "anomaly_id",
+    "adapter",
+    "run_id",
+    "field",
+    "source_id",
+    "locator",
+    "raw",
+    "reason_code",
+    "reason",
+    "resolution",
+    "value_used",
+    "alternatives",
+    "severity",
+    "detected_by",
+    "status",
+    "reviewer"
+  ],
+  "title": "Anomaly",
+  "type": "object"
+}

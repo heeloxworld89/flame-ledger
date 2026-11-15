@@ -1,0 +1,1069 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-schema-version": "0.1.0",
+  "$defs": {
+    "FlowStep": {
+      "additionalProperties": false,
+      "description": "One token of a parsed Fan/Air cell sequence (07_data_plan §1.4, rules R1-R10).",
+      "properties": {
+        "index": {
+          "minimum": 0,
+          "title": "Index",
+          "type": "integer"
+        },
+        "token_raw": {
+          "title": "Token Raw",
+          "type": "string"
+        },
+        "cell": {
+          "enum": [
+            "csv_fan",
+            "csv_air",
+            "tm_fan",
+            "tm_air",
+            "tm_observation"
+          ],
+          "title": "Cell",
+          "type": "string"
+        },
+        "unit_role": {
+          "enum": [
+            "air_display_cms",
+            "pot",
+            "fan_display",
+            "cms_explicit",
+            "qualitative",
+            "invalid"
+          ],
+          "title": "Unit Role",
+          "type": "string"
+        },
+        "rule": {
+          "description": "R1..R10 or a named qualitative rule",
+          "title": "Rule",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "u_cm_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "transform": {
+          "description": "Named pre-normalisation rewrites applied, in order",
+          "items": {
+            "type": "string"
+          },
+          "title": "Transform",
+          "type": "array"
+        },
+        "flags": {
+          "description": "e.g. transient, superseded_by:tm_reading",
+          "items": {
+            "type": "string"
+          },
+          "title": "Flags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "index",
+        "token_raw",
+        "cell",
+        "unit_role",
+        "rule",
+        "value",
+        "u_cm_s",
+        "transform",
+        "flags"
+      ],
+      "title": "FlowStep",
+      "type": "object"
+    },
+    "Interval": {
+      "additionalProperties": false,
+      "description": "A closed interval with its derivation. Calibrated flows and O2 ranges are ALWAYS intervals, never points.",
+      "properties": {
+        "lo": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Lo"
+        },
+        "hi": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Hi"
+        },
+        "mid": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mid"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "method": {
+          "enum": [
+            "logged_air_display",
+            "calibrated_same_day",
+            "calibrated_bracketed_days",
+            "bound_below_calibration",
+            "cms_explicit",
+            "derived",
+            "none"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "prov": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "title": "Prov",
+          "type": "array"
+        },
+        "transform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Transform"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "enum": [
+                "high",
+                "medium",
+                "low"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        }
+      },
+      "required": [
+        "lo",
+        "hi",
+        "mid",
+        "unit",
+        "method",
+        "prov",
+        "transform",
+        "confidence"
+      ],
+      "title": "Interval",
+      "type": "object"
+    },
+    "LimitPoint": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "not": {
+              "properties": {
+                "geometry_class": {
+                  "const": "rod_concurrent_stagnation"
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "stretch_last_stable_a_per_s": {
+                "type": "null"
+              },
+              "stretch_at_limit_a_per_s": {
+                "type": "null"
+              },
+              "stretch_r": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "excluded_from_hero": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "exclusion_reason": {
+                "minLength": 1,
+                "type": "string"
+              }
+            }
+          }
+        }
+      ],
+      "description": "A derived limit point. Feeds Panel A. Ignition failures are their own layer, never on the extinction boundary\nand never the reported minimum. Stretch fields exist only for rod_concurrent_stagnation.",
+      "properties": {
+        "point_id": {
+          "title": "Point Id",
+          "type": "string"
+        },
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "run_id": {
+          "title": "Run Id",
+          "type": "string"
+        },
+        "adapter": {
+          "enum": [
+            "bass2",
+            "flex"
+          ],
+          "title": "Adapter",
+          "type": "string"
+        },
+        "branch": {
+          "enum": [
+            "quench",
+            "blowoff",
+            "ignition_failure",
+            "extinction_diameter"
+          ],
+          "title": "Branch",
+          "type": "string"
+        },
+        "kind": {
+          "description": "full | leading_edge | local | quench_low_flow | flex_extinction ...",
+          "title": "Kind",
+          "type": "string"
+        },
+        "geometry_class": {
+          "enum": [
+            "rod_concurrent_stagnation",
+            "rod_opposed",
+            "film_opposed",
+            "slab_opposed",
+            "fabric_concurrent",
+            "sphere_section",
+            "nomex_fabric",
+            "candle",
+            "droplet"
+          ],
+          "title": "Geometry Class",
+          "type": "string"
+        },
+        "u_last_stable_cm_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "u_at_limit_cm_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "stretch_last_stable_a_per_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "a = (3/2)(U/r)(r/r0)^0.5 (TM Sec. 6.1) at the last stable flow. rod_concurrent_stagnation only"
+        },
+        "stretch_at_limit_a_per_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Same transform at the flow where the limit occurred. rod_concurrent_stagnation only"
+        },
+        "stretch_r": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/StretchRadius"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required whenever a stretch field is set"
+        },
+        "x_value": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Generic x for non-BASS heroes (e.g. FLEX d_ext/d0)"
+        },
+        "bound_below_calibration": {
+          "default": false,
+          "description": "True iff a flow interval is only an upper bound (method bound_below_calibration, e.g. GMT 177 quench <= 8.56 cm/s). The UI draws an upper-bound glyph, never a dot with symmetric error bars.",
+          "title": "Bound Below Calibration",
+          "type": "boolean"
+        },
+        "o2_pct": {
+          "$ref": "#/$defs/SourcedValue"
+        },
+        "o2_interval": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "is_reburn": {
+          "default": false,
+          "title": "Is Reburn",
+          "type": "boolean"
+        },
+        "excluded_from_hero": {
+          "default": false,
+          "title": "Excluded From Hero",
+          "type": "boolean"
+        },
+        "exclusion_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Exclusion Reason"
+        },
+        "basis": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "minItems": 1,
+          "title": "Basis",
+          "type": "array"
+        }
+      },
+      "required": [
+        "point_id",
+        "record_id",
+        "run_id",
+        "adapter",
+        "branch",
+        "kind",
+        "geometry_class",
+        "u_last_stable_cm_s",
+        "u_at_limit_cm_s",
+        "stretch_last_stable_a_per_s",
+        "stretch_at_limit_a_per_s",
+        "stretch_r",
+        "x_value",
+        "bound_below_calibration",
+        "o2_pct",
+        "o2_interval",
+        "is_reburn",
+        "excluded_from_hero",
+        "exclusion_reason",
+        "basis"
+      ],
+      "title": "LimitPoint",
+      "type": "object"
+    },
+    "Meta": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_name": {
+          "title": "Schema Name",
+          "type": "string"
+        },
+        "schema_version": {
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "placeholder": {
+          "title": "Placeholder",
+          "type": "boolean"
+        },
+        "placeholder_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Placeholder Reason"
+        },
+        "generated_by": {
+          "title": "Generated By",
+          "type": "string"
+        },
+        "generated_at": {
+          "title": "Generated At",
+          "type": "string"
+        },
+        "adapter": {
+          "anyOf": [
+            {
+              "enum": [
+                "bass2",
+                "flex"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Adapter"
+        },
+        "dataset_status": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dataset Status"
+        },
+        "config": {
+          "additionalProperties": true,
+          "title": "Config",
+          "type": "object"
+        },
+        "inputs_sha256": {
+          "additionalProperties": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "title": "Inputs Sha256",
+          "type": "object"
+        }
+      },
+      "required": [
+        "schema_name",
+        "schema_version",
+        "placeholder",
+        "placeholder_reason",
+        "generated_by",
+        "generated_at",
+        "adapter",
+        "dataset_status",
+        "config",
+        "inputs_sha256"
+      ],
+      "title": "Meta",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "description": "Where one value came from. `quote` is verbatim (whitespace collapsed to single spaces, nothing else).",
+      "properties": {
+        "source_id": {
+          "description": "Key in config.SOURCES or a passage/source registry id",
+          "pattern": "^[a-z0-9_]+$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_file": {
+          "description": "Path relative to repo root, or a URL for non-local sources",
+          "title": "Source File",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "locator": {
+          "description": "e.g. csv:row=57;col=Fan display | pdf:page=119;printed=111;table=A.5;row=O8b;col=...",
+          "minLength": 1,
+          "title": "Locator",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id",
+        "source_file",
+        "sha256",
+        "locator",
+        "quote"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Record": {
+      "additionalProperties": false,
+      "description": "The ONE normalized per-run record. Both Bass2Adapter and FlexAdapter emit exactly this.",
+      "properties": {
+        "record_id": {
+          "pattern": "^(bass2|flex):[A-Za-z0-9_-]+$",
+          "title": "Record Id",
+          "type": "string"
+        },
+        "adapter": {
+          "enum": [
+            "bass2",
+            "flex"
+          ],
+          "title": "Adapter",
+          "type": "string"
+        },
+        "investigation_id": {
+          "pattern": "^PSI-\\d+$",
+          "title": "Investigation Id",
+          "type": "string"
+        },
+        "run_id": {
+          "title": "Run Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "extracted",
+            "needs_review",
+            "unextracted"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "pi": {
+          "$ref": "#/$defs/SourcedValue"
+        },
+        "test_date": {
+          "$ref": "#/$defs/SourcedValue"
+        },
+        "material": {
+          "$ref": "#/$defs/SourcedValue"
+        },
+        "geometry_class": {
+          "$ref": "#/$defs/SourcedValue"
+        },
+        "o2_start_pct": {
+          "$ref": "#/$defs/SourcedValue"
+        },
+        "o2_end_pct": {
+          "$ref": "#/$defs/SourcedValue"
+        },
+        "pressure_kpa": {
+          "$ref": "#/$defs/SourcedValue"
+        },
+        "pressure_psi": {
+          "$ref": "#/$defs/SourcedValue"
+        },
+        "flow_steps": {
+          "items": {
+            "$ref": "#/$defs/FlowStep"
+          },
+          "title": "Flow Steps",
+          "type": "array"
+        },
+        "u_inf_cm_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Flow at the terminal event, if any"
+        },
+        "outcome_class": {
+          "enum": [
+            "ignition_failure",
+            "extinction",
+            "blowoff",
+            "no_terminal_event",
+            "unknown",
+            "disruption",
+            "burnout"
+          ],
+          "title": "Outcome Class",
+          "type": "string"
+        },
+        "outcome_evidence": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "title": "Outcome Evidence",
+          "type": "array"
+        },
+        "extinction_mode": {
+          "anyOf": [
+            {
+              "enum": [
+                "quench_low_flow",
+                "flow_off",
+                "turndown_overshoot",
+                "sample_consumed",
+                "unspecified"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Extinction Mode"
+        },
+        "blowoff_kind": {
+          "anyOf": [
+            {
+              "enum": [
+                "full",
+                "leading_edge",
+                "local"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Blowoff Kind"
+        },
+        "limit_points": {
+          "items": {
+            "$ref": "#/$defs/LimitPoint"
+          },
+          "title": "Limit Points",
+          "type": "array"
+        },
+        "reburn": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reburn"
+        },
+        "reburn_of": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reburn Of",
+          "type": "array"
+        },
+        "adapter_fields": {
+          "additionalProperties": {
+            "$ref": "#/$defs/SourcedValue"
+          },
+          "description": "Adapter-specific leaves. BASS-II: co_end_ppm, sample_number, flow_restrictor ... FLEX: d0_mm, d_ext_mm, burning_rate, x_he_pct ...",
+          "title": "Adapter Fields",
+          "type": "object"
+        },
+        "anomaly_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Anomaly Ids",
+          "type": "array"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Confidence",
+          "type": "string"
+        },
+        "confidence_reasons": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Confidence Reasons",
+          "type": "array"
+        },
+        "provenance": {
+          "$ref": "#/$defs/RecordProvenanceSummary"
+        }
+      },
+      "required": [
+        "record_id",
+        "adapter",
+        "investigation_id",
+        "run_id",
+        "status",
+        "pi",
+        "test_date",
+        "material",
+        "geometry_class",
+        "o2_start_pct",
+        "o2_end_pct",
+        "pressure_kpa",
+        "pressure_psi",
+        "flow_steps",
+        "u_inf_cm_s",
+        "outcome_class",
+        "outcome_evidence",
+        "extinction_mode",
+        "blowoff_kind",
+        "limit_points",
+        "reburn",
+        "reburn_of",
+        "adapter_fields",
+        "anomaly_ids",
+        "confidence",
+        "confidence_reasons",
+        "provenance"
+      ],
+      "title": "Record",
+      "type": "object"
+    },
+    "RecordProvenanceSummary": {
+      "additionalProperties": false,
+      "description": "Record-level summary block (bass2-rebuild skill contract).",
+      "properties": {
+        "psi_row_id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Psi Row Id"
+        },
+        "raw_cell_text": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Raw Cell Text",
+          "type": "object"
+        },
+        "tm_appendix_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tm Appendix Ref"
+        },
+        "fan_calibration_applied": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  }
+                ]
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fan Calibration Applied"
+        },
+        "notes": {
+          "description": "Anomaly ids",
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "psi_row_id",
+        "raw_cell_text",
+        "tm_appendix_ref",
+        "fan_calibration_applied",
+        "notes"
+      ],
+      "title": "RecordProvenanceSummary",
+      "type": "object"
+    },
+    "SourcedValue": {
+      "additionalProperties": false,
+      "description": "Every leaf value in a record or card. Derived values carry prov for EVERY input plus a `transform`.",
+      "else": {
+        "properties": {
+          "prov": {
+            "minItems": 1
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "value": {
+            "type": "null"
+          }
+        }
+      },
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "prov": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "title": "Prov",
+          "type": "array"
+        },
+        "transform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Function@version(args), e.g. calibrate.fan_to_cms@v1(block='2014-177', restrictor=2)",
+          "title": "Transform"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "enum": [
+                "high",
+                "medium",
+                "low"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        },
+        "null_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required when value is null. 'unknown' and 'unstated' are different things.",
+          "title": "Null Reason"
+        }
+      },
+      "required": [
+        "value",
+        "unit",
+        "prov",
+        "transform",
+        "confidence",
+        "null_reason"
+      ],
+      "then": {
+        "properties": {
+          "null_reason": {
+            "minLength": 1,
+            "type": "string"
+          }
+        }
+      },
+      "title": "SourcedValue",
+      "type": "object"
+    },
+    "StretchRadius": {
+      "additionalProperties": false,
+      "description": "The rod radius used to turn flow into stretch, recorded so the transform is reproducible (07 §1.2).",
+      "properties": {
+        "r_cm": {
+          "exclusiveMinimum": 0,
+          "title": "R Cm",
+          "type": "number"
+        },
+        "r0_cm": {
+          "description": "TM Sec. 6.1 reference radius, 0.318 cm",
+          "exclusiveMinimum": 0,
+          "title": "R0 Cm",
+          "type": "number"
+        },
+        "convention": {
+          "description": "TM's own rounding (0.318/0.476/0.635) or D/2",
+          "enum": [
+            "tm_rounded",
+            "exact_d_over_2"
+          ],
+          "title": "Convention",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "r_cm",
+        "r0_cm",
+        "convention",
+        "source"
+      ],
+      "title": "StretchRadius",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "$ref": "#/$defs/Meta"
+    },
+    "records": {
+      "items": {
+        "$ref": "#/$defs/Record"
+      },
+      "title": "Records",
+      "type": "array"
+    }
+  },
+  "required": [
+    "meta",
+    "records"
+  ],
+  "title": "RecordsFile",
+  "type": "object"
+}

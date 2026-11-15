@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-schema-version": "0.1.0",
+  "additionalProperties": false,
+  "description": "Where one value came from. `quote` is verbatim (whitespace collapsed to single spaces, nothing else).",
+  "properties": {
+    "source_id": {
+      "description": "Key in config.SOURCES or a passage/source registry id",
+      "pattern": "^[a-z0-9_]+$",
+      "title": "Source Id",
+      "type": "string"
+    },
+    "source_file": {
+      "description": "Path relative to repo root, or a URL for non-local sources",
+      "title": "Source File",
+      "type": "string"
+    },
+    "sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Sha256",
+      "type": "string"
+    },
+    "locator": {
+      "description": "e.g. csv:row=57;col=Fan display | pdf:page=119;printed=111;table=A.5;row=O8b;col=...",
+      "minLength": 1,
+      "title": "Locator",
+      "type": "string"
+    },
+    "quote": {
+      "maxLength": 400,
+      "minLength": 1,
+      "title": "Quote",
+      "type": "string"
+    }
+  },
+  "required": [
+    "source_id",
+    "source_file",
+    "sha256",
+    "locator",
+    "quote"
+  ],
+  "title": "Provenance",
+  "type": "object"
+}

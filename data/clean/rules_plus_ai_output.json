@@ -1,0 +1,2434 @@
+{
+ "method": "rules@v1 + ai (unresolved rows only, verified quotes)",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-11-15T00:18+06:00",
+ "n_runs": 129,
+ "runs": [
+  {
+   "run_id": "B1",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=111;printed=103;table=A.1;row=B1;col=Test observations and anomalies",
+     "quote": "Ignited very quickly, turned flow off after spread halfway; flame extinguished very quickly; and sooty with blue leading edge"
+    }
+   ],
+   "extinction_mode": "flow_off",
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 22.2,
+   "extinction_o2_pct": 22.2,
+   "fan_setting_raw": null,
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.1, PDF p. 111"
+  },
+  {
+   "run_id": "B2",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": null,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B3",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 21.8,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B4",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 22.2,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B5",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 21.9,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B6",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=112;printed=104;table=A.1;row=B6;col=Test observations and anomalies",
+     "quote": "5 cm/s, did not reach 10 cm/s before end of sample, complete burnout, HCl –>0.3"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 21.0,
+   "o2_end_pct": 20.9,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B7",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 22.1,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B8",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=112;printed=104;table=A.1;row=B8;col=Test observations and anomalies",
+     "quote": "Spread at 10 cm/s, did not blowoff"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 21.0,
+   "o2_end_pct": 20.5,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B9",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=112;printed=104;table=A.1;row=B9;col=Test observations and anomalies",
+     "quote": "Steady burning at 2 cm/s, extinguished at 0.35"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 21.0,
+   "o2_end_pct": 20.9,
+   "extinction_o2_pct": 20.9,
+   "fan_setting_raw": "0.35",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B10",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=111;printed=103;table=A.1;row=B10;col=Test observations and anomalies",
+     "quote": "Multiple velocities for steady spread, extinguished at pot 0.35"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 21.0,
+   "o2_end_pct": 20.8,
+   "extinction_o2_pct": 20.8,
+   "fan_setting_raw": "0.35",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.1, PDF p. 111"
+  },
+  {
+   "run_id": "B11",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=111;printed=103;table=A.1;row=B11;col=Test observations and anomalies",
+     "quote": "Multiple velocities for steady spread, extinguished at pot 0.35"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 21.0,
+   "o2_end_pct": 20.7,
+   "extinction_o2_pct": 20.7,
+   "fan_setting_raw": "0.35",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.1, PDF p. 111"
+  },
+  {
+   "run_id": "B12",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 22.1,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.1, PDF p. 111"
+  },
+  {
+   "run_id": "B13",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=111;printed=103;table=A.1;row=B13;col=Test observations and anomalies",
+     "quote": "Multiple velocities for steady spread, extinguished at pot 0.35"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 21.0,
+   "o2_end_pct": 20.5,
+   "extinction_o2_pct": 20.5,
+   "fan_setting_raw": "0.35",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.1, PDF p. 111"
+  },
+  {
+   "run_id": "B14",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=111;printed=103;table=A.1;row=B14;col=Test observations and anomalies",
+     "quote": "HCl O, only brief ignition, flame extinguished"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 15.0,
+   "o2_end_pct": null,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.1, PDF p. 111"
+  },
+  {
+   "run_id": "B15",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=111;printed=103;table=A.1;row=B15;col=Test observations and anomalies",
+     "quote": "Spread at 10 cm/s, did not blowoff"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 21.0,
+   "o2_end_pct": 20.8,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.1, PDF p. 111"
+  },
+  {
+   "run_id": "B16",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=111;printed=103;table=A.1;row=B16;col=Test observations and anomalies",
+     "quote": "HCl 1.1 > 1.3; flame quenched after prolonged burn at 0.4 pot, one-sided flame; spread to top"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.3,
+   "o2_end_pct": 17.2,
+   "extinction_o2_pct": 17.2,
+   "fan_setting_raw": "0.4",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI air cell",
+   "tm_ref": "Table A.1, PDF p. 111"
+  },
+  {
+   "run_id": "B17",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=111;printed=103;table=A.1;row=B17;col=Test observations and anomalies",
+     "quote": "Burned steadily at higher flows, extinguished just as we reached a pot of 0.4; vapor jetting more"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.5,
+   "o2_end_pct": 17.4,
+   "extinction_o2_pct": 17.4,
+   "fan_setting_raw": "0.4",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.1, PDF p. 111"
+  },
+  {
+   "run_id": "B18",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=112;printed=104;table=A.1;row=B18;col=Test observations and anomalies",
+     "quote": "HCl 0.6 > 0.9, flame blew out at a fan pot of 7.0"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": "full",
+   "o2_start_pct": 17.4,
+   "o2_end_pct": 17.4,
+   "extinction_o2_pct": 17.4,
+   "fan_setting_raw": "7.0",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B19",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=112;printed=104;table=A.1;row=B19;col=Test observations and anomalies",
+     "quote": "HCl 1.3 > 1.4; flame blew out at a pot of 6.0"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": "full",
+   "o2_start_pct": 17.3,
+   "o2_end_pct": 17.2,
+   "extinction_o2_pct": 17.2,
+   "fan_setting_raw": "6.0",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B20",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=112;printed=104;table=A.1;row=B20;col=Test observations and anomalies",
+     "quote": "HCl 0.9 > 1.1; flame burned entire sample"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 17.4,
+   "o2_end_pct": 17.4,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B21",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=112;printed=104;table=A.1;row=B21;col=Test observations and anomalies",
+     "quote": "fan pot turned down slowly after flame; spreads halfway; flame goes out at 0.355 pot setting"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.8,
+   "o2_end_pct": 20.6,
+   "extinction_o2_pct": 20.6,
+   "fan_setting_raw": "0.355",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.1, PDF p. 112"
+  },
+  {
+   "run_id": "B22",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=112;printed=104;table=A.1;row=B22;col=Test observations and anomalies",
+     "quote": "then decreased flow in step, fan pot 1.7, 0.5, 0.4, 0.36 (flame out)"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.7,
+   "o2_end_pct": 20.5,
+   "extinction_o2_pct": 20.5,
+   "fan_setting_raw": "40.5",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.1, PDF p. 112",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "F1",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=113;printed=105;table=A.2;row=F1;col=Test observations and anomalies",
+     "quote": "Ignited briefly but did not spread at all and extinguished while the igniter was still on"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 22.2,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.2, PDF p. 113"
+  },
+  {
+   "run_id": "F2",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=113;printed=105;table=A.2;row=F2;col=Test observations and anomalies",
+     "quote": "Tried to ignite, flame would not sustain"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 21.0,
+   "o2_end_pct": 21.0,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.2, PDF p. 113"
+  },
+  {
+   "run_id": "F3",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 21.7,
+   "o2_end_pct": null,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.2, PDF p. 113",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "F4",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=113;printed=105;table=A.2;row=F4;col=Test observations and anomalies",
+     "quote": "flow in increments: potentiometers 0.6, 0.4, 0.35, 0.32, 0.31, 0.305 flame extinguished"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.4,
+   "o2_end_pct": 17.4,
+   "extinction_o2_pct": 17.4,
+   "fan_setting_raw": "0.305",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.2, PDF p. 113",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "M1",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=116;printed=108;table=A.4;row=M1;col=Test observations and anomalies",
+     "quote": "of sample when we ran out of camera card, and put flame out by turning off flow"
+    }
+   ],
+   "extinction_mode": "flow_off",
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 21.9,
+   "extinction_o2_pct": 21.9,
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 116",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "M2",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=117;printed=109;table=A.4;row=M2;col=Test observations and anomalies",
+     "quote": "very dim, so increased flow to 14 cm/s, but it self- extinguished"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 21.2,
+   "extinction_o2_pct": 21.2,
+   "fan_setting_raw": "84",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 117",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "M3",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=117;printed=109;table=A.4;row=M3;col=Test observations and anomalies",
+     "quote": "Extinguished at 18 cm/s; HCl 0.6 > 2.6"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.8,
+   "o2_end_pct": 19.7,
+   "extinction_o2_pct": 19.7,
+   "fan_setting_raw": null,
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 117"
+  },
+  {
+   "run_id": "M4",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=117;printed=109;table=A.4;row=M4;col=Test observations and anomalies",
+     "quote": "6 min at pot settings of 1.7, 1.0, and 0.55; finally extinguished by turning pot down to 0.3"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 21.8,
+   "o2_end_pct": 19.8,
+   "extinction_o2_pct": 19.8,
+   "fan_setting_raw": "0.3",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.4, PDF p. 117"
+  },
+  {
+   "run_id": "M5",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=117;printed=109;table=A.4;row=M5;col=Test observations and anomalies",
+     "quote": "to 10 cm/s, then further down in increments to 5 cm/s; extinguished at 5 cm/s after prolonged flashing; during soot cleaning, Rick noticed"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 19.0,
+   "extinction_o2_pct": 19.0,
+   "fan_setting_raw": "5",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 117",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "M6",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 21.8,
+   "o2_end_pct": 20.7,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.4, PDF p. 117",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "M7",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=117;printed=109;table=A.4;row=M7;col=Test observations and anomalies",
+     "quote": "18 min burn; burned entire sample; HCl 2.2 > 3.9"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.9,
+   "o2_end_pct": 18.4,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.4, PDF p. 117"
+  },
+  {
+   "run_id": "M8",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=117;printed=109;table=A.4;row=M8;col=Test observations and anomalies",
+     "quote": "25-min burn; turned down flow to extinguish, went out at pot 0.4; HCl 0.4 > 4.6"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 19.1,
+   "o2_end_pct": 18.2,
+   "extinction_o2_pct": 18.2,
+   "fan_setting_raw": "0.4",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.4, PDF p. 117"
+  },
+  {
+   "run_id": "M9",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=117;printed=109;table=A.4;row=M9;col=Test observations and anomalies",
+     "quote": "5 s or so, turned up flow when flame looked weak; died after 15 min at 14 cm/s; 17-min burn; HCl 0 >"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 18.0,
+   "o2_end_pct": 17.6,
+   "extinction_o2_pct": 17.6,
+   "fan_setting_raw": null,
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 117"
+  },
+  {
+   "run_id": "M10",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=116;printed=108;table=A.4;row=M10;col=Test observations and anomalies",
+     "quote": "so only left it there 3 min; other flows longer; flame self-extinguished at 8 cm/s after almost 10 min; Alex saw it going"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.1,
+   "o2_end_pct": 18.6,
+   "extinction_o2_pct": 18.6,
+   "fan_setting_raw": "63/61",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 116",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "M11",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=116;printed=108;table=A.4;row=M11;col=Test observations and anomalies",
+     "quote": "29-min burn; extinguished at 12 cm/s., HCl 0.5 > 5.0"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.0,
+   "o2_end_pct": 18.5,
+   "extinction_o2_pct": 18.5,
+   "fan_setting_raw": null,
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 116"
+  },
+  {
+   "run_id": "M12",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 21.7,
+   "o2_end_pct": 20.4,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.4, PDF p. 116"
+  },
+  {
+   "run_id": "M13",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=116;printed=108;table=A.4;row=M13;col=Test observations and anomalies",
+     "quote": "6 min at pot settings of 1.7, 1.0, and 0.55; finally extinguished by turning pot down to 0.3"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.8,
+   "o2_end_pct": 19.0,
+   "extinction_o2_pct": 19.0,
+   "fan_setting_raw": "0.3",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.4, PDF p. 116"
+  },
+  {
+   "run_id": "M14",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=116;printed=108;table=A.4;row=M14;col=Test observations and anomalies",
+     "quote": "after flame moved away from igniter region and spread steadily; flame self-extinguished at an air reading of 9 cm/s."
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 21.6,
+   "extinction_o2_pct": 21.6,
+   "fan_setting_raw": null,
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 116"
+  },
+  {
+   "run_id": "M15",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=116;printed=108;table=A.4;row=M15;col=Test observations and anomalies",
+     "quote": "there, turned down flow to 15 and got spreading and slow extinction there."
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 21.0,
+   "o2_end_pct": 20.0,
+   "extinction_o2_pct": 20.0,
+   "fan_setting_raw": "15",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 116",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "M16",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 19.2,
+   "o2_end_pct": 18.7,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.4, PDF p. 116",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "M17",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=116;printed=108;table=A.4;row=M17;col=Test observations and anomalies",
+     "quote": "10, 5, and 3; finally turned fan pot to 0 to extinguish. HCl 0.3 > 3.7"
+    }
+   ],
+   "extinction_mode": "flow_off",
+   "blowoff_kind": null,
+   "o2_start_pct": 18.8,
+   "o2_end_pct": 17.1,
+   "extinction_o2_pct": 17.1,
+   "fan_setting_raw": "0.3",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.4, PDF p. 116"
+  },
+  {
+   "run_id": "M18",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=116;printed=108;table=A.4;row=M18;col=Test observations and anomalies",
+     "quote": "flame was too strong so turned down; HCl 0 > 3.1, extinguished 8 cm/s"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.9,
+   "o2_end_pct": 16.8,
+   "extinction_o2_pct": 16.8,
+   "fan_setting_raw": "2.2",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 116",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "M19",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=117;printed=109;table=A.4;row=M19;col=Test observations and anomalies",
+     "quote": "Burned with decreasing flows until it went out on its own at 5 cm/s"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 19.0,
+   "o2_end_pct": 17.4,
+   "extinction_o2_pct": 17.4,
+   "fan_setting_raw": "53",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 117",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "M20",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=117;printed=109;table=A.4;row=M20;col=Test observations and anomalies",
+     "quote": "10 cm/s (left 8 min) then flow down to 8 cm/s (flame out after 3 more minutes)"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 18.0,
+   "o2_end_pct": 17.4,
+   "extinction_o2_pct": 17.4,
+   "fan_setting_raw": "58",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.4, PDF p. 117",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "O1",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 21.7,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.5, PDF p. 118"
+  },
+  {
+   "run_id": "O2",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 22.2,
+   "o2_end_pct": 21.9,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.5, PDF p. 118"
+  },
+  {
+   "run_id": "O3a",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=119;printed=111;table=A.5;row=O3a;col=Test observations and anomalies",
+     "quote": "Flame extinguished as soon as he turned flow down, probably overshot, flame sooty"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 18.0,
+   "o2_end_pct": 18.0,
+   "extinction_o2_pct": 18.0,
+   "fan_setting_raw": "3",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.5, PDF p. 119",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "O3b",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.0,
+   "o2_end_pct": 17.7,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.5, PDF p. 119"
+  },
+  {
+   "run_id": "O4",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=119;printed=111;table=A.5;row=O4;col=Test observations and anomalies",
+     "quote": "Larger rod, decreased flow, extinguished at 0.36, HCl 9.7"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 14.8,
+   "o2_end_pct": 13.6,
+   "extinction_o2_pct": 13.6,
+   "fan_setting_raw": "0.36",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 119"
+  },
+  {
+   "run_id": "O5a",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=119;printed=111;table=A.5;row=O5a;col=Test observations and anomalies",
+     "quote": "Hard to ignite, broke two igniters, burned for 9 min then blew out with pot of 4.0, tried to stay lit but blew off"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": "full",
+   "o2_start_pct": 15.1,
+   "o2_end_pct": 14.2,
+   "extinction_o2_pct": 14.2,
+   "fan_setting_raw": "4.0",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 119"
+  },
+  {
+   "run_id": "O5b",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=119;printed=111;table=A.5;row=O5b;col=Test observations and anomalies",
+     "quote": "Would not sustain a flame without igniter on, broke igniter again"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 14.2,
+   "o2_end_pct": 14.1,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.5, PDF p. 119"
+  },
+  {
+   "run_id": "O6",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "psi25_csv",
+     "locator": "csv:row=54;col=Fan display",
+     "quote": "5 .36 .32 .31 .305 out .275"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 16.7,
+   "o2_end_pct": 16.0,
+   "extinction_o2_pct": 16.0,
+   "fan_setting_raw": ".305",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 119"
+  },
+  {
+   "run_id": "O7",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=119;printed=111;table=A.5;row=O7;col=Test observations and anomalies",
+     "quote": "Blowoff fan 97, HCl post 4.9"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": "full",
+   "o2_start_pct": 16.0,
+   "o2_end_pct": 15.5,
+   "extinction_o2_pct": 15.5,
+   "fan_setting_raw": "10",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 119"
+  },
+  {
+   "run_id": "O8a",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=119;printed=111;table=A.5;row=O8a;col=Test observations and anomalies",
+     "quote": "Quench at pot 0.31, HCL 4.8 to 5.9"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 15.7,
+   "o2_end_pct": 15.3,
+   "extinction_o2_pct": 15.3,
+   "fan_setting_raw": ".31",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 119"
+  },
+  {
+   "run_id": "O8b",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=119;printed=111;table=A.5;row=O8b;col=Test observations and anomalies",
+     "quote": "Blowoff fan 78, HCl prepost 5.9 to 7.9"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": "full",
+   "o2_start_pct": 15.5,
+   "o2_end_pct": 15.2,
+   "extinction_o2_pct": 15.2,
+   "fan_setting_raw": "6.0",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 119"
+  },
+  {
+   "run_id": "O9",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=119;printed=111;table=A.5;row=O9;col=Test observations and anomalies",
+     "quote": "Blowoff fan 68, HCl 7.5 to 9.3"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": "full",
+   "o2_start_pct": 15.0,
+   "o2_end_pct": 14.8,
+   "extinction_o2_pct": 14.8,
+   "fan_setting_raw": "4.0",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 119"
+  },
+  {
+   "run_id": "O10",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=118;printed=110;table=A.5;row=O10;col=Test observations and anomalies",
+     "quote": "out at fan 81, 25 s for rest of flame to blowoff at maximum flow"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": "leading_edge",
+   "o2_start_pct": 16.7,
+   "o2_end_pct": 16.1,
+   "extinction_o2_pct": 16.1,
+   "fan_setting_raw": "81",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.5, PDF p. 118"
+  },
+  {
+   "run_id": "O11",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=118;printed=110;table=A.5;row=O11;col=Test observations and anomalies",
+     "quote": "rod O8b test, to compare black versus clear for stagnation flame, blowoff at pot of 6.0, fan slightly higher than O8b, HCl 2.8"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": "full",
+   "o2_start_pct": 15.4,
+   "o2_end_pct": 14.8,
+   "extinction_o2_pct": 14.8,
+   "fan_setting_raw": "6.0",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 118"
+  },
+  {
+   "run_id": "O12",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=118;printed=110;table=A.5;row=O12;col=Test observations and anomalies",
+     "quote": "No sustained flame at any flow, flame with igniter but died immediately upon igniter removal, HCL 12.3"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 13.6,
+   "o2_end_pct": 13.5,
+   "extinction_o2_pct": 13.5,
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.5, PDF p. 118",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "O13a",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=118;printed=110;table=A.5;row=O13a;col=Test observations and anomalies",
+     "quote": "Ignited and burned at 5 pot settings, flame self-extinguished after 3+ min at pot 0.31"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 15.9,
+   "o2_end_pct": 14.6,
+   "extinction_o2_pct": 14.6,
+   "fan_setting_raw": "0.31",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 118"
+  },
+  {
+   "run_id": "O13b",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 14.6,
+   "o2_end_pct": 14.4,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": "0.9",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.5, PDF p. 118",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "O14",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=118;printed=110;table=A.5;row=O14;col=Test observations and anomalies",
+     "quote": "Ignition at 5 cm/s then slow pot decreases to quenching pot 0.28"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 16.3,
+   "o2_end_pct": 15.3,
+   "extinction_o2_pct": 15.3,
+   "fan_setting_raw": "0.28",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.5, PDF p. 118"
+  },
+  {
+   "run_id": "O15a",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=118;printed=110;table=A.5;row=O15a;col=Test observations and anomalies",
+     "quote": "Decrease flow to extinction at 0.32 pot, from 0.35 pot. 1.5 min at 5 cm/s;"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.1,
+   "o2_end_pct": 16.7,
+   "extinction_o2_pct": 16.7,
+   "fan_setting_raw": "0.32",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 118"
+  },
+  {
+   "run_id": "O15b",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=118;printed=110;table=A.5;row=O15b;col=Test observations and anomalies",
+     "quote": "Reburn of same rod as previous; decreased flow to extinction at 0.27 pot, much lower than previous; rod heatup effect? 1"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 16.7,
+   "o2_end_pct": 15.6,
+   "extinction_o2_pct": 15.6,
+   "fan_setting_raw": "0.27",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.5, PDF p. 118"
+  },
+  {
+   "run_id": "O16",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=118;printed=110;table=A.5;row=O16;col=Test observations and anomalies",
+     "quote": "Brief flame at end of first ignition, but no joy on sustained flame"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 14.5,
+   "o2_end_pct": 14.5,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.5, PDF p. 118"
+  },
+  {
+   "run_id": "O17",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 15.1,
+   "o2_end_pct": 14.3,
+   "extinction_o2_pct": 14.3,
+   "fan_setting_raw": "72",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.5, PDF p. 118",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "O18",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 15.2,
+   "o2_end_pct": 14.5,
+   "extinction_o2_pct": 14.5,
+   "fan_setting_raw": "pot 1.0",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.5, PDF p. 118",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "O19",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=118;printed=110;table=A.5;row=O19;col=Test observations and anomalies",
+     "quote": "Ignition at 5 cm/s then slow pot decreases to quenching pot 0.288"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 15.3,
+   "o2_end_pct": 14.6,
+   "extinction_o2_pct": 14.6,
+   "fan_setting_raw": "0.288",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.5, PDF p. 118"
+  },
+  {
+   "run_id": "O20",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 16.5,
+   "o2_end_pct": 15.9,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": null
+  },
+  {
+   "run_id": "O21",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 15.9,
+   "o2_end_pct": 15.4,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": null
+  },
+  {
+   "run_id": "O22",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [
+    {
+     "source_id": "psi25_csv",
+     "locator": "csv:row=73;col=Fan display",
+     "quote": "49 (pot 1.1) blowoff pot 5 out at fan 87"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": "full",
+   "o2_start_pct": 15.4,
+   "o2_end_pct": 14.9,
+   "extinction_o2_pct": 14.9,
+   "fan_setting_raw": "5",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": null
+  },
+  {
+   "run_id": "P1",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P1;col=Test observations and anomalies",
+     "quote": "Broke –20, –21 igniters, –22 worked; nice flame, got down to extinction at pot 0.315 (finite low flow), very slow increments"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.7,
+   "o2_end_pct": 17.5,
+   "extinction_o2_pct": 17.5,
+   "fan_setting_raw": "0.315",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P2",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 17.4,
+   "o2_end_pct": 17.2,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.3, PDF p. 114",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "P3a",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=115;printed=107;table=A.3;row=P3a;col=Test observations and anomalies",
+     "quote": "Repeat of last test with clear rod; extinguished at 0.3 pot very small flame, but steady spread"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.7,
+   "o2_end_pct": 17.4,
+   "extinction_o2_pct": 17.4,
+   "fan_setting_raw": ".3",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI air cell",
+   "tm_ref": "Table A.3, PDF p. 115"
+  },
+  {
+   "run_id": "P3b",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 17.4,
+   "o2_end_pct": 16.8,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.3, PDF p. 115"
+  },
+  {
+   "run_id": "P4",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.5,
+   "o2_end_pct": 17.1,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.3, PDF p. 115",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "P5",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=115;printed=107;table=A.3;row=P5;col=Test observations and anomalies",
+     "quote": "(flame persisted for all) finally turned down flow to 0 to extinguish; HCL 0 > 4.7; lots of fuel left behind, conical shape"
+    }
+   ],
+   "extinction_mode": "flow_off",
+   "blowoff_kind": null,
+   "o2_start_pct": 19.3,
+   "o2_end_pct": 17.6,
+   "extinction_o2_pct": 17.6,
+   "fan_setting_raw": "0",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 115"
+  },
+  {
+   "run_id": "P6",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.9,
+   "o2_end_pct": 18.5,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.3, PDF p. 115",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "P8",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=115;printed=107;table=A.3;row=P8;col=Test observations and anomalies",
+     "quote": "HCl 0.9 > 0.9, would not stay lit, tip of sample was flat"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 16.4,
+   "o2_end_pct": 16.3,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.3, PDF p. 115"
+  },
+  {
+   "run_id": "P9",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=115;printed=107;table=A.3;row=P9;col=Test observations and anomalies",
+     "quote": "Fan pot 1.5 (5 cm/s), 0.9, 0.4, 0.36, 0.32, 0.3, 0.28 flame out at 0.28; HCL 4.7 > 4.5; flame did not leave conical"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.6,
+   "o2_end_pct": 17.1,
+   "extinction_o2_pct": 17.1,
+   "fan_setting_raw": "0.28",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 115"
+  },
+  {
+   "run_id": "P10",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P10;col=Test observations and anomalies",
+     "quote": "HCl 0.3 > 0.9, steady burn at multiple velocities, finite quench at pot 0.3"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.0,
+   "o2_end_pct": 16.4,
+   "extinction_o2_pct": 16.4,
+   "fan_setting_raw": "0.30",
+   "fan_setting_how": "number next to the limit keyword in the PSI air cell",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P12",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P12;col=Test observations and anomalies",
+     "quote": "Loss of signal before extinguished, oscillating at 0.36, out immediately at 0.34, multiple steady spread flows"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.5,
+   "o2_end_pct": 16.8,
+   "extinction_o2_pct": 16.8,
+   "fan_setting_raw": "0.34",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P13a",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P13a;col=Test observations and anomalies",
+     "quote": "Fan pot 1.1 (5 cm/s), 0.4, 0.36, 0.32, 0.3, 0.28, 0.26; flame out when pot turned to 0; HCL 0.5 > 4.1; flame reached"
+    }
+   ],
+   "extinction_mode": "flow_off",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.7,
+   "o2_end_pct": 19.1,
+   "extinction_o2_pct": 19.1,
+   "fan_setting_raw": "0",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P13b",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P13b;col=Test observations and anomalies",
+     "quote": "Fan pot 1.3 (5 cm/s), 0.4, 0.36, 0.32; flame out when pot turned to 0.32"
+    }
+   ],
+   "extinction_mode": "flow_off",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.6,
+   "o2_end_pct": 20.2,
+   "extinction_o2_pct": 20.2,
+   "fan_setting_raw": "0.32",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P14",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P14;col=Test observations and anomalies",
+     "quote": "All blue, extinguished at 0.31"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 18.4,
+   "o2_end_pct": 18.0,
+   "extinction_o2_pct": 18.0,
+   "fan_setting_raw": "0.31",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P15",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.0,
+   "o2_end_pct": 17.5,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P16",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P16;col=Test observations and anomalies",
+     "quote": "Extinguished at pot 0.32, one high flow setting"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 18.2,
+   "o2_end_pct": 17.4,
+   "extinction_o2_pct": 17.4,
+   "fan_setting_raw": "0.32",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P17",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P17;col=Test observations and anomalies",
+     "quote": "back down to 2 cm/s, then 0.36, 0.34 pots, oscillated and out at 0.34; leading edge receded slightly but did not blowoff"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 16.8,
+   "o2_end_pct": 16.5,
+   "extinction_o2_pct": 16.5,
+   "fan_setting_raw": "0.34",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P18",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P18;col=Test observations and anomalies",
+     "quote": "try to get time constant resolution; finally turned pot down slowly, extinction at fan pot 0.32"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.0,
+   "o2_end_pct": 19.0,
+   "extinction_o2_pct": 19.0,
+   "fan_setting_raw": "0.32",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P19",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P19;col=Test observations and anomalies",
+     "quote": "Tried blowoff, did not blowoff at pot 10 2 restrictors, flame out at 0.32, sample mostly gone"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.5,
+   "o2_end_pct": 16.7,
+   "extinction_o2_pct": 16.7,
+   "fan_setting_raw": "0.32",
+   "fan_setting_how": "number after a limit phrase in the TM observation, found in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P20",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P20;col=Test observations and anomalies",
+     "quote": "try to get time constant resolution; finally turned pot down slowly, extinction at fan pot 0.335"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 19.0,
+   "o2_end_pct": 18.2,
+   "extinction_o2_pct": 18.2,
+   "fan_setting_raw": "0.335",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.3, PDF p. 114"
+  },
+  {
+   "run_id": "P21a",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=114;printed=106;table=A.3;row=P21a;col=Test observations and anomalies",
+     "quote": "Flame self-extinguished at 5 cm/s after sample end became flat, dim flame"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 16.3,
+   "o2_end_pct": 16.3,
+   "extinction_o2_pct": 16.3,
+   "fan_setting_raw": "46",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.3, PDF p. 114",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "P21b",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 16.3,
+   "o2_end_pct": 16.3,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.3, PDF p. 114",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "P22a",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=115;printed=107;table=A.3;row=P22a;col=Test observations and anomalies",
+     "quote": "Extinguished at higher flow, possibly rod not preheated enough by a bit,"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.8,
+   "o2_end_pct": null,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": "0.32",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 115"
+  },
+  {
+   "run_id": "P22b",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=115;printed=107;table=A.3;row=P22b;col=Test observations and anomalies",
+     "quote": "Extinguished at lower flow than P22a by a bit, longer slower decrease"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.0,
+   "o2_end_pct": null,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": "0.31",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 115"
+  },
+  {
+   "run_id": "P23",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=115;printed=107;table=A.3;row=P23;col=Test observations and anomalies",
+     "quote": "try to get time constant resolution; finally turned pot down slowly, extinction at fan pot 0.38"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 18.2,
+   "o2_end_pct": 17.0,
+   "extinction_o2_pct": 17.0,
+   "fan_setting_raw": "0.38",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.3, PDF p. 115"
+  },
+  {
+   "run_id": "P24",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=115;printed=107;table=A.3;row=P24;col=Test observations and anomalies",
+     "quote": "try to get time constant resolution; finally turned pot down slowly, extinction at fan pot 0.30"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 19.0,
+   "o2_end_pct": 17.5,
+   "extinction_o2_pct": 17.5,
+   "fan_setting_raw": "0.30",
+   "fan_setting_how": "number after a limit phrase in the TM observation (not in the PSI cells)",
+   "tm_ref": "Table A.3, PDF p. 115"
+  },
+  {
+   "run_id": "P25",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=115;printed=107;table=A.3;row=P25;col=Test observations and anomalies",
+     "quote": "Reburn of 217m in opposed geometry, repeat of P22b, extinguished at same 0.31 pot, more sparklers from flame, and less leading"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.9,
+   "o2_end_pct": 20.2,
+   "extinction_o2_pct": 20.2,
+   "fan_setting_raw": "0.31",
+   "fan_setting_how": "number next to the limit keyword in the PSI fan cell",
+   "tm_ref": "Table A.3, PDF p. 115"
+  },
+  {
+   "run_id": "T1",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.5,
+   "o2_end_pct": 18.5,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.6, PDF p. 120"
+  },
+  {
+   "run_id": "T2",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.5,
+   "o2_end_pct": 18.5,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.6, PDF p. 120"
+  },
+  {
+   "run_id": "T3",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 17.2,
+   "o2_end_pct": 16.8,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.6, PDF p. 121",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T4",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=121;printed=113;table=A.6;row=T4;col=Test observations and anomalies",
+     "quote": "velocity changed immediately after ignition down to 1 (fan pot 0.9); extinguished after turning into flamelet"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 18.7,
+   "o2_end_pct": 18.7,
+   "extinction_o2_pct": 18.7,
+   "fan_setting_raw": "46",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.6, PDF p. 121",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T5",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=121;printed=113;table=A.6;row=T5;col=Test observations and anomalies",
+     "quote": "2, then 1, sample very small and dim, but seemed to burn full sample length as a flamelet"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.8,
+   "o2_end_pct": 18.9,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.6, PDF p. 121"
+  },
+  {
+   "run_id": "T6",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.8,
+   "o2_end_pct": 18.8,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.6, PDF p. 121",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T7",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=121;printed=113;table=A.6;row=T7;col=Test observations and anomalies",
+     "quote": "1.6, 1.0, 0.4, 0.36, 0.34, 0.32, 0.31, 0.30, 0.29, 0.285, 0.28 extinction finally, HCl 1.8"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.3,
+   "o2_end_pct": 17.1,
+   "extinction_o2_pct": 17.1,
+   "fan_setting_raw": "0.28",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.6, PDF p. 121",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T9",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=121;printed=113;table=A.6;row=T9;col=Test observations and anomalies",
+     "quote": "Brief ignition but flame extinguished before spreading beyond igniter"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 16.4,
+   "o2_end_pct": 16.4,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.6, PDF p. 121"
+  },
+  {
+   "run_id": "T10",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T10;col=Test observations and anomalies",
+     "quote": "Brief ignition but flame extinguished before spreading beyond igniter"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 16.4,
+   "o2_end_pct": 16.5,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.6, PDF p. 120"
+  },
+  {
+   "run_id": "T11",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 17.1,
+   "o2_end_pct": 17.0,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.6, PDF p. 120",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T12",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T12;col=Test observations and anomalies",
+     "quote": "Extinguished quickly"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 16.8,
+   "o2_end_pct": 16.9,
+   "extinction_o2_pct": 16.9,
+   "fan_setting_raw": "pot 1.1",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.6, PDF p. 120",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T13",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T13;col=Test observations and anomalies",
+     "quote": "HCL 0.2 end, 0.1 start, no HCN, flame extinguished quickly after flow change."
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.5,
+   "o2_end_pct": 17.6,
+   "extinction_o2_pct": 17.6,
+   "fan_setting_raw": null,
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.6, PDF p. 120"
+  },
+  {
+   "run_id": "T14",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T14;col=Test observations and anomalies",
+     "quote": "Extinguished as we reduced flow below 3 cm/s"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 16.9,
+   "o2_end_pct": 16.9,
+   "extinction_o2_pct": 16.9,
+   "fan_setting_raw": "3",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.6, PDF p. 120",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T15",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T15;col=Test observations and anomalies",
+     "quote": "flow restrictors installed, but flow only maxed out to 29 cm/s; no blowoff attained"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.7,
+   "o2_end_pct": 18.7,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.6, PDF p. 120"
+  },
+  {
+   "run_id": "T16",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T16;col=Test observations and anomalies",
+     "quote": "Initial HCl 0.2 final 0.5, no HCN, flame spread whole sample at 3 cm/s"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 17.6,
+   "o2_end_pct": 17.5,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.6, PDF p. 120"
+  },
+  {
+   "run_id": "T17",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 16.9,
+   "o2_end_pct": 16.9,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.6, PDF p. 120",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T18",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T18;col=Test observations and anomalies",
+     "quote": "Brief ignition but flame extinguished as it spread away from igniter, further than previous runs today"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 17.4,
+   "o2_end_pct": 17.4,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.6, PDF p. 120"
+  },
+  {
+   "run_id": "T19",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 17.2,
+   "o2_end_pct": 17.2,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.6, PDF p. 120",
+   "outcome_method": "ai@claude-opus-5-5",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T20",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T20;col=Test observations and anomalies",
+     "quote": "Quick extinction when we turned air down to 3 cm/s, HCl 0.8 end"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.2,
+   "o2_end_pct": 17.2,
+   "extinction_o2_pct": 17.2,
+   "fan_setting_raw": "0.9",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.6, PDF p. 120",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T21",
+   "method": "rules@v1",
+   "outcome": "blowoff",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T21;col=Test observations and anomalies",
+     "quote": "Successful blowoff! HCl still 0.8 end"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": "full",
+   "o2_start_pct": 17.2,
+   "o2_end_pct": 17.2,
+   "extinction_o2_pct": 17.2,
+   "fan_setting_raw": "1.6 pot 52",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.6, PDF p. 120",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T22",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T22;col=Test observations and anomalies",
+     "quote": "Ignited at 11, turned down to 5 and extinguished, HCl 2.0"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 17.1,
+   "o2_end_pct": 17.0,
+   "extinction_o2_pct": 17.0,
+   "fan_setting_raw": "1.7",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.6, PDF p. 120",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  },
+  {
+   "run_id": "T23",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=120;printed=112;table=A.6;row=T23;col=Test observations and anomalies",
+     "quote": "Did not ignite with moved igniter, HCl 0.8"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 17.2,
+   "o2_end_pct": 17.3,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.6, PDF p. 120"
+  },
+  {
+   "run_id": "T24",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 18.2,
+   "o2_end_pct": 18.2,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.6, PDF p. 120"
+  },
+  {
+   "run_id": "T25",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 20.8,
+   "o2_end_pct": 20.7,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.6, PDF p. 121"
+  },
+  {
+   "run_id": "T26",
+   "method": "rules@v1",
+   "outcome": null,
+   "outcome_evidence": [],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 20.8,
+   "o2_end_pct": 20.7,
+   "extinction_o2_pct": null,
+   "fan_setting_raw": null,
+   "fan_setting_how": "outcome unknown",
+   "tm_ref": "Table A.6, PDF p. 121"
+  },
+  {
+   "run_id": "T27",
+   "method": "rules@v1",
+   "outcome": "no_limit_reached",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=121;printed=113;table=A.6;row=T27;col=Test observations and anomalies",
+     "quote": "at 5 cm/s, then quickly to 2 cm/s (fan pot 0.7); fuel is burned out"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 20.7,
+   "o2_end_pct": 20.6,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.6, PDF p. 121"
+  },
+  {
+   "run_id": "T28a",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=121;printed=113;table=A.6;row=T28a;col=Test observations and anomalies",
+     "quote": "Tried to get one-sided ignition, but flame only briefly flashed then went out"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 20.7,
+   "o2_end_pct": null,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.6, PDF p. 121"
+  },
+  {
+   "run_id": "T28b",
+   "method": "rules@v1",
+   "outcome": "ignition_failure",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=121;printed=113;table=A.6;row=T28b;col=Test observations and anomalies",
+     "quote": "Tried to get one-sided ignition, but again flame only briefly flashed then went out"
+    }
+   ],
+   "extinction_mode": null,
+   "blowoff_kind": null,
+   "o2_start_pct": 20.7,
+   "o2_end_pct": null,
+   "extinction_o2_pct": "N/A",
+   "fan_setting_raw": "N/A",
+   "fan_setting_how": "outcome has no limit",
+   "tm_ref": "Table A.6, PDF p. 121"
+  },
+  {
+   "run_id": "T29",
+   "method": "rules@v1",
+   "outcome": "extinction",
+   "outcome_evidence": [
+    {
+     "source_id": "tm",
+     "locator": "pdf:page=121;printed=113;table=A.6;row=T29;col=Test observations and anomalies",
+     "quote": "became two-sided; after ignition, fan pot changed to 0.6 and flame went out after a few seconds"
+    }
+   ],
+   "extinction_mode": "unspecified",
+   "blowoff_kind": null,
+   "o2_start_pct": 20.7,
+   "o2_end_pct": 20.5,
+   "extinction_o2_pct": 20.5,
+   "fan_setting_raw": "43",
+   "fan_setting_how": "no limit keyword in the PSI cells and no unique reading after a TM limit phrase",
+   "tm_ref": "Table A.6, PDF p. 121",
+   "fan_setting_raw_method": "ai@claude-opus-5-5"
+  }
+ ]
+}

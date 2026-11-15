@@ -1,0 +1,39 @@
+1
+00:00:00,150 --> 00:00:03,315
+Moon-base air: likely thinner, but more of it oxygen.
+
+2
+00:00:03,365 --> 00:00:06,035
+That makes materials much more flammable.
+
+3
+00:00:06,183 --> 00:00:09,740
+Flame Ledger ranks NASA's fire studies against that air.
+
+4
+00:00:09,790 --> 00:00:11,113
+Pick Moon-base air.
+
+5
+00:00:11,163 --> 00:00:12,007
+Ranked first?
+
+6
+00:00:12,057 --> 00:00:14,174
+A far smaller oxygen share.
+
+7
+00:00:15,377 --> 00:00:18,402
+Ask its AI: every sentence cites its source.
+
+8
+00:00:18,452 --> 00:00:20,874
+Moon-base oxygen, Moon gravity?
+
+9
+00:00:20,924 --> 00:00:22,796
+Not in its sources, it says.
+
+10
+00:00:22,846 --> 00:00:26,390
+Until tests fill that gap, see where evidence ends.

@@ -1,0 +1,235 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-schema-version": "0.1.0",
+  "$defs": {
+    "Provenance": {
+      "additionalProperties": false,
+      "description": "Where one value came from. `quote` is verbatim (whitespace collapsed to single spaces, nothing else).",
+      "properties": {
+        "source_id": {
+          "description": "Key in config.SOURCES or a passage/source registry id",
+          "pattern": "^[a-z0-9_]+$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_file": {
+          "description": "Path relative to repo root, or a URL for non-local sources",
+          "title": "Source File",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "locator": {
+          "description": "e.g. csv:row=57;col=Fan display | pdf:page=119;printed=111;table=A.5;row=O8b;col=...",
+          "minLength": 1,
+          "title": "Locator",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id",
+        "source_file",
+        "sha256",
+        "locator",
+        "quote"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "SourcedValue": {
+      "additionalProperties": false,
+      "description": "Every leaf value in a record or card. Derived values carry prov for EVERY input plus a `transform`.",
+      "else": {
+        "properties": {
+          "prov": {
+            "minItems": 1
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "value": {
+            "type": "null"
+          }
+        }
+      },
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "prov": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "title": "Prov",
+          "type": "array"
+        },
+        "transform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Function@version(args), e.g. calibrate.fan_to_cms@v1(block='2014-177', restrictor=2)",
+          "title": "Transform"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "enum": [
+                "high",
+                "medium",
+                "low"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        },
+        "null_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required when value is null. 'unknown' and 'unstated' are different things.",
+          "title": "Null Reason"
+        }
+      },
+      "required": [
+        "value",
+        "unit",
+        "prov",
+        "transform",
+        "confidence",
+        "null_reason"
+      ],
+      "then": {
+        "properties": {
+          "null_reason": {
+            "minLength": 1,
+            "type": "string"
+          }
+        }
+      },
+      "title": "SourcedValue",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Panel C. One material row from ICES-2025-392 Table 2 plus its centrifuge sign. Each number quoted.",
+  "properties": {
+    "material": {
+      "title": "Material",
+      "type": "string"
+    },
+    "sample_spec": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Sample Spec"
+    },
+    "slope_95": {
+      "$ref": "#/$defs/SourcedValue"
+    },
+    "assumed_u_b_cm_s": {
+      "$ref": "#/$defs/SourcedValue"
+    },
+    "compensation_factor_pts": {
+      "$ref": "#/$defs/SourcedValue"
+    },
+    "pressure_psia": {
+      "$ref": "#/$defs/SourcedValue"
+    },
+    "centrifuge_sign": {
+      "description": "Physical ordering, quoted from the source. The UI maps it to a display label; raw enums never render",
+      "enum": [
+        "lunar_limit_below_cf_extrapolation",
+        "lunar_limit_above_1g_data",
+        "not_tested",
+        "unknown"
+      ],
+      "title": "Centrifuge Sign",
+      "type": "string"
+    },
+    "centrifuge_evidence": {
+      "items": {
+        "$ref": "#/$defs/Provenance"
+      },
+      "title": "Centrifuge Evidence",
+      "type": "array"
+    },
+    "citation": {
+      "title": "Citation",
+      "type": "string"
+    }
+  },
+  "required": [
+    "material",
+    "sample_spec",
+    "slope_95",
+    "assumed_u_b_cm_s",
+    "compensation_factor_pts",
+    "pressure_psia",
+    "centrifuge_sign",
+    "centrifuge_evidence",
+    "citation"
+  ],
+  "title": "CompensationFactorRow",
+  "type": "object"
+}

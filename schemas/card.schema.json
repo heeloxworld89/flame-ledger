@@ -1,0 +1,755 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-schema-version": "0.1.0",
+  "$defs": {
+    "Citation": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "description": "Stable receipt id, e.g. psi25://run/O8b, tm20210011385://appA/p118/O8b, script://ranker/lunar",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "locator": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Locator"
+        },
+        "cited_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cited Text"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "source_id",
+        "locator",
+        "cited_text"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "CitedSentence": {
+      "additionalProperties": false,
+      "description": "One sentence of AI-written text. Uncited sentences do not exist in this contract.",
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "citation_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Citation Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "citation_ids"
+      ],
+      "title": "CitedSentence",
+      "type": "object"
+    },
+    "Conditions": {
+      "additionalProperties": false,
+      "properties": {
+        "o2": {
+          "$ref": "#/$defs/RangeValue"
+        },
+        "pressure": {
+          "$ref": "#/$defs/RangeValue"
+        },
+        "airflow": {
+          "$ref": "#/$defs/RangeValue"
+        },
+        "gravity": {
+          "$ref": "#/$defs/RangeValue"
+        }
+      },
+      "required": [
+        "o2",
+        "pressure",
+        "airflow",
+        "gravity"
+      ],
+      "title": "Conditions",
+      "type": "object"
+    },
+    "Excerpt": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "prov": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "minItems": 1,
+          "title": "Prov",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "prov"
+      ],
+      "title": "Excerpt",
+      "type": "object"
+    },
+    "MechanismLink": {
+      "additionalProperties": false,
+      "description": "A mechanism the PSI record itself names (keyword match on PSI text; the verbatim sentence is the evidence).\nIt links investigations across fuel phases without forcing them onto one axis (Gate 2). Not a regime claim.",
+      "properties": {
+        "mechanism": {
+          "enum": [
+            "radiative_loss",
+            "buoyancy",
+            "low_velocity_flow",
+            "extinction",
+            "soot",
+            "cool_flames",
+            "strain_residence"
+          ],
+          "title": "Mechanism",
+          "type": "string"
+        },
+        "field": {
+          "enum": [
+            "objective",
+            "hypothesis",
+            "approach",
+            "researchImpacts"
+          ],
+          "title": "Field",
+          "type": "string"
+        },
+        "quote": {
+          "$ref": "#/$defs/Excerpt"
+        }
+      },
+      "required": [
+        "mechanism",
+        "field",
+        "quote"
+      ],
+      "title": "MechanismLink",
+      "type": "object"
+    },
+    "Person": {
+      "additionalProperties": false,
+      "description": "Name, role, affiliation only. Email/phone/address are stripped at fetch time.",
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "roles": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Roles",
+          "type": "array"
+        },
+        "affiliation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Affiliation"
+        }
+      },
+      "required": [
+        "name",
+        "roles",
+        "affiliation"
+      ],
+      "title": "Person",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "description": "Where one value came from. `quote` is verbatim (whitespace collapsed to single spaces, nothing else).",
+      "properties": {
+        "source_id": {
+          "description": "Key in config.SOURCES or a passage/source registry id",
+          "pattern": "^[a-z0-9_]+$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_file": {
+          "description": "Path relative to repo root, or a URL for non-local sources",
+          "title": "Source File",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "locator": {
+          "description": "e.g. csv:row=57;col=Fan display | pdf:page=119;printed=111;table=A.5;row=O8b;col=...",
+          "minLength": 1,
+          "title": "Locator",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id",
+        "source_file",
+        "sha256",
+        "locator",
+        "quote"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Publication": {
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "authors": {
+          "description": "Author list exactly as PSI gives it",
+          "title": "Authors",
+          "type": "string"
+        },
+        "doi": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Doi"
+        }
+      },
+      "required": [
+        "title",
+        "authors",
+        "doi"
+      ],
+      "title": "Publication",
+      "type": "object"
+    },
+    "RangeValue": {
+      "additionalProperties": false,
+      "properties": {
+        "lo": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Lo"
+        },
+        "hi": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Hi"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Unit"
+        },
+        "raw": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "As printed in the source, before normalisation",
+          "title": "Raw"
+        },
+        "prov": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "title": "Prov",
+          "type": "array"
+        },
+        "null_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Null Reason"
+        }
+      },
+      "required": [
+        "lo",
+        "hi",
+        "unit",
+        "raw",
+        "prov",
+        "null_reason"
+      ],
+      "title": "RangeValue",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "One PSI combustion investigation (24 total). 07_data_plan §7.2 + challenge schema.",
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "psi_id": {
+      "pattern": "^PSI-\\d+$",
+      "title": "Psi Id",
+      "type": "string"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "acronym": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Acronym"
+    },
+    "source_url": {
+      "title": "Source Url",
+      "type": "string"
+    },
+    "hardware": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Hardware"
+    },
+    "platform": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Platform"
+    },
+    "research_area": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Research Area"
+    },
+    "sub_area": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Sub Area"
+    },
+    "objectives": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Excerpt"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "hypothesis": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Excerpt"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "approach": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Excerpt"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "impacts": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Excerpt"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "dates": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "description": "start, end, release, modified (ISO)",
+      "title": "Dates",
+      "type": "object"
+    },
+    "doi": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Doi"
+    },
+    "license": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "License"
+    },
+    "publications": {
+      "items": {
+        "$ref": "#/$defs/Publication"
+      },
+      "title": "Publications",
+      "type": "array"
+    },
+    "people": {
+      "items": {
+        "$ref": "#/$defs/Person"
+      },
+      "title": "People",
+      "type": "array"
+    },
+    "related": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Related",
+      "type": "array"
+    },
+    "data_volume": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "description": "total_bytes and counts by extension",
+      "title": "Data Volume",
+      "type": "object"
+    },
+    "experimental_tables": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Experimental Tables",
+      "type": "array"
+    },
+    "fuels": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Fuels",
+      "type": "array"
+    },
+    "fuel_phase": {
+      "enum": [
+        "gas",
+        "gas_emulator",
+        "droplet",
+        "solid",
+        "aerosol",
+        "mixed",
+        "unknown"
+      ],
+      "title": "Fuel Phase",
+      "type": "string"
+    },
+    "conditions": {
+      "$ref": "#/$defs/Conditions"
+    },
+    "variables_varied": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Variables Varied",
+      "type": "array"
+    },
+    "held_constant": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Held Constant",
+      "type": "array"
+    },
+    "n_tests": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "N Tests"
+    },
+    "outcome_column_present": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Outcome Column Present"
+    },
+    "sensors": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Sensors",
+      "type": "array"
+    },
+    "fire_safety_role": {
+      "items": {
+        "enum": [
+          "prevention",
+          "detection",
+          "suppression",
+          "recovery"
+        ],
+        "type": "string"
+      },
+      "title": "Fire Safety Role",
+      "type": "array"
+    },
+    "decision_relevance": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Decision Relevance"
+    },
+    "challenge_named": {
+      "default": false,
+      "title": "Challenge Named",
+      "type": "boolean"
+    },
+    "key_result": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Excerpt"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "mechanisms": {
+      "description": "mechanisms named in PSI's own text, one quote each",
+      "items": {
+        "$ref": "#/$defs/MechanismLink"
+      },
+      "title": "Mechanisms",
+      "type": "array"
+    },
+    "summary": {
+      "description": "AI summary; critic-checked; every sentence cited",
+      "items": {
+        "$ref": "#/$defs/CitedSentence"
+      },
+      "title": "Summary",
+      "type": "array"
+    },
+    "summary_citations": {
+      "description": "the quotes behind summary citation_ids (this card's own PSI record only)",
+      "items": {
+        "$ref": "#/$defs/Citation"
+      },
+      "title": "Summary Citations",
+      "type": "array"
+    },
+    "summary_model": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Summary Model"
+    },
+    "flags": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Flags",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "psi_id",
+    "name",
+    "acronym",
+    "source_url",
+    "hardware",
+    "platform",
+    "research_area",
+    "sub_area",
+    "objectives",
+    "hypothesis",
+    "approach",
+    "impacts",
+    "dates",
+    "doi",
+    "license",
+    "publications",
+    "people",
+    "related",
+    "data_volume",
+    "experimental_tables",
+    "fuels",
+    "fuel_phase",
+    "conditions",
+    "variables_varied",
+    "held_constant",
+    "n_tests",
+    "outcome_column_present",
+    "sensors",
+    "fire_safety_role",
+    "decision_relevance",
+    "challenge_named",
+    "key_result",
+    "mechanisms",
+    "summary",
+    "summary_citations",
+    "summary_model",
+    "flags"
+  ],
+  "title": "Card",
+  "type": "object"
+}

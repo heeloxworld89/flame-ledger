@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-schema-version": "0.1.0",
+  "$defs": {
+    "RankRow": {
+      "additionalProperties": false,
+      "properties": {
+        "investigation_id": {
+          "title": "Investigation Id",
+          "type": "string"
+        },
+        "rank": {
+          "minimum": 1,
+          "title": "Rank",
+          "type": "integer"
+        },
+        "score": {
+          "title": "Score",
+          "type": "number"
+        },
+        "components": {
+          "items": {
+            "$ref": "#/$defs/ScoreComponent"
+          },
+          "title": "Components",
+          "type": "array"
+        },
+        "reasons": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        }
+      },
+      "required": [
+        "investigation_id",
+        "rank",
+        "score",
+        "components",
+        "reasons"
+      ],
+      "title": "RankRow",
+      "type": "object"
+    },
+    "ScoreComponent": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "enum": [
+            "o2_fraction_overlap",
+            "total_pressure_overlap",
+            "fuel_class_match",
+            "flow_regime_match",
+            "fire_safety_role",
+            "gravity_relevance"
+          ],
+          "title": "Name",
+          "type": "string"
+        },
+        "raw": {
+          "description": "Feature value in [0,1], computed by pipeline.ranker only",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Raw",
+          "type": "number"
+        },
+        "weight": {
+          "minimum": 0,
+          "title": "Weight",
+          "type": "number"
+        },
+        "contribution": {
+          "description": "weight * raw. The UI may recompute with user weights; it never recomputes raw",
+          "title": "Contribution",
+          "type": "number"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "card_fields": {
+          "description": "Card fields this component read, e.g. conditions.o2",
+          "items": {
+            "type": "string"
+          },
+          "title": "Card Fields",
+          "type": "array"
+        }
+      },
+      "required": [
+        "name",
+        "raw",
+        "weight",
+        "contribution",
+        "reason",
+        "card_fields"
+      ],
+      "title": "ScoreComponent",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "preset_id": {
+      "title": "Preset Id",
+      "type": "string"
+    },
+    "weights": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Weights",
+      "type": "object"
+    },
+    "rows": {
+      "items": {
+        "$ref": "#/$defs/RankRow"
+      },
+      "title": "Rows",
+      "type": "array"
+    },
+    "tie_break": {
+      "default": "score desc, then psi_id asc",
+      "title": "Tie Break",
+      "type": "string"
+    }
+  },
+  "required": [
+    "preset_id",
+    "weights",
+    "rows",
+    "tie_break"
+  ],
+  "title": "RankResult",
+  "type": "object"
+}

@@ -1,0 +1,839 @@
+{
+  "meta": {
+    "schema_name": "compensation_file",
+    "schema_version": "0.1.0",
+    "placeholder": false,
+    "placeholder_reason": null,
+    "generated_by": "pipeline.run@0.1.0-wave1",
+    "generated_at": "2026-11-14T23:12:18+00:00",
+    "adapter": "bass2",
+    "dataset_status": null,
+    "config": {
+      "r0_cm": 0.318,
+      "g0_cm_s2": 981.0,
+      "k_candidates": [
+        1.44,
+        0.82
+      ],
+      "u_b_min_cm_s": 17.0,
+      "u_b_max_cm_s": 35.0,
+      "u_b_marks_cm_s": [
+        17.0,
+        20.0,
+        35.0
+      ],
+      "g_presets": [
+        {
+          "id": "one_g",
+          "label": "1 g (buoyant)",
+          "g": 1.0,
+          "flow": "buoyant"
+        },
+        {
+          "id": "mars",
+          "label": "Mars 0.38 g (buoyant)",
+          "g": 0.38,
+          "flow": "buoyant"
+        },
+        {
+          "id": "moon",
+          "label": "Lunar 0.16 g (buoyant)",
+          "g": 0.16,
+          "flow": "buoyant"
+        },
+        {
+          "id": "ug_quiescent",
+          "label": "µg, quiescent",
+          "g": 0.0,
+          "flow": "quiescent"
+        },
+        {
+          "id": "ug_forced_flow",
+          "label": "µg, forced flow",
+          "g": 0.0,
+          "flow": "forced_flow"
+        }
+      ],
+      "eq61": [
+        6.0,
+        -0.5,
+        0.0167,
+        13.4
+      ],
+      "hero_adapter": "bass2",
+      "gold_seed": 20261114,
+      "gold_threshold": 0.8,
+      "llm_model": "claude-opus-5-5",
+      "mission_presets": [
+        {
+          "id": "iss",
+          "label": "ISS cabin (µg, forced flow)",
+          "o2_pct": 21.0,
+          "pressure_psia": 14.7,
+          "g": 0.0,
+          "status": "assumed",
+          "source": "assumed: Earth sea-level air (the challenge text gives 14.7 psi as Earth sea-level pressure)",
+          "note": "Earth sea-level air used until an ISS atmosphere source is quoted. Forced flow = cabin ventilation on; quiescent µg (ventilation off) is not scored separately",
+          "microgravity_flow": "forced_flow",
+          "po2_psia_derived": 3.087
+        },
+        {
+          "id": "lunar",
+          "label": "Lunar habitat (0.16 g)",
+          "o2_pct": 34.0,
+          "pressure_psia": 8.2,
+          "g": 0.16,
+          "status": "sourced",
+          "source": "NTRS 20150021491 (EAWG)",
+          "note": "",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.788
+        },
+        {
+          "id": "lunar_alt",
+          "label": "Lunar alternate atmosphere (0.16 g)",
+          "o2_pct": 28.5,
+          "pressure_psia": 9.6,
+          "g": 0.16,
+          "status": "sourced",
+          "source": "ICES-2026-324",
+          "note": "",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.736
+        },
+        {
+          "id": "rover",
+          "label": "Pressurized rover (0.16 g)",
+          "o2_pct": 34.0,
+          "pressure_psia": 8.2,
+          "g": 0.16,
+          "status": "assumed",
+          "source": "Same as lunar preset. Challenge text: Moon base and rovers 'likely 30% or greater ... 10.2 psi or less'",
+          "note": "No rover-specific atmosphere source opened",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.788
+        },
+        {
+          "id": "mars",
+          "label": "Mars habitat (assumed)",
+          "o2_pct": 34.0,
+          "pressure_psia": 8.2,
+          "g": 0.38,
+          "status": "assumed",
+          "source": "No source: the challenge gives no Mars habitat atmosphere; lunar values reused",
+          "note": "",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.788
+        }
+      ],
+      "u_b_marks": [
+        {
+          "value_cm_s": 17.0,
+          "label": "17: rod-tip stretch equivalent (ICES-2017-370)",
+          "origin": "M17"
+        },
+        {
+          "value_cm_s": 20.0,
+          "label": "20: Hirano",
+          "origin": "H74"
+        },
+        {
+          "value_cm_s": 35.0,
+          "label": "35: Takahashi via ICES-2025-392",
+          "origin": "I25"
+        }
+      ],
+      "k_variants": [
+        {
+          "k": 0.82,
+          "basis": "a_priori_density_ratio",
+          "independent": true,
+          "label": "K = 0.82, derived by this project from Olson & T'ien 2000 Table 1 (density ratio). K is not fitted on BASS-II, but the line it shifts (Eq. 6.1 intercept, 80 1/s alignment) is, so this variant is only partly independent",
+          "source": "Derived by this project from Olson & T'ien 2000 Table 1 (density ratio): K = a sqrt(R/g) = 16.2 sqrt(2.5/980) = 0.82 (R = 2.5 cm row); all Table 1 rows give K = 0.80 to 0.84. Not printed in any source."
+        },
+        {
+          "k": 1.44,
+          "basis": "calibrated_on_ug_boundary",
+          "independent": false,
+          "label": "K calibrated on this µg boundary; not independent",
+          "source": "ICES-2017-370 Eq. 5 and p.7: a_b = 80 1/s, 17 cm/s, K = 1.44"
+        }
+      ],
+      "pipeline_version": "0.1.0-wave1",
+      "schema_version": "0.1.0"
+    },
+    "inputs_sha256": {}
+  },
+  "disclaimer": "Compensation factors (ICES-2025-392) are a 1 g blow-off slope times an assumed buoyant velocity. They are not the gap between the BASS-II microgravity low-flow minimum and a 1 g upward-burning limit. Any numerical similarity between the two is coincidental.",
+  "rows": [
+    {
+      "material": "PMMA",
+      "sample_spec": "0.8 mm PMMA; 5.2 cm by 14.0 cm samples, 8.2 psia",
+      "slope_95": {
+        "value": 0.00056,
+        "unit": "s/cm",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=PMMA;col=95% Confidence Interval Slope (s/cm)",
+            "quote": "PMMA 0.00022 0.00056 1.9"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 2",
+            "quote": "95% Confidence Interval Slope (s/cm)"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "assumed_u_b_cm_s": {
+        "value": 35,
+        "unit": "cm/s",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A",
+            "quote": "The 1-g buoyant velocity was estimated by Takahashi16 to be 35 cm/s, but the lunar gravity velocity is not known."
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A Compensation Factor Determination",
+            "quote": "Consequently, given the absence of a common understanding of the relevant velocity, the buoyant velocity is considered to be not determined in this paper."
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "compensation_factor_pts": {
+        "value": 1.9,
+        "unit": "O2 percentage points",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=PMMA;col=∆O2% (at 35 cm/s) for 95% Confidence Interval",
+            "quote": "PMMA 0.00022 0.00056 1.9"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "pressure_psia": {
+        "value": 8.2,
+        "unit": "psia",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=6;printed=6;section=II Experimental Method",
+            "quote": "the planned NASA lunar habitat pressure of 56.5 kPa (8.2 psia) for several materials"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "centrifuge_sign": "lunar_limit_below_cf_extrapolation",
+      "centrifuge_evidence": [
+        {
+          "source_id": "ices2025_392",
+          "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+          "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+          "locator": "pdf:page=9;printed=9;section=III (Figures 7, 8, 9)",
+          "quote": "the lunar-g buoyant limit was found to be less than the extrapolated value (for any assumed buoyant velocity) from the WSTF testing."
+        },
+        {
+          "source_id": "ices2025_392",
+          "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+          "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+          "locator": "pdf:page=9;printed=9;section=III",
+          "quote": "The lower extinction concentration for the lunar-g testing for PMMA, P213 and flaming Beefy-T suggest that the buoyant velocity is very low"
+        }
+      ],
+      "citation": "David Urban, Sandra Olson, Daniel Dietrich, Dennis Stocker, Michael Johnston, Paul Ferkul, Gary Ruff, Jennifer Zayac, Susana Harper, Alfredo Juarez, Steven Peralta, Carlos Fernandez-Pello, Maria Thomsen, Ya-Ting Liao, Harold Beeson, Gregory Harrigan. \"Solid Fuel Ignition Testing for Lunar Applications, Theory and Experimental Results\". ICES-2025-392, 54th International Conference on Environmental Systems (ICES), 13-17 July 2025, Prague. NTRS 20250002114, Table 2 (p. 11). https://ntrs.nasa.gov/citations/20250002114"
+    },
+    {
+      "material": "Polycarbonate",
+      "sample_spec": "5.2 cm by 14.0 cm samples, 8.2 psia; thickness not stated",
+      "slope_95": {
+        "value": 0.00065,
+        "unit": "s/cm",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=Polycarbonate;col=95% Confidence Interval Slope (s/cm)",
+            "quote": "Polycarbonate 0.00040 0.00065 2.3"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 2",
+            "quote": "95% Confidence Interval Slope (s/cm)"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "assumed_u_b_cm_s": {
+        "value": 35,
+        "unit": "cm/s",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A",
+            "quote": "The 1-g buoyant velocity was estimated by Takahashi16 to be 35 cm/s, but the lunar gravity velocity is not known."
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A Compensation Factor Determination",
+            "quote": "Consequently, given the absence of a common understanding of the relevant velocity, the buoyant velocity is considered to be not determined in this paper."
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "compensation_factor_pts": {
+        "value": 2.3,
+        "unit": "O2 percentage points",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=Polycarbonate;col=∆O2% (at 35 cm/s) for 95% Confidence Interval",
+            "quote": "Polycarbonate 0.00040 0.00065 2.3"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "pressure_psia": {
+        "value": 8.2,
+        "unit": "psia",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=6;printed=6;section=II Experimental Method",
+            "quote": "the planned NASA lunar habitat pressure of 56.5 kPa (8.2 psia) for several materials"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "centrifuge_sign": "lunar_limit_above_1g_data",
+      "centrifuge_evidence": [
+        {
+          "source_id": "ices2025_392",
+          "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+          "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+          "locator": "pdf:page=11;printed=11;section=III (Figures 11, 12)",
+          "quote": "For both of these materials, the lunar-g buoyant extinction is at substantially higher oxygen concentrations that the WSTF data."
+        },
+        {
+          "source_id": "ices2025_392",
+          "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+          "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+          "locator": "pdf:page=11;printed=11;section=III",
+          "quote": "Figures 11 and 12 present the extinction data for polycarbonate and Nomex Velcro."
+        }
+      ],
+      "citation": "David Urban, Sandra Olson, Daniel Dietrich, Dennis Stocker, Michael Johnston, Paul Ferkul, Gary Ruff, Jennifer Zayac, Susana Harper, Alfredo Juarez, Steven Peralta, Carlos Fernandez-Pello, Maria Thomsen, Ya-Ting Liao, Harold Beeson, Gregory Harrigan. \"Solid Fuel Ignition Testing for Lunar Applications, Theory and Experimental Results\". ICES-2025-392, 54th International Conference on Environmental Systems (ICES), 13-17 July 2025, Prague. NTRS 20250002114, Table 2 (p. 11). https://ntrs.nasa.gov/citations/20250002114"
+    },
+    {
+      "material": "Nomex Velcro",
+      "sample_spec": "5.2 cm by 14.0 cm samples, 8.2 psia; thickness not stated",
+      "slope_95": {
+        "value": 9e-05,
+        "unit": "s/cm",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=Nomex Velcro;col=95% Confidence Interval Slope (s/cm)",
+            "quote": "Nomex Velcro 0.000016 0.000090 0.32"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 2",
+            "quote": "95% Confidence Interval Slope (s/cm)"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "assumed_u_b_cm_s": {
+        "value": 35,
+        "unit": "cm/s",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A",
+            "quote": "The 1-g buoyant velocity was estimated by Takahashi16 to be 35 cm/s, but the lunar gravity velocity is not known."
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A Compensation Factor Determination",
+            "quote": "Consequently, given the absence of a common understanding of the relevant velocity, the buoyant velocity is considered to be not determined in this paper."
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "compensation_factor_pts": {
+        "value": 0.32,
+        "unit": "O2 percentage points",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=Nomex Velcro;col=∆O2% (at 35 cm/s) for 95% Confidence Interval",
+            "quote": "Nomex Velcro 0.000016 0.000090 0.32"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "pressure_psia": {
+        "value": 8.2,
+        "unit": "psia",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=6;printed=6;section=II Experimental Method",
+            "quote": "the planned NASA lunar habitat pressure of 56.5 kPa (8.2 psia) for several materials"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "centrifuge_sign": "lunar_limit_above_1g_data",
+      "centrifuge_evidence": [
+        {
+          "source_id": "ices2025_392",
+          "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+          "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+          "locator": "pdf:page=11;printed=11;section=III (Figures 11, 12)",
+          "quote": "For both of these materials, the lunar-g buoyant extinction is at substantially higher oxygen concentrations that the WSTF data."
+        },
+        {
+          "source_id": "ices2025_392",
+          "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+          "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+          "locator": "pdf:page=11;printed=11;section=III",
+          "quote": "Figures 11 and 12 present the extinction data for polycarbonate and Nomex Velcro."
+        }
+      ],
+      "citation": "David Urban, Sandra Olson, Daniel Dietrich, Dennis Stocker, Michael Johnston, Paul Ferkul, Gary Ruff, Jennifer Zayac, Susana Harper, Alfredo Juarez, Steven Peralta, Carlos Fernandez-Pello, Maria Thomsen, Ya-Ting Liao, Harold Beeson, Gregory Harrigan. \"Solid Fuel Ignition Testing for Lunar Applications, Theory and Experimental Results\". ICES-2025-392, 54th International Conference on Environmental Systems (ICES), 13-17 July 2025, Prague. NTRS 20250002114, Table 2 (p. 11). https://ntrs.nasa.gov/citations/20250002114"
+    },
+    {
+      "material": "P 213",
+      "sample_spec": "5.2 cm by 14.0 cm samples, 8.2 psia; thickness not stated",
+      "slope_95": {
+        "value": 0.0004,
+        "unit": "s/cm",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=P 213;col=95% Confidence Interval Slope (s/cm)",
+            "quote": "P 213 0.00030 0.00040 1.4"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 2",
+            "quote": "95% Confidence Interval Slope (s/cm)"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "assumed_u_b_cm_s": {
+        "value": 35,
+        "unit": "cm/s",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A",
+            "quote": "The 1-g buoyant velocity was estimated by Takahashi16 to be 35 cm/s, but the lunar gravity velocity is not known."
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A Compensation Factor Determination",
+            "quote": "Consequently, given the absence of a common understanding of the relevant velocity, the buoyant velocity is considered to be not determined in this paper."
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "compensation_factor_pts": {
+        "value": 1.4,
+        "unit": "O2 percentage points",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=P 213;col=∆O2% (at 35 cm/s) for 95% Confidence Interval",
+            "quote": "P 213 0.00030 0.00040 1.4"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "pressure_psia": {
+        "value": 8.2,
+        "unit": "psia",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=6;printed=6;section=II Experimental Method",
+            "quote": "the planned NASA lunar habitat pressure of 56.5 kPa (8.2 psia) for several materials"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "centrifuge_sign": "lunar_limit_below_cf_extrapolation",
+      "centrifuge_evidence": [
+        {
+          "source_id": "ices2025_392",
+          "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+          "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+          "locator": "pdf:page=9;printed=9;section=III (Figures 7, 8, 9)",
+          "quote": "the lunar-g buoyant limit was found to be less than the extrapolated value (for any assumed buoyant velocity) from the WSTF testing."
+        },
+        {
+          "source_id": "ices2025_392",
+          "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+          "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+          "locator": "pdf:page=9;printed=9;section=III",
+          "quote": "The lower extinction concentration for the lunar-g testing for PMMA, P213 and flaming Beefy-T suggest that the buoyant velocity is very low"
+        }
+      ],
+      "citation": "David Urban, Sandra Olson, Daniel Dietrich, Dennis Stocker, Michael Johnston, Paul Ferkul, Gary Ruff, Jennifer Zayac, Susana Harper, Alfredo Juarez, Steven Peralta, Carlos Fernandez-Pello, Maria Thomsen, Ya-Ting Liao, Harold Beeson, Gregory Harrigan. \"Solid Fuel Ignition Testing for Lunar Applications, Theory and Experimental Results\". ICES-2025-392, 54th International Conference on Environmental Systems (ICES), 13-17 July 2025, Prague. NTRS 20250002114, Table 2 (p. 11). https://ntrs.nasa.gov/citations/20250002114"
+    },
+    {
+      "material": "Beefy-T (flaming)",
+      "sample_spec": "5.2 cm by 14.0 cm samples, 8.2 psia; thickness not stated",
+      "slope_95": {
+        "value": 0.00023,
+        "unit": "s/cm",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=Beefy-T (flaming);col=95% Confidence Interval Slope (s/cm)",
+            "quote": "Beefy-T (flaming) 0.00017 0.00023 0.82"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 2",
+            "quote": "95% Confidence Interval Slope (s/cm)"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "assumed_u_b_cm_s": {
+        "value": 35,
+        "unit": "cm/s",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A",
+            "quote": "The 1-g buoyant velocity was estimated by Takahashi16 to be 35 cm/s, but the lunar gravity velocity is not known."
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A Compensation Factor Determination",
+            "quote": "Consequently, given the absence of a common understanding of the relevant velocity, the buoyant velocity is considered to be not determined in this paper."
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "compensation_factor_pts": {
+        "value": 0.82,
+        "unit": "O2 percentage points",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=Beefy-T (flaming);col=∆O2% (at 35 cm/s) for 95% Confidence Interval",
+            "quote": "Beefy-T (flaming) 0.00017 0.00023 0.82"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "pressure_psia": {
+        "value": 8.2,
+        "unit": "psia",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=6;printed=6;section=II Experimental Method",
+            "quote": "the planned NASA lunar habitat pressure of 56.5 kPa (8.2 psia) for several materials"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "centrifuge_sign": "lunar_limit_below_cf_extrapolation",
+      "centrifuge_evidence": [
+        {
+          "source_id": "ices2025_392",
+          "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+          "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+          "locator": "pdf:page=9;printed=9;section=III (Figures 7, 8, 9)",
+          "quote": "the lunar-g buoyant limit was found to be less than the extrapolated value (for any assumed buoyant velocity) from the WSTF testing."
+        },
+        {
+          "source_id": "ices2025_392",
+          "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+          "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+          "locator": "pdf:page=9;printed=9;section=III",
+          "quote": "The lower extinction concentration for the lunar-g testing for PMMA, P213 and flaming Beefy-T suggest that the buoyant velocity is very low"
+        }
+      ],
+      "citation": "David Urban, Sandra Olson, Daniel Dietrich, Dennis Stocker, Michael Johnston, Paul Ferkul, Gary Ruff, Jennifer Zayac, Susana Harper, Alfredo Juarez, Steven Peralta, Carlos Fernandez-Pello, Maria Thomsen, Ya-Ting Liao, Harold Beeson, Gregory Harrigan. \"Solid Fuel Ignition Testing for Lunar Applications, Theory and Experimental Results\". ICES-2025-392, 54th International Conference on Environmental Systems (ICES), 13-17 July 2025, Prague. NTRS 20250002114, Table 2 (p. 11). https://ntrs.nasa.gov/citations/20250002114"
+    },
+    {
+      "material": "Beefy-T (smolder)",
+      "sample_spec": "5.2 cm by 14.0 cm samples, 8.2 psia; thickness not stated",
+      "slope_95": {
+        "value": 0.0005,
+        "unit": "s/cm",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=Beefy-T (smolder);col=95% Confidence Interval Slope (s/cm)",
+            "quote": "Beefy-T (smolder) 0.00034 0.00050 1.8"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 2",
+            "quote": "95% Confidence Interval Slope (s/cm)"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "assumed_u_b_cm_s": {
+        "value": 35,
+        "unit": "cm/s",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A",
+            "quote": "The 1-g buoyant velocity was estimated by Takahashi16 to be 35 cm/s, but the lunar gravity velocity is not known."
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=10;printed=10;section=III.A Compensation Factor Determination",
+            "quote": "Consequently, given the absence of a common understanding of the relevant velocity, the buoyant velocity is considered to be not determined in this paper."
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "compensation_factor_pts": {
+        "value": 1.8,
+        "unit": "O2 percentage points",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;row=Beefy-T (smolder);col=∆O2% (at 35 cm/s) for 95% Confidence Interval",
+            "quote": "Beefy-T (smolder) 0.00034 0.00050 1.8"
+          },
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=11;printed=11;table=2;header col 3",
+            "quote": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "pressure_psia": {
+        "value": 8.2,
+        "unit": "psia",
+        "prov": [
+          {
+            "source_id": "ices2025_392",
+            "source_file": "data/raw/ntrs/ICES_2025-392-correctedcaptions.pdf",
+            "sha256": "a7beb30e4beb5f5b993253161df7d2b9a286a1525bf97ab0d6bf94250a390474",
+            "locator": "pdf:page=6;printed=6;section=II Experimental Method",
+            "quote": "the planned NASA lunar habitat pressure of 56.5 kPa (8.2 psia) for several materials"
+          }
+        ],
+        "transform": null,
+        "confidence": "high",
+        "null_reason": null
+      },
+      "centrifuge_sign": "unknown",
+      "centrifuge_evidence": [],
+      "citation": "David Urban, Sandra Olson, Daniel Dietrich, Dennis Stocker, Michael Johnston, Paul Ferkul, Gary Ruff, Jennifer Zayac, Susana Harper, Alfredo Juarez, Steven Peralta, Carlos Fernandez-Pello, Maria Thomsen, Ya-Ting Liao, Harold Beeson, Gregory Harrigan. \"Solid Fuel Ignition Testing for Lunar Applications, Theory and Experimental Results\". ICES-2025-392, 54th International Conference on Environmental Systems (ICES), 13-17 July 2025, Prague. NTRS 20250002114, Table 2 (p. 11). https://ntrs.nasa.gov/citations/20250002114"
+    }
+  ]
+}

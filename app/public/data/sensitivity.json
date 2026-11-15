@@ -1,0 +1,718 @@
+{
+  "meta": {
+    "schema_name": "sensitivity_file",
+    "schema_version": "0.1.0",
+    "placeholder": false,
+    "placeholder_reason": null,
+    "generated_by": "pipeline.run@0.1.0-wave1",
+    "generated_at": "2026-11-14T23:12:18+00:00",
+    "adapter": "bass2",
+    "dataset_status": null,
+    "config": {
+      "r0_cm": 0.318,
+      "g0_cm_s2": 981.0,
+      "k_candidates": [
+        1.44,
+        0.82
+      ],
+      "u_b_min_cm_s": 17.0,
+      "u_b_max_cm_s": 35.0,
+      "u_b_marks_cm_s": [
+        17.0,
+        20.0,
+        35.0
+      ],
+      "g_presets": [
+        {
+          "id": "one_g",
+          "label": "1 g (buoyant)",
+          "g": 1.0,
+          "flow": "buoyant"
+        },
+        {
+          "id": "mars",
+          "label": "Mars 0.38 g (buoyant)",
+          "g": 0.38,
+          "flow": "buoyant"
+        },
+        {
+          "id": "moon",
+          "label": "Lunar 0.16 g (buoyant)",
+          "g": 0.16,
+          "flow": "buoyant"
+        },
+        {
+          "id": "ug_quiescent",
+          "label": "µg, quiescent",
+          "g": 0.0,
+          "flow": "quiescent"
+        },
+        {
+          "id": "ug_forced_flow",
+          "label": "µg, forced flow",
+          "g": 0.0,
+          "flow": "forced_flow"
+        }
+      ],
+      "eq61": [
+        6.0,
+        -0.5,
+        0.0167,
+        13.4
+      ],
+      "hero_adapter": "bass2",
+      "gold_seed": 20261114,
+      "gold_threshold": 0.8,
+      "llm_model": "claude-opus-5-5",
+      "mission_presets": [
+        {
+          "id": "iss",
+          "label": "ISS cabin (µg, forced flow)",
+          "o2_pct": 21.0,
+          "pressure_psia": 14.7,
+          "g": 0.0,
+          "status": "assumed",
+          "source": "assumed: Earth sea-level air (the challenge text gives 14.7 psi as Earth sea-level pressure)",
+          "note": "Earth sea-level air used until an ISS atmosphere source is quoted. Forced flow = cabin ventilation on; quiescent µg (ventilation off) is not scored separately",
+          "microgravity_flow": "forced_flow",
+          "po2_psia_derived": 3.087
+        },
+        {
+          "id": "lunar",
+          "label": "Lunar habitat (0.16 g)",
+          "o2_pct": 34.0,
+          "pressure_psia": 8.2,
+          "g": 0.16,
+          "status": "sourced",
+          "source": "NTRS 20150021491 (EAWG)",
+          "note": "",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.788
+        },
+        {
+          "id": "lunar_alt",
+          "label": "Lunar alternate atmosphere (0.16 g)",
+          "o2_pct": 28.5,
+          "pressure_psia": 9.6,
+          "g": 0.16,
+          "status": "sourced",
+          "source": "ICES-2026-324",
+          "note": "",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.736
+        },
+        {
+          "id": "rover",
+          "label": "Pressurized rover (0.16 g)",
+          "o2_pct": 34.0,
+          "pressure_psia": 8.2,
+          "g": 0.16,
+          "status": "assumed",
+          "source": "Same as lunar preset. Challenge text: Moon base and rovers 'likely 30% or greater ... 10.2 psi or less'",
+          "note": "No rover-specific atmosphere source opened",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.788
+        },
+        {
+          "id": "mars",
+          "label": "Mars habitat (assumed)",
+          "o2_pct": 34.0,
+          "pressure_psia": 8.2,
+          "g": 0.38,
+          "status": "assumed",
+          "source": "No source: the challenge gives no Mars habitat atmosphere; lunar values reused",
+          "note": "",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.788
+        }
+      ],
+      "u_b_marks": [
+        {
+          "value_cm_s": 17.0,
+          "label": "17: rod-tip stretch equivalent (ICES-2017-370)",
+          "origin": "M17"
+        },
+        {
+          "value_cm_s": 20.0,
+          "label": "20: Hirano",
+          "origin": "H74"
+        },
+        {
+          "value_cm_s": 35.0,
+          "label": "35: Takahashi via ICES-2025-392",
+          "origin": "I25"
+        }
+      ],
+      "k_variants": [
+        {
+          "k": 0.82,
+          "basis": "a_priori_density_ratio",
+          "independent": true,
+          "label": "K = 0.82, derived by this project from Olson & T'ien 2000 Table 1 (density ratio). K is not fitted on BASS-II, but the line it shifts (Eq. 6.1 intercept, 80 1/s alignment) is, so this variant is only partly independent",
+          "source": "Derived by this project from Olson & T'ien 2000 Table 1 (density ratio): K = a sqrt(R/g) = 16.2 sqrt(2.5/980) = 0.82 (R = 2.5 cm row); all Table 1 rows give K = 0.80 to 0.84. Not printed in any source."
+        },
+        {
+          "k": 1.44,
+          "basis": "calibrated_on_ug_boundary",
+          "independent": false,
+          "label": "K calibrated on this µg boundary; not independent",
+          "source": "ICES-2017-370 Eq. 5 and p.7: a_b = 80 1/s, 17 cm/s, K = 1.44"
+        }
+      ],
+      "pipeline_version": "0.1.0-wave1",
+      "schema_version": "0.1.0"
+    },
+    "inputs_sha256": {}
+  },
+  "routes": [
+    {
+      "route_id": "compensation_factor",
+      "material": "PMMA",
+      "label": "Compensation factor vs the undetermined buoyant velocity U_b (ICES-2025-392 method)",
+      "equation": "ΔO2 [O2 percentage points] = 100 × slope_95 [s/cm] × U_b [cm/s]",
+      "equation_source": "ICES-2025-392 (Urban et al., NTRS 20250002114) §III.A and Table 2 define the factor at U_b = 35 cm/s; values at other U_b are derived by this project",
+      "target_condition": "1g→lunar ΔO2, 5.2 cm by 14.0 cm samples, 8.2 psia, one-tailed 95 percent confidence interval",
+      "input": {
+        "name": "U_b (assumed 1 g buoyant velocity)",
+        "unit": "cm/s",
+        "formula": null,
+        "scale_default": "linear"
+      },
+      "input_range": [
+        17.0,
+        35.0
+      ],
+      "input_marks": [
+        {
+          "value": 17.0,
+          "label": "17: rod-tip stretch equivalent (ICES-2017-370)",
+          "origin": "M17"
+        },
+        {
+          "value": 20.0,
+          "label": "20: Hirano",
+          "origin": "H74"
+        },
+        {
+          "value": 35.0,
+          "label": "35: Takahashi via ICES-2025-392",
+          "origin": "I25"
+        }
+      ],
+      "sweep_note": "Literature-value sweep across published buoyant velocities, not a physical range.",
+      "output": {
+        "name": "Compensation factor ΔO2 (1 g → lunar)",
+        "unit": "O2 percentage points",
+        "formula": "100 × slope_95 × U_b",
+        "scale_default": "linear"
+      },
+      "variants": [
+        {
+          "label": "PMMA, one-tailed 95 percent confidence interval slope (ICES-2025-392 Table 2); curve = our arithmetic",
+          "parameters": [
+            {
+              "name": "PMMA one-tailed 95 percent confidence interval slope (ICES-2025-392 Table 2)",
+              "value": 0.00056,
+              "unit": "s/cm",
+              "source": "ICES-2025-392 (ices2025_392), pdf:page=11;printed=11;table=2;row=PMMA;col=95% Confidence Interval Slope (s/cm); key ices2025_392.table2.pmma.slope_95",
+              "quote": "PMMA 0.00022 0.00056 1.9",
+              "method": "printed",
+              "transform": null,
+              "note": "Column header \"95% Confidence Interval Slope (s/cm)\" (ICES-2025-392 p.11, key ices2025_392.table2.header.slope_95). Method: \"To get a conservative estimate of the slope (and thus the compensation factor) we used the one- tailed 95 percent confidence interval.\" (ICES-2025-392 p.10, key ices2025_392.cf_definition.conservative_slope). PMMA fit range: \"UHOI values with the best fit for the WSTF data for 60 cm/s and above\" (ICES-2025-392 p.8, key ices2025_392.fig7.pmma_fit_range)."
+            },
+            {
+              "name": "U_b, assumed 1 g buoyant velocity (slider input)",
+              "value": 35.0,
+              "unit": "cm/s",
+              "source": "ICES-2025-392 (ices2025_392), pdf:page=10;printed=10;section=III.A Compensation Factor Determination; key ices2025_392.buoyant_velocity_not_determined",
+              "quote": "Consequently, given the absence of a common understanding of the relevant velocity, the buoyant velocity is considered to be not determined in this paper.",
+              "method": "printed",
+              "transform": null,
+              "note": "The quote is the paper's status of this input. The 35 cm/s value: \"The 1-g buoyant velocity was estimated by Takahashi16 to be 35 cm/s, but the lunar gravity velocity is not known.\" (ICES-2025-392 p.10, key ices2025_392.u_b.takahashi_35); \"Given this uncertainty, 35 cm/s could be considered to be a conservatively high estimate of the buoyant 1-g velocity.\" (ICES-2025-392 p.10, key ices2025_392.u_b.conservatively_high)"
+            },
+            {
+              "name": "U_b mark 17 cm/s: rod-tip stretch equivalent",
+              "value": 17.0,
+              "unit": "cm/s",
+              "source": "ICES-2017-370 (NTRS report no. GRC-E-DAA-TN39560) (ices2017_370), pdf:page=7;printed=7;section=IV Conclusions; key ices2017_370.u_equiv_17",
+              "quote": "which for the base rod size corresponds to a forced flow velocity of 17 cm/s",
+              "method": "printed",
+              "transform": null,
+              "note": "A forced-flow equivalent of the 80 1/s buoyant stretch at the 0.318 cm rod tip (ICES-2017-370), not a buoyant velocity measured for these samples."
+            },
+            {
+              "name": "U_b mark 20 cm/s: Hirano base-of-flame velocity, as used in TM 6.1.5",
+              "value": 20.0,
+              "unit": "cm/s",
+              "source": "NASA/TM-20210011385 (tm), pdf:page=97;printed=89;section=6.1.5.5; key tm.p89.hirano_20",
+              "quote": "assuming linear superposition of the buoyant flow velocity at the base of the flame (20 cm/s (Ref. 32))",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "PMMA compensation factor at 35 cm/s, as printed in ICES-2025-392 Table 2",
+              "value": 1.9,
+              "unit": "O2 percentage points",
+              "source": "ICES-2025-392 (ices2025_392), pdf:page=11;printed=11;table=2;row=PMMA;col=∆O2% (at 35 cm/s) for 95% Confidence Interval; key ices2025_392.table2.pmma.delta_o2_at_35",
+              "quote": "PMMA 0.00022 0.00056 1.9",
+              "method": "printed",
+              "transform": null,
+              "note": "Column header \"∆O2% (at 35 cm/s) for 95% Confidence Interval\" (ICES-2025-392 p.11, key ices2025_392.table2.header.delta_o2). This is the paper's value."
+            },
+            {
+              "name": "PMMA compensation factor at U_b = 17 cm/s (derived)",
+              "value": 0.95,
+              "unit": "O2 percentage points",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "compensation_factor_pts: 100 x 0.00056 s/cm x 17 cm/s = 0.952, shown to 2 dp",
+              "note": "Our arithmetic on the printed (rounded) slope; ICES-2025-392 gives values only at 35 cm/s."
+            },
+            {
+              "name": "PMMA compensation factor at U_b = 20 cm/s (derived)",
+              "value": 1.12,
+              "unit": "O2 percentage points",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "compensation_factor_pts: 100 x 0.00056 s/cm x 20 cm/s = 1.120, shown to 2 dp",
+              "note": "Our arithmetic on the printed (rounded) slope; ICES-2025-392 gives values only at 35 cm/s."
+            },
+            {
+              "name": "PMMA compensation factor at U_b = 35 cm/s (derived)",
+              "value": 1.96,
+              "unit": "O2 percentage points",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "compensation_factor_pts: 100 x 0.00056 s/cm x 35 cm/s = 1.960, shown to 2 dp",
+              "note": "Our arithmetic on the printed (rounded) slope; not printed in ICES-2025-392. Table 2 prints its own 35 cm/s value (the parameter quoted from Table 2)."
+            }
+          ],
+          "points": [
+            {
+              "x": 17.0,
+              "y": 0.952
+            },
+            {
+              "x": 18.0,
+              "y": 1.008
+            },
+            {
+              "x": 19.0,
+              "y": 1.064
+            },
+            {
+              "x": 20.0,
+              "y": 1.12
+            },
+            {
+              "x": 21.0,
+              "y": 1.176
+            },
+            {
+              "x": 22.0,
+              "y": 1.232
+            },
+            {
+              "x": 23.0,
+              "y": 1.288
+            },
+            {
+              "x": 24.0,
+              "y": 1.344
+            },
+            {
+              "x": 25.0,
+              "y": 1.4
+            },
+            {
+              "x": 26.0,
+              "y": 1.456
+            },
+            {
+              "x": 27.0,
+              "y": 1.512
+            },
+            {
+              "x": 28.0,
+              "y": 1.568
+            },
+            {
+              "x": 29.0,
+              "y": 1.624
+            },
+            {
+              "x": 30.0,
+              "y": 1.68
+            },
+            {
+              "x": 31.0,
+              "y": 1.736
+            },
+            {
+              "x": 32.0,
+              "y": 1.792
+            },
+            {
+              "x": 33.0,
+              "y": 1.848
+            },
+            {
+              "x": 34.0,
+              "y": 1.904
+            },
+            {
+              "x": 35.0,
+              "y": 1.96
+            }
+          ]
+        }
+      ],
+      "reproduced_by": "pipeline.sensitivity.routes",
+      "caption": "Sensitivity of NASA's published methods to an undetermined input. Not a prediction."
+    },
+    {
+      "route_id": "zero_stretch_extrapolation",
+      "material": "PMMA",
+      "label": "Zero-stretch extrapolation of the implied 1 g blowoff line (ICES-2017-370 method)",
+      "equation": "X0 [vol% O2] = 13.4 + 0.0167 × (80 − K·sqrt(g0/r0)),  g0 = 981 cm/s², r0 = 0.318 cm",
+      "equation_source": "ICES-2017-370 (Marcum, Ferkul, Olson; NTRS 20170006615) Eq. 5 and the 80 1/s alignment, with the NASA/TM-20210011385 Eq. 6.1 linear tail; composed in physics_check_numbers.py section D",
+      "target_condition": "µg PMMA rod minimum, ~1 atm",
+      "line_basis": "Built from TM Eq. 6.1 (NASA/TM-20210011385), not from digitized 1 g data.",
+      "slider_driven": false,
+      "output": {
+        "name": "Zero-stretch O2 estimate",
+        "unit": "vol% O2",
+        "formula": null,
+        "scale_default": "linear"
+      },
+      "k_variants": [
+        {
+          "label": "K = 1.44, ICES-2017-370 Eq. 5 (80 1/s, 17 cm/s)",
+          "k": 1.44,
+          "basis": "calibrated_on_ug_boundary",
+          "independent": false,
+          "independence_label": "K calibrated on this µg boundary; not independent",
+          "parameters": [
+            {
+              "name": "K (ICES-2017-370 Eq. 5)",
+              "value": 1.44,
+              "unit": "dimensionless",
+              "source": "ICES-2017-370 (NTRS report no. GRC-E-DAA-TN39560) (ices2017_370), pdf:page=7;printed=7;section=III (Eq. 5); key ices2017_370.k",
+              "quote": "Using values ab = 80 s-1, g=981 cm/s2, and ro = 0.318 cm, the constant K in Eq. 5 is estimated to be 1.44.",
+              "method": "printed",
+              "transform": null,
+              "note": "Fitted from the 80 1/s alignment to the BASS-II boundary: \"The use of an empirical shift to determine the buoyant stretch predicates knowledge of the microgravity boundary, which is not generally the case.\" (ICES-2017-370 (NTRS report no. GRC-E-DAA-TN39560) p.7, key ices2017_370.empirical_shift_caveat)"
+            },
+            {
+              "name": "K as printed in Marcum 2016 (not used)",
+              "value": 1.4,
+              "unit": "dimensionless",
+              "source": "GRC-E-DAA-TN30478 (marcum2016), pdf:page=8;printed=8;section=3; key marcum2016.k",
+              "quote": "Using values ab = 78 s-1, g=981 cm/s2, and ro = 0.318 cm, the constant K is estimated to be 1.4.",
+              "method": "printed",
+              "transform": null,
+              "note": "Source conflict: Marcum 2016 (earlier version) prints \"superposition of the buoyant stretch rate of ab=78 s-1 is used to align the data with the BASS-II boundary (atotal = ao + ab).\" (GRC-E-DAA-TN30478 p.7, key marcum2016.a_b), \"For the smallest rod size, this is an effective forced flow of 16.5 cm/s,\" (GRC-E-DAA-TN30478 p.7, key marcum2016.u_equiv_16_5) and \"Using values ab = 78 s-1, g=981 cm/s2, and ro = 0.318 cm, the constant K is estimated to be 1.4.\" (GRC-E-DAA-TN30478 p.8, key marcum2016.k). ICES-2017-370 prints \"Using values ab = 80 s-1, g=981 cm/s2, and ro = 0.318 cm, the constant K in Eq. 5 is estimated to be 1.44.\" (ICES-2017-370 (NTRS report no. GRC-E-DAA-TN39560) p.7, key ices2017_370.k). This route uses the ICES-2017-370 values (80 1/s, 17 cm/s, K 1.44); the Marcum 2016 values are shown, not used."
+            },
+            {
+              "name": "TM Eq. 6.1 linear-tail slope",
+              "value": 0.0167,
+              "unit": "vol% O2 per 1/s",
+              "source": "NASA/TM-20210011385 (tm), pdf:page=83;printed=75;section=6.1.4.4;Eq. (6.1); key tm.p75.eq_6_1",
+              "quote": "XO2 = 6exp(−0.5a) + 0.0167a + 13.4 (6.1)",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "TM Eq. 6.1 intercept",
+              "value": 13.4,
+              "unit": "vol% O2",
+              "source": "NASA/TM-20210011385 (tm), pdf:page=83;printed=75;section=6.1.4.4;Eq. (6.1); key tm.p75.eq_6_1",
+              "quote": "XO2 = 6exp(−0.5a) + 0.0167a + 13.4 (6.1)",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "1 g → µg alignment shift a_b (ICES-2017-370)",
+              "value": 80.0,
+              "unit": "1/s",
+              "source": "ICES-2017-370 (NTRS report no. GRC-E-DAA-TN39560) (ices2017_370), pdf:page=6;printed=6;section=III (Fig. 8 discussion); key ices2017_370.a_b",
+              "quote": "buoyant stretch rate of ab=80 s-1 is used to align the data with the BASS-II boundary (atotal = ao + ab).",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "Buoyant shift K·sqrt(g0/r0)",
+              "value": 79.98,
+              "unit": "1/s",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "1.44 x sqrt(981 cm/s^2 / 0.318 cm) = 79.980 1/s (g0, r0 as printed with K in ICES-2017-370)",
+              "note": null
+            },
+            {
+              "name": "Zero-stretch estimate, K = 1.44 (derived)",
+              "value": 13.4,
+              "unit": "vol% O2",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "zero_stretch_estimate: 13.4 + 0.0167 x (80 - 79.980) = 13.4003, shown to 2 dp",
+              "note": "Circular by construction: K = 1.44 reproduces the 80 1/s alignment, so the estimate returns Eq. 6.1's own intercept. The paper's printed value is the next parameter."
+            },
+            {
+              "name": "Zero-stretch estimate as printed in ICES-2017-370",
+              "value": 13.4,
+              "unit": "vol% O2",
+              "source": "ICES-2017-370 (NTRS report no. GRC-E-DAA-TN39560) (ices2017_370), pdf:page=7;printed=7;section=III; key ices2017_370.zero_stretch_13_4",
+              "quote": "boundary to zero stretch, which estimates that 13.4% O2 is the limiting oxygen concentration below which the fuel cannot burn at any stretch rate.",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "Observed BASS-II minimum that ICES-2017-370 compares with",
+              "value": 13.6,
+              "unit": "vol% O2",
+              "source": "ICES-2017-370 (NTRS report no. GRC-E-DAA-TN39560) (ices2017_370), pdf:page=7;printed=7;section=III; key ices2017_370.observed_13_6",
+              "quote": "quite close to the observed 13.6% O2 minimum concentration needed to get stable flames in BASS-II",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            }
+          ],
+          "estimate_o2_pct": 13.4
+        },
+        {
+          "label": "K = 0.82, derived by this project from Olson & T'ien 2000 Table 1 (density ratio). K is not fitted on BASS-II, but the line it shifts (Eq. 6.1 intercept, 80 1/s alignment) is, so this variant is only partly independent",
+          "k": 0.82,
+          "basis": "a_priori_density_ratio",
+          "independent": true,
+          "independence_label": null,
+          "parameters": [
+            {
+              "name": "Olson & T'ien Table 1, R = 2.5 cm: buoyant stretch a",
+              "value": 16.2,
+              "unit": "1/s",
+              "source": "NTRS 20000004509 (manuscript; NTRS publication date 1999-04-15; journal version Combust. Flame 121 (2000) 439-452 not opened) (olson_tien2000), pdf:page=28;printed=29;table=1 Surface Energy Balance;row=R=2.5;col=a, sec-1;transcribed from page image (OCR layer garbled); key olson_tien2000.table1.r2_5",
+              "quote": "2.5+ 16.2",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "K, derived by this project from Olson & T'ien 2000 Table 1 (density ratio)",
+              "value": 0.82,
+              "unit": "dimensionless",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "K = a sqrt(R/g) = 16.2 x sqrt(2.5 / 980) = 0.8182, carried to 2 dp (g = 980 cm/s^2, as in physics_check_numbers.py section A)",
+              "note": "Not printed in any source. K itself is not fitted on the BASS-II boundary, but the Eq. 6.1 intercept (13.4) and the 80 1/s alignment it is applied to are, so the estimate is only partly independent. Form: \"For purely buoyant flow, the equivalent stretch rate is ab = [(ρe-ρ*)/ρe] [g/R]½ [2,3].\" (NTRS 20000004509 (manuscript; NTRS publication date 1999-04-15; journal version Combust. Flame 121 (2000) 439-452 not opened) p.3, key olson_tien2000.buoyant_stretch_form); \"Since K is a density ratio [19],\" (ICES-2017-370 (NTRS report no. GRC-E-DAA-TN39560) p.7, key ices2017_370.k_density_ratio) K is the coefficient of sqrt(g/R) in either reading."
+            },
+            {
+              "name": "K, lowest over Olson & T'ien Table 1 rows (derived)",
+              "value": 0.8,
+              "unit": "dimensionless",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "min over 8 rows of K = a sqrt(R/980): R = 2.5+ cm: 16.2 x sqrt(2.5/980) = 0.818; R = 5+ cm: 11.7 x sqrt(5/980) = 0.836; R = 20+ cm: 5.9 x sqrt(20/980) = 0.843; R = 50+ cm: 3.6 x sqrt(50/980) = 0.813; R = 75+ cm: 2.9 x sqrt(75/980) = 0.802; R = 75* cm: 3 x sqrt(75/980) = 0.830; R = 100* cm: 2.5 x sqrt(100/980) = 0.799; R = 200* cm: 1.8 x sqrt(200/980) = 0.813",
+              "note": "Assumes one density ratio for every Table 1 row (one-dimensional flames and flamelets alike)."
+            },
+            {
+              "name": "K, highest over Olson & T'ien Table 1 rows (derived)",
+              "value": 0.84,
+              "unit": "dimensionless",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "max over the same 8 rows (see the lowest-K transform)",
+              "note": null
+            },
+            {
+              "name": "Olson & T'ien Table 1, R = 20+ cm: buoyant stretch a",
+              "value": 5.9,
+              "unit": "1/s",
+              "source": "NTRS 20000004509 (manuscript; NTRS publication date 1999-04-15; journal version Combust. Flame 121 (2000) 439-452 not opened) (olson_tien2000), pdf:page=28;printed=29;table=1;row=R=20+;col=a, sec-1;transcribed from page image (OCR layer garbled); key olson_tien2000.table1.r20",
+              "quote": "20+ 5.9",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "Olson & T'ien Table 1, R = 100* cm: buoyant stretch a",
+              "value": 2.5,
+              "unit": "1/s",
+              "source": "NTRS 20000004509 (manuscript; NTRS publication date 1999-04-15; journal version Combust. Flame 121 (2000) 439-452 not opened) (olson_tien2000), pdf:page=28;printed=29;table=1;row=R=100*;col=a, sec-1;transcribed from page image (OCR layer garbled); key olson_tien2000.table1.r100",
+              "quote": "100* 2.5",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "TM Eq. 6.1 linear-tail slope",
+              "value": 0.0167,
+              "unit": "vol% O2 per 1/s",
+              "source": "NASA/TM-20210011385 (tm), pdf:page=83;printed=75;section=6.1.4.4;Eq. (6.1); key tm.p75.eq_6_1",
+              "quote": "XO2 = 6exp(−0.5a) + 0.0167a + 13.4 (6.1)",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "TM Eq. 6.1 intercept",
+              "value": 13.4,
+              "unit": "vol% O2",
+              "source": "NASA/TM-20210011385 (tm), pdf:page=83;printed=75;section=6.1.4.4;Eq. (6.1); key tm.p75.eq_6_1",
+              "quote": "XO2 = 6exp(−0.5a) + 0.0167a + 13.4 (6.1)",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "1 g → µg alignment shift a_b (ICES-2017-370)",
+              "value": 80.0,
+              "unit": "1/s",
+              "source": "ICES-2017-370 (NTRS report no. GRC-E-DAA-TN39560) (ices2017_370), pdf:page=6;printed=6;section=III (Fig. 8 discussion); key ices2017_370.a_b",
+              "quote": "buoyant stretch rate of ab=80 s-1 is used to align the data with the BASS-II boundary (atotal = ao + ab).",
+              "method": "printed",
+              "transform": null,
+              "note": null
+            },
+            {
+              "name": "Buoyant shift K·sqrt(g0/r0)",
+              "value": 45.54,
+              "unit": "1/s",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "0.82 x sqrt(981 cm/s^2 / 0.318 cm) = 45.544 1/s",
+              "note": null
+            },
+            {
+              "name": "Zero-stretch estimate, K = 0.82 (derived)",
+              "value": 13.98,
+              "unit": "vol% O2",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "zero_stretch_estimate: 13.4 + 0.0167 x (80 - 45.544) = 13.9754, shown to 2 dp",
+              "note": "Not printed in any source."
+            },
+            {
+              "name": "Zero-stretch estimate, K = 0.84 (derived; lowest estimate across the Table 1 K range)",
+              "value": 13.96,
+              "unit": "vol% O2",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "zero_stretch_estimate(K = 0.84) = 13.9569, shown to 2 dp",
+              "note": null
+            },
+            {
+              "name": "Zero-stretch estimate, K = 0.8 (derived; highest estimate across the Table 1 K range)",
+              "value": 13.99,
+              "unit": "vol% O2",
+              "source": "derived by this project (pipeline.sensitivity.routes)",
+              "quote": null,
+              "method": "derived",
+              "transform": "zero_stretch_estimate(K = 0.8) = 13.9940, shown to 2 dp",
+              "note": null
+            }
+          ],
+          "estimate_o2_pct": 13.98
+        }
+      ],
+      "line_points": [
+        {
+          "x": -80.0,
+          "y": 13.4
+        },
+        {
+          "x": -75.0,
+          "y": 13.4835
+        },
+        {
+          "x": -70.0,
+          "y": 13.567
+        },
+        {
+          "x": -65.0,
+          "y": 13.6505
+        },
+        {
+          "x": -60.0,
+          "y": 13.734
+        },
+        {
+          "x": -55.0,
+          "y": 13.8175
+        },
+        {
+          "x": -50.0,
+          "y": 13.901
+        },
+        {
+          "x": -45.0,
+          "y": 13.9845
+        },
+        {
+          "x": -40.0,
+          "y": 14.068
+        },
+        {
+          "x": -35.0,
+          "y": 14.1515
+        },
+        {
+          "x": -30.0,
+          "y": 14.235
+        },
+        {
+          "x": -25.0,
+          "y": 14.3185
+        },
+        {
+          "x": -20.0,
+          "y": 14.402
+        },
+        {
+          "x": -15.0,
+          "y": 14.4855
+        },
+        {
+          "x": -10.0,
+          "y": 14.569
+        },
+        {
+          "x": -5.0,
+          "y": 14.6525
+        },
+        {
+          "x": 0.0,
+          "y": 14.736
+        }
+      ],
+      "observed": {
+        "name": "Published µg boundary minimum (TM p. 75), for comparison only",
+        "value": 13.5,
+        "unit": "vol% O2",
+        "source": "NASA/TM-20210011385 (tm), pdf:page=83;printed=75;section=6.1.4.4 Flammability Boundary; key tm.p75.minimum_band",
+        "quote": "The minimum in this boundary occurs at a = 8 to 12 s–1 at approximately 13.5 percent O2",
+        "method": "printed",
+        "transform": null,
+        "note": null
+      },
+      "reproduced_by": "pipeline.sensitivity.routes",
+      "caption": "Sensitivity of NASA's published methods to an undetermined input. Not a prediction."
+    }
+  ]
+}

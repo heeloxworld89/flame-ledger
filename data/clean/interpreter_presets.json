@@ -1,0 +1,601 @@
+{
+  "answers": [
+    {
+      "kind": "answer",
+      "question": "Which PSI investigations are most relevant to a lunar habitat atmosphere of 34% O2 at 8.2 psia, and why?",
+      "sentences": [
+        {
+          "text": "The dashboard's lunar habitat preset uses 34% O2 at 8.2 psia and 0.16 g, and it takes those values from NTRS 20150021491 (EAWG).",
+          "citation_ids": [
+            "script://ranker/lunar",
+            "script://ranker/lunar~2",
+            "script://ranker/lunar~3"
+          ]
+        },
+        {
+          "text": "PSI-25 BASS-II ranks first (score 0.597) because it burned solid fuels, but its recorded O2 range (13.6 to 22.2 vol%) tops out 11.8 points below 34%.",
+          "citation_ids": [
+            "script://ranker/lunar/PSI-25",
+            "script://ranker/lunar/PSI-25~2",
+            "script://ranker/lunar/PSI-25~3",
+            "script://ranker/lunar/PSI-25~4"
+          ]
+        },
+        {
+          "text": "PSI-68 FLEX-2 ranks second (score 0.593) because its recorded pressure range (7.348 to 44.09 psia) includes 8.2 psia, but it burned droplets, and its O2 range (17 to 30 mol%) does not reach 34%.",
+          "citation_ids": [
+            "script://ranker/lunar/PSI-68",
+            "script://ranker/lunar/PSI-68~2",
+            "script://ranker/lunar/PSI-68~3",
+            "script://ranker/lunar/PSI-68~4"
+          ]
+        },
+        {
+          "text": "Of the top 5 for this preset, only PSI-20 ACME BRE has a recorded O2 range (21 to 40 vol%) that includes 34%, but it burned a gaseous fuel as an emulator.",
+          "citation_ids": [
+            "script://ranker/lunar/PSI-20",
+            "script://ranker/lunar/PSI-20~2"
+          ]
+        },
+        {
+          "text": "The score weights and tolerances are the project's own choices, so the ranking measures how relevant the evidence is, not how hazardous the atmosphere is.",
+          "citation_ids": [
+            "script://ranker/lunar/PSI-25~6"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "script://ranker/lunar",
+          "title": "Mission preset Lunar habitat (0.16 g)",
+          "source_id": "rank.json",
+          "locator": "presets[id=lunar]",
+          "cited_text": "source: NTRS 20150021491 (EAWG)"
+        },
+        {
+          "id": "script://ranker/lunar~2",
+          "title": "Mission preset Lunar habitat (0.16 g)",
+          "source_id": "rank.json",
+          "locator": "presets[id=lunar]",
+          "cited_text": "o2_pct: 34"
+        },
+        {
+          "id": "script://ranker/lunar~3",
+          "title": "Mission preset Lunar habitat (0.16 g)",
+          "source_id": "rank.json",
+          "locator": "presets[id=lunar]",
+          "cited_text": "pressure_psia: 8.2"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-25",
+          "title": "Rank 1 for Lunar habitat (0.16 g): PSI-25 BASS-II",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-25]",
+          "cited_text": "rank 1 of 24 for Lunar habitat (0.16 g): PSI-25 BASS-II, score 0.59725"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-25~2",
+          "title": "Rank 1 for Lunar habitat (0.16 g): PSI-25 BASS-II",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-25]",
+          "cited_text": "fuel_phase 'solid' -> 1 for materials selection"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-25~3",
+          "title": "Rank 1 for Lunar habitat (0.16 g): PSI-25 BASS-II",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-25]",
+          "cited_text": "card swept flow 0-38.25 cm/s"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-25~4",
+          "title": "Rank 1 for Lunar habitat (0.16 g): PSI-25 BASS-II",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-25]",
+          "cited_text": "preset 34% O2 is 11.8 pts outside card range 13.6-22.2 vol%"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-68",
+          "title": "Rank 2 for Lunar habitat (0.16 g): PSI-68 FLEX-2",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-68]",
+          "cited_text": "rank 2 of 24 for Lunar habitat (0.16 g): PSI-68 FLEX-2, score 0.59313"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-68~2",
+          "title": "Rank 2 for Lunar habitat (0.16 g): PSI-68 FLEX-2",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-68]",
+          "cited_text": "preset 8.2 psia is inside card range 7.348-44.09 psia"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-68~3",
+          "title": "Rank 2 for Lunar habitat (0.16 g): PSI-68 FLEX-2",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-68]",
+          "cited_text": "fuel_phase 'droplet' -> 0.25"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-68~4",
+          "title": "Rank 2 for Lunar habitat (0.16 g): PSI-68 FLEX-2",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-68]",
+          "cited_text": "preset 34% O2 is 4 pts outside card range 17-30 mol%"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-20",
+          "title": "Rank 5 for Lunar habitat (0.16 g): PSI-20 ACME BRE",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-20]",
+          "cited_text": "preset 34% O2 is inside card range 21-40 vol%"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-20~2",
+          "title": "Rank 5 for Lunar habitat (0.16 g): PSI-20 ACME BRE",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-20]",
+          "cited_text": "BRE burned gaseous fuel as an emulator"
+        },
+        {
+          "id": "script://ranker/lunar/PSI-25~6",
+          "title": "Rank 1 for Lunar habitat (0.16 g): PSI-25 BASS-II",
+          "source_id": "rank.json",
+          "locator": "rankings[preset_id=lunar].rows[investigation_id=PSI-25]",
+          "cited_text": "raw = 1 inside; else 1 - gap/(0.5 x preset), floor 0 (tolerance our choice)"
+        }
+      ],
+      "not_in_sources": [
+        "how flammability of any material changes at 34% O2 and 8.2 psia in lunar gravity"
+      ],
+      "model": "claude-opus-5-5",
+      "cached": true,
+      "receipt_digest": null
+    },
+    {
+      "kind": "answer",
+      "question": "What is the lowest oxygen level at which a flammability limit appears in the rebuilt BASS-II data, and which run sets it?",
+      "sentences": [
+        {
+          "text": "The lowest flammability limit in the rebuilt BASS-II data is 13.6 vol% O2, and run O4 sets it.",
+          "citation_ids": [
+            "ucurve://minimum"
+          ]
+        },
+        {
+          "text": "O4 is a low-flow quench point: in TM Table A.5 its O2 is 13.6 vol% at the end of the run and 14.8 vol% at the start, and the notes read that the flame went out as the flow was turned down.",
+          "citation_ids": [
+            "ucurve://point/bass2:O4:quench:quench_low_flow",
+            "ucurve://point/bass2:O4:quench:quench_low_flow~2"
+          ]
+        },
+        {
+          "text": "O4's flow was below the lowest calibrated fan setting, so its stretch rate is only bounded at 5.8 s⁻¹ or less, not measured.",
+          "citation_ids": [
+            "ucurve://minimum~2"
+          ]
+        },
+        {
+          "text": "For comparison, NASA/TM-20210011385 (Sec. 6.1) puts the minimum of its fitted boundary at about 13.5% O2, at a stretch rate of 8 to 12 s⁻¹.",
+          "citation_ids": [
+            "ucurve://band/tm_minimum_o2",
+            "ucurve://band/tm_minimum_o2~2"
+          ]
+        },
+        {
+          "text": "The rebuild cannot place its minimum in NASA's 8 to 12 s⁻¹ range, and that result is reported as found, without tuning the rebuild to match.",
+          "citation_ids": [
+            "ucurve://minimum~3",
+            "ucurve://minimum~4"
+          ]
+        },
+        {
+          "text": "Run O12 failed to ignite with 13.6% O2 at the start, but it has no plotted point because the rebuild's reader misread it as an extinction.",
+          "citation_ids": [
+            "ucurve://minimum~5",
+            "ucurve://minimum~6"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "ucurve://minimum",
+          "title": "U-curve lowest-limit summary",
+          "source_id": "hero_ucurve.json",
+          "locator": "minimum",
+          "cited_text": "Lowest rebuilt limit: 13.6% O2 at run O4."
+        },
+        {
+          "id": "ucurve://point/bass2:O4:quench:quench_low_flow",
+          "title": "Limit point O4 (quench)",
+          "source_id": "hero_ucurve.json",
+          "locator": "point_id=bass2:O4:quench:quench_low_flow",
+          "cited_text": "o2_interval: 13.6 to 14.8 vol% (derived)"
+        },
+        {
+          "id": "ucurve://point/bass2:O4:quench:quench_low_flow~2",
+          "title": "Limit point O4 (quench)",
+          "source_id": "tm",
+          "locator": "pdf:page=119;printed=111;table=A.5;row=O4;col=Test observations and anomalies",
+          "cited_text": "Larger rod, decreased flow, extinguished at 0.36, HCl 9.7"
+        },
+        {
+          "id": "ucurve://minimum~2",
+          "title": "U-curve lowest-limit summary",
+          "source_id": "hero_ucurve.json",
+          "locator": "minimum",
+          "cited_text": "Its flow sits below the lowest calibrated fan setting, so stretch is only bounded (a ≤ 5.8 s⁻¹)"
+        },
+        {
+          "id": "ucurve://band/tm_minimum_o2",
+          "title": "TM's stated minimum, approximately 13.5% O2",
+          "source_id": "NASA/TM-20210011385, Sec. 6.1, printed p. 75 (PDF p. 83)",
+          "locator": "band tm_minimum_o2",
+          "cited_text": "The minimum in this boundary occurs at a = 8 to 12 s–1 at approximately 13.5 percent O2"
+        },
+        {
+          "id": "ucurve://band/tm_minimum_o2~2",
+          "title": "TM's stated minimum, approximately 13.5% O2",
+          "source_id": "NASA/TM-20210011385, Sec. 6.1, printed p. 75 (PDF p. 83)",
+          "locator": "band tm_minimum_o2",
+          "cited_text": "NASA/TM-20210011385, Sec. 6.1, printed p. 75 (PDF p. 83)"
+        },
+        {
+          "id": "ucurve://minimum~3",
+          "title": "U-curve lowest-limit summary",
+          "source_id": "hero_ucurve.json",
+          "locator": "minimum",
+          "cited_text": "Reported as found, not tuned."
+        },
+        {
+          "id": "ucurve://minimum~4",
+          "title": "U-curve lowest-limit summary",
+          "source_id": "hero_ucurve.json",
+          "locator": "minimum",
+          "cited_text": "the rebuild cannot place the minimum at NASA's a = 8–12 s⁻¹"
+        },
+        {
+          "id": "ucurve://minimum~5",
+          "title": "U-curve lowest-limit summary",
+          "source_id": "hero_ucurve.json",
+          "locator": "minimum",
+          "cited_text": "Lowest ignition failure in the NASA records: run O12, 13.6% O2 at the start"
+        },
+        {
+          "id": "ucurve://minimum~6",
+          "title": "U-curve lowest-limit summary",
+          "source_id": "hero_ucurve.json",
+          "locator": "minimum",
+          "cited_text": "so it has no plotted point"
+        }
+      ],
+      "not_in_sources": [],
+      "model": "claude-opus-5-5",
+      "cached": true,
+      "receipt_digest": null
+    },
+    {
+      "kind": "answer",
+      "question": "How does the ICES-2025-392 compensation factor for PMMA depend on the assumed buoyant velocity?",
+      "sentences": [
+        {
+          "text": "The compensation factor in O2 percentage points is 100 times the PMMA slope times the assumed buoyant velocity, so it scales linearly with that velocity.",
+          "citation_ids": [
+            "script://sensitivity/compensation_factor"
+          ]
+        },
+        {
+          "text": "For PMMA, ICES-2025-392 Table 2 prints a 95 percent confidence interval slope of 0.00056 s/cm and a compensation factor of 1.9 points at 35 cm/s.",
+          "citation_ids": [
+            "script://compensation/PMMA",
+            "script://compensation/PMMA~2"
+          ]
+        },
+        {
+          "text": "The 35 cm/s input is an estimate from Takahashi that the paper itself says could be considered a conservatively high estimate, and the paper treats the buoyant velocity as not determined.",
+          "citation_ids": [
+            "script://sensitivity/compensation_factor~2",
+            "script://sensitivity/compensation_factor~3"
+          ]
+        },
+        {
+          "text": "The dashboard's sweep across other published buoyant velocities is described as a literature-value sweep, not a physical range.",
+          "citation_ids": [
+            "script://sensitivity/compensation_factor~4"
+          ]
+        },
+        {
+          "text": "The paper names identifying the relevant buoyant velocity as a major limitation of this analysis.",
+          "citation_ids": [
+            "ices2025_392_txt://p10/1"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "script://sensitivity/compensation_factor",
+          "title": "Compensation factor vs the undetermined buoyant velocity U_b (ICES-2025-392 method)",
+          "source_id": "sensitivity.json",
+          "locator": "routes[route_id=compensation_factor]",
+          "cited_text": "ΔO2 [O2 percentage points] = 100 × slope_95 [s/cm] × U_b [cm/s]"
+        },
+        {
+          "id": "script://compensation/PMMA",
+          "title": "Compensation factor, PMMA",
+          "source_id": "ices2025_392",
+          "locator": "pdf:page=11;printed=11;table=2;row=PMMA;col=95% Confidence Interval Slope (s/cm)",
+          "cited_text": "PMMA 0.00022 0.00056 1.9"
+        },
+        {
+          "id": "script://compensation/PMMA~2",
+          "title": "Compensation factor, PMMA",
+          "source_id": "ices2025_392",
+          "locator": "pdf:page=11;printed=11;table=2;header col 3",
+          "cited_text": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+        },
+        {
+          "id": "script://sensitivity/compensation_factor~2",
+          "title": "Compensation factor vs the undetermined buoyant velocity U_b (ICES-2025-392 method)",
+          "source_id": "sensitivity.json",
+          "locator": "routes[route_id=compensation_factor]",
+          "cited_text": "Given this uncertainty, 35 cm/s could be considered to be a conservatively high estimate of the buoyant 1-g velocity."
+        },
+        {
+          "id": "script://sensitivity/compensation_factor~3",
+          "title": "Compensation factor vs the undetermined buoyant velocity U_b (ICES-2025-392 method)",
+          "source_id": "sensitivity.json",
+          "locator": "routes[route_id=compensation_factor]",
+          "cited_text": "the buoyant velocity is considered to be not determined in this paper."
+        },
+        {
+          "id": "script://sensitivity/compensation_factor~4",
+          "title": "Compensation factor vs the undetermined buoyant velocity U_b (ICES-2025-392 method)",
+          "source_id": "sensitivity.json",
+          "locator": "routes[route_id=compensation_factor]",
+          "cited_text": "Literature-value sweep across published buoyant velocities, not a physical range."
+        },
+        {
+          "id": "ices2025_392_txt://p10/1",
+          "title": "ICES-2025-392: Solid Fuel Ignition Testing for Lunar Applications, Theory and Experimental Results (Urban, Olson, Dietrich, et al.; 2025)",
+          "source_id": "ices2025_392_txt",
+          "locator": "txt:page=10;printed=10",
+          "cited_text": "A major limitation to this analysis is identification of the relevant buoyant velocity which is an area worthy of significant research."
+        }
+      ],
+      "not_in_sources": [
+        "the actual lunar-gravity buoyant velocity",
+        "a Moon flammability prediction or safety margin"
+      ],
+      "model": "claude-sonnet-5-5",
+      "cached": true,
+      "receipt_digest": null
+    },
+    {
+      "kind": "answer",
+      "question": "Why is the 1.9-point PMMA compensation factor a different quantity from the BASS-II microgravity low-flow minimum?",
+      "sentences": [
+        {
+          "text": "Urban et al. (ICES-2025-392, Table 2, p. 11) list a PMMA compensation factor of 1.9 O2 percentage points at an assumed buoyant velocity of 35 cm/s, using a one-tailed 95 percent confidence interval slope of 0.00056 s/cm.",
+          "citation_ids": [
+            "script://compensation/PMMA",
+            "script://compensation/PMMA~2"
+          ]
+        },
+        {
+          "text": "That factor is calculated as a 1g blow-off slope multiplied by an assumed buoyant velocity, following the equation ΔO2 = 100 × slope_95 × U_b.",
+          "citation_ids": [
+            "script://sensitivity/compensation_factor",
+            "script://compensation/disclaimer"
+          ]
+        },
+        {
+          "text": "The paper takes the 35 cm/s value from Takahashi and states that the buoyant velocity itself is not determined, so the factor depends on that assumption.",
+          "citation_ids": [
+            "script://compensation/PMMA~3",
+            "script://compensation/PMMA~4"
+          ]
+        },
+        {
+          "text": "The BASS-II low-flow minimum is a different kind of quantity: it is a measured microgravity limit, and the dashboard's rebuild (a candidate dataset still awaiting expert review) finds its lowest limit at 13.6% O2 in run O4, where the flame was quenched at low flow.",
+          "citation_ids": [
+            "ucurve://minimum",
+            "ucurve://point/bass2:O4:quench:quench_low_flow"
+          ]
+        },
+        {
+          "text": "The NASA technical memorandum puts the minimum of its fitted boundary at a stretch rate of a = 8 to 12 s–1 and approximately 13.5% O2.",
+          "citation_ids": [
+            "ucurve://band/tm_minimum_o2"
+          ]
+        },
+        {
+          "text": "The compensation factor is therefore not the gap between the BASS-II microgravity low-flow minimum and a 1g upward-burning limit, and any numerical similarity between the two is coincidental.",
+          "citation_ids": [
+            "script://compensation/disclaimer~2"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "script://compensation/PMMA",
+          "title": "Compensation factor, PMMA",
+          "source_id": "ices2025_392",
+          "locator": "pdf:page=11;printed=11;table=2;row=PMMA;col=95% Confidence Interval Slope (s/cm)",
+          "cited_text": "PMMA 0.00022 0.00056 1.9"
+        },
+        {
+          "id": "script://compensation/PMMA~2",
+          "title": "Compensation factor, PMMA",
+          "source_id": "ices2025_392",
+          "locator": "pdf:page=11;printed=11;table=2;header col 3",
+          "cited_text": "∆O2% (at 35 cm/s) for 95% Confidence Interval"
+        },
+        {
+          "id": "script://sensitivity/compensation_factor",
+          "title": "Compensation factor vs the undetermined buoyant velocity U_b (ICES-2025-392 method)",
+          "source_id": "sensitivity.json",
+          "locator": "routes[route_id=compensation_factor]",
+          "cited_text": "ΔO2 [O2 percentage points] = 100 × slope_95 [s/cm] × U_b [cm/s]"
+        },
+        {
+          "id": "script://compensation/disclaimer",
+          "title": "Compensation factor disclaimer",
+          "source_id": "compensation.json",
+          "locator": "disclaimer",
+          "cited_text": "Compensation factors (ICES-2025-392) are a 1 g blow-off slope times an assumed buoyant velocity."
+        },
+        {
+          "id": "script://compensation/PMMA~3",
+          "title": "Compensation factor, PMMA",
+          "source_id": "ices2025_392",
+          "locator": "pdf:page=10;printed=10;section=III.A",
+          "cited_text": "The 1-g buoyant velocity was estimated by Takahashi16 to be 35 cm/s, but the lunar gravity velocity is not known."
+        },
+        {
+          "id": "script://compensation/PMMA~4",
+          "title": "Compensation factor, PMMA",
+          "source_id": "ices2025_392",
+          "locator": "pdf:page=10;printed=10;section=III.A Compensation Factor Determination",
+          "cited_text": "Consequently, given the absence of a common understanding of the relevant velocity, the buoyant velocity is considered to be not determined in this paper."
+        },
+        {
+          "id": "ucurve://minimum",
+          "title": "U-curve lowest-limit summary",
+          "source_id": "hero_ucurve.json",
+          "locator": "minimum",
+          "cited_text": "Lowest rebuilt limit: 13.6% O2 at run O4."
+        },
+        {
+          "id": "ucurve://point/bass2:O4:quench:quench_low_flow",
+          "title": "Limit point O4 (quench)",
+          "source_id": "tm",
+          "locator": "pdf:page=119;printed=111;table=A.5;row=O4;col=Test observations and anomalies",
+          "cited_text": "Larger rod, decreased flow, extinguished at 0.36, HCl 9.7"
+        },
+        {
+          "id": "ucurve://band/tm_minimum_o2",
+          "title": "TM's stated minimum, approximately 13.5% O2",
+          "source_id": "NASA/TM-20210011385, Sec. 6.1, printed p. 75 (PDF p. 83)",
+          "locator": "band tm_minimum_o2",
+          "cited_text": "The minimum in this boundary occurs at a = 8 to 12 s–1 at approximately 13.5 percent O2"
+        },
+        {
+          "id": "script://compensation/disclaimer~2",
+          "title": "Compensation factor disclaimer",
+          "source_id": "compensation.json",
+          "locator": "disclaimer",
+          "cited_text": "They are not the gap between the BASS-II microgravity low-flow minimum and a 1 g upward-burning limit. Any numerical similarity between the two is coincidental."
+        }
+      ],
+      "not_in_sources": [],
+      "model": "claude-opus-5-5",
+      "cached": true,
+      "receipt_digest": null
+    },
+    {
+      "kind": "answer",
+      "question": "What did the BASS-II investigation set out to study, according to its PSI record?",
+      "sentences": [
+        {
+          "text": "According to its PSI record (PSI-25), BASS-II (Burning and Suppression of Solids - II) set out to study the ignition, flame growth, flame spread and extinction limits of solid fuels burning in low-velocity forced flows in microgravity.",
+          "citation_ids": [
+            "psi://PSI-25"
+          ]
+        },
+        {
+          "text": "The record says its results feed the combustion computer models used to design fire detection and suppression systems, both in microgravity and on Earth.",
+          "citation_ids": [
+            "psi://PSI-25~2"
+          ]
+        },
+        {
+          "text": "The hypothesis it tested was that materials in microgravity, given adequate ventilation, burn as well as or better than the same material in normal gravity when all other conditions are the same.",
+          "citation_ids": [
+            "psi://PSI-25~3"
+          ]
+        },
+        {
+          "text": "The tests were run aboard the International Space Station, in a wind tunnel installed in the Microgravity Science Glovebox, with active crew support.",
+          "citation_ids": [
+            "psi://PSI-25~4"
+          ]
+        },
+        {
+          "text": "The record names improved spacecraft fire safety as a primary goal, including helping engineers choose the safest materials and improve firefighting methods for future missions.",
+          "citation_ids": [
+            "psi://PSI-25~5",
+            "psi://PSI-25~6"
+          ]
+        },
+        {
+          "text": "Across the table cells, the card's recorded O2 range is 13.6 to 22.2 vol%; this range is not the conditions of any single test.",
+          "citation_ids": [
+            "psi://PSI-25~7",
+            "psi://PSI-25~8"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-25",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi25_api",
+          "locator": "api:PSI-25#objective;chars=0-321",
+          "cited_text": "1) Study the ignition, flame growth, flame spread, and extinction limits for solid fuels burning in low-velocity forced flows in microgravity."
+        },
+        {
+          "id": "psi://PSI-25~2",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi25_api",
+          "locator": "api:PSI-25#objective;chars=0-321",
+          "cited_text": "BASS-II results contribute to the combustion computational models used in the design of fire detection and suppression systems in microgravity and on Earth."
+        },
+        {
+          "id": "psi://PSI-25~3",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi25_api",
+          "locator": "api:PSI-25#hypothesis;chars=0-242",
+          "cited_text": "BASS–II tests the hypothesis that materials in microgravity, with adequate ventilation, burn as well if not better than the same material in normal gravity with other conditions being identical"
+        },
+        {
+          "id": "psi://PSI-25~4",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi25_api",
+          "locator": "api:PSI-25#approach;chars=0-304",
+          "cited_text": "microgravity combustion tests were performed aboard the International Space Station. Active crew support for real-time “lab partner” operations. The wind tunnel was installed in the Microgravity Science Glovebox"
+        },
+        {
+          "id": "psi://PSI-25~5",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi25_api",
+          "locator": "api:PSI-25#researchImpacts;chars=0-306",
+          "cited_text": "A primary goal of BASS-II is improved spacecraft fire safety"
+        },
+        {
+          "id": "psi://PSI-25~6",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi25_api",
+          "locator": "api:PSI-25#researchImpacts;chars=0-306",
+          "cited_text": "BASS-II helps engineers select the safest materials and improve firefighting methods on future space missions."
+        },
+        {
+          "id": "psi://PSI-25~7",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-25",
+          "cited_text": "conditions.o2: 13.6 to 22.2 vol%"
+        },
+        {
+          "id": "psi://PSI-25~8",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-25",
+          "cited_text": "conditions.airflow: 0 to 38.2508 cm/s"
+        }
+      ],
+      "not_in_sources": [],
+      "model": "claude-opus-5-5",
+      "cached": true,
+      "receipt_digest": null
+    }
+  ]
+}

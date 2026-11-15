@@ -1,0 +1,89 @@
+{
+ "seed": 20261114,
+ "ids": [
+  "O4",
+  "O8b",
+  "O10",
+  "O12",
+  "O22",
+  "P16",
+  "P22b",
+  "B16",
+  "T15",
+  "F3",
+  "B10",
+  "B7",
+  "B21",
+  "F4",
+  "P9",
+  "P14",
+  "P3b",
+  "M18",
+  "M1",
+  "M10",
+  "M3",
+  "O13b",
+  "O17",
+  "O1",
+  "O8a",
+  "O20",
+  "T22",
+  "T3",
+  "T13",
+  "T11"
+ ],
+ "purposive": [
+  "O4",
+  "O8b",
+  "O10",
+  "O12",
+  "O22",
+  "P16",
+  "P22b",
+  "B16",
+  "T15",
+  "F3"
+ ],
+ "random_by_pi": {
+  "Bhattacharjee": [
+   "B10",
+   "B7",
+   "B21"
+  ],
+  "Ferkul": [
+   "F4"
+  ],
+  "Fernandez-Pello": [
+   "P9",
+   "P14",
+   "P3b"
+  ],
+  "Miller": [
+   "M18",
+   "M1",
+   "M10",
+   "M3"
+  ],
+  "Olson": [
+   "O13b",
+   "O17",
+   "O1",
+   "O8a",
+   "O20"
+  ],
+  "T'ien": [
+   "T22",
+   "T3",
+   "T13",
+   "T11"
+  ]
+ },
+ "sheet_sha256": "c2e7fa94cc69d99712e090a5973773b6ac3a349ecdd99186fc7d228c9f233779",
+ "drawn_at": "2026-11-14 17:31 UTC+06:00",
+ "scored_fields": [
+  "outcome",
+  "extinction_o2_pct",
+  "o2_start_pct",
+  "fan_setting_raw"
+ ]
+}

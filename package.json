@@ -1,0 +1,28 @@
+{
+  "name": "flame-in-freefall",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "pipeline": "python3 -m pipeline.run",
+    "dev": "npm --prefix app run dev",
+    "build": "npm --prefix app run build",
+    "test": "python3 -m pytest -q && npm --prefix app run test && node --test scripts/narration/narration.test.mjs",
+    "cache:presets": "node scripts/cache_presets.ts",
+    "typecheck:api": "app/node_modules/.bin/tsc --noEmit -p api/tsconfig.json",
+    "test:tour": "node app/e2e/tour.e2e.mjs",
+    "voice": "node --env-file=.env scripts/narration/voice.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.8.0",
+    "ajv": "8.20.0",
+    "minisearch": "7.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "playwright-core": "1.49.1"
+  }
+}

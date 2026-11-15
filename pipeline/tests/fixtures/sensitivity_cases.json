@@ -1,0 +1,12 @@
+{
+  "_source": "DERIVED by this project, not printed in any source (CLAIMS_LEDGER 'Corrections from PC-0'): compensation_factor = 100 x 0.00056 (ICES-2025-392 Table 2 printed slope) x U_b; Table 2 itself prints 1.9 for PMMA at 35 cm/s. zero_stretch: K = 1.44 from ICES-2017-370 (prints 13.4%); K = 0.82 derived from Olson & T'ien 2000 Table 1. Reproduced by docs/discovery/scripts/physics_check_numbers.py sections D and E. Tolerance 0.005 (2 dp).",
+  "compensation_factor": [
+    {"material": "PMMA", "slope_95": 0.00056, "u_b_cm_s": 17, "pts": 0.95},
+    {"material": "PMMA", "slope_95": 0.00056, "u_b_cm_s": 20, "pts": 1.12},
+    {"material": "PMMA", "slope_95": 0.00056, "u_b_cm_s": 35, "pts": 1.96}
+  ],
+  "zero_stretch": [
+    {"k": 1.44, "o2_pct": 13.40},
+    {"k": 0.82, "o2_pct": 13.98}
+  ]
+}

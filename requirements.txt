@@ -1,0 +1,9 @@
+# Offline data pipeline (never runs on Vercel). Python >= 3.11. Pinned 2026-11-14.
+pydantic==2.11.5          # contract models -> schemas/*.schema.json
+jsonschema==4.25.0        # validate every published file before writing
+pdfplumber==0.11.10       # TM-20210011385 Appendix A tables (M-B2-TM)
+openpyxl==3.1.5           # fan calibration + Test.Matrices workbooks (M-B2-CAL)
+python-docx==1.2.0        # BASS-II ReadMe / Ops (locators: docx:para=n)
+pytest==8.4.1
+# Wave 2 only (M-B2-REC LLM pass, M-LLM critic). Not needed to run the skeleton:
+anthropic==2.8.0

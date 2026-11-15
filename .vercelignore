@@ -1,0 +1,22 @@
+# Upload only what the build needs. Secrets and private material never leave this machine.
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+legacy codebase/
+legacy research/
+docs/raw/
+.claude/
+data/raw/ntrs/*.pdf
+data/raw/
+data/gold/
+node_modules
+**/node_modules
+pipeline/
+results/
+docs/
+__pycache__/
+.pytest_cache/
+.DS_Store

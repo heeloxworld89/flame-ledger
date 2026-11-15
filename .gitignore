@@ -1,0 +1,36 @@
+# --- secrets: never commit (legacy folders contain .env files with keys) ---
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+*.pem
+*.key
+
+# --- private / large material: never commit ---
+legacy codebase/
+legacy research/
+docs/raw/
+.claude/
+data/raw/ntrs/*.pdf
+
+# --- build + tooling ---
+node_modules/
+**/node_modules/
+app/dist/
+.vercel/
+__pycache__/
+*.pyc
+.pytest_cache/
+.benchmarks/
+.DS_Store
+*.log
+.vercel
+.env*
+app/tsconfig.tsbuildinfo
+results/flex_preview/
+
+# film build intermediates (frames, wavs, unused voice takes)
+video/build/
+video/frames/
+video/*.mp4

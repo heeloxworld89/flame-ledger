@@ -1,0 +1,17 @@
+{
+  "_source": "docs/plan/07_data_plan.md §1.4 'Unit-test fixtures for the calibrator' (hand-computed from the cited cells of PSI-25 Fan calibration data.xlsx). Tolerance 0.01 cm/s.",
+  "cases": [
+    {"case": "O8b blowoff reading", "kind": "fan", "input": 78, "gmt_day": 177, "restrictor": 2, "cells": "AJ28:AK29", "mid": 18.03, "lo": 17.52, "hi": 18.53, "method": "calibrated_same_day"},
+    {"case": "O8b CSV setpoint (superseded)", "kind": "pot", "input": 6.0, "gmt_day": 177, "restrictor": 2, "cells": "AJ28:AK28", "mid": 23.15, "lo": 22.65, "hi": 23.66, "method": "calibrated_same_day"},
+    {"case": "O9 blowoff", "kind": "pot", "input": 4.0, "gmt_day": 177, "restrictor": 2, "cells": "AJ29:AK29", "mid": 15.10, "lo": 14.60, "hi": 15.60, "method": "calibrated_same_day"},
+    {"case": "O17 LE blowoff", "kind": "fan", "input": 72, "gmt_day": 203, "restrictor": 2, "cells": "CF29:CG29", "mid": 11.07, "lo": 10.57, "hi": 11.58, "method": "calibrated_same_day"},
+    {"case": "O10 LE blowoff", "kind": "fan", "input": 81, "gmt_day": 203, "restrictor": 2, "cells": "CF28:CG29", "mid": 14.37, "lo": 13.86, "hi": 14.87, "method": "calibrated_same_day"},
+    {"case": "O4 quench", "kind": "pot", "input": 0.36, "gmt_day": 189, "restrictor": 2, "cells": "BH32:BI32", "mid": null, "lo": 0.0, "hi": 1.51, "method": "bound_below_calibration"},
+    {"case": "O5a air", "kind": "air", "input": 10, "gmt_day": null, "restrictor": null, "cells": "A33", "mid": 10.07, "lo": 9.56, "hi": 10.57, "method": "logged_air_display"}
+  ],
+  "below_calibration_bounds": [
+    {"gmt_day": 189, "restrictor": 2, "hi": 1.51},
+    {"gmt_day": 213, "restrictor": 1, "hi": 2.52},
+    {"gmt_day": 177, "restrictor": 2, "hi": 8.56}
+  ]
+}

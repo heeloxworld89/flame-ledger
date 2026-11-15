@@ -1,0 +1,117 @@
+{
+ "adjudicated_at": "2026-11-15T00:3x+06:00",
+ "by": "build agent; integrity rules from CHECKPOINTS H10",
+ "gold_changes": 0,
+ "entries": [
+  {
+   "run_id": "B16",
+   "field": "fan_setting_raw",
+   "call": "comparison_rule",
+   "gold": "0.4 pot",
+   "pipeline": "0.4",
+   "reason": "Same reading. SAMPLING_LOG pre-registers fan comparison as numeric-equal ('pot 6.0' = 6.0); the scorer's number parser only handled the 'pot' prefix, not the suffix. Gold unchanged.",
+   "quote": "flame quenched after prolonged burn at 0.4 pot",
+   "source": "tm:A.1 row B16 Test observations"
+  },
+  {
+   "run_id": "M1",
+   "field": "outcome",
+   "call": "pipeline_wrong",
+   "gold": "no_limit_reached",
+   "pipeline": "extinction",
+   "reason": "Operator ended the test by stopping the flow; no natural limit.",
+   "quote": "put flame out by turning off flow",
+   "source": "tm:A.4 row M1 Test observations"
+  },
+  {
+   "run_id": "M1",
+   "field": "extinction_o2_pct",
+   "call": "pipeline_wrong",
+   "gold": "N/A",
+   "pipeline": "21.9",
+   "reason": "Follows from the outcome.",
+   "quote": "put flame out by turning off flow",
+   "source": "tm:A.4 row M1 Test observations"
+  },
+  {
+   "run_id": "M3",
+   "field": "fan_setting_raw",
+   "call": "pipeline_wrong",
+   "gold": "5.4",
+   "pipeline": null,
+   "reason": "Last fan reading 5.4 pairs with the last air value 18 at extinction; the rules abstained.",
+   "quote": "Extinguished at 18 cm/s",
+   "source": "tm:A.4 row M3 Test observations"
+  },
+  {
+   "run_id": "O10",
+   "field": "fan_setting_raw",
+   "call": "source_ambiguous",
+   "gold": "122",
+   "pipeline": "81",
+   "reason": "Two blowoff events: leading edge at fan 81, full blowoff at maximum flow (122). The pipeline asserted a value, so it counts wrong (CHECKPOINTS integrity rule).",
+   "quote": "Leading edge (LE) blew out at fan 81, 25 s for rest of flame to blowoff at maximum flow",
+   "source": "tm:A.5 row O10 Test observations"
+  },
+  {
+   "run_id": "O12",
+   "field": "outcome",
+   "call": "pipeline_wrong",
+   "gold": "ignition_failure",
+   "pipeline": "extinction",
+   "reason": "No sustained flame at any flow.",
+   "quote": "No sustained flame at any flow",
+   "source": "tm:A.5 row O12 Test observations"
+  },
+  {
+   "run_id": "O12",
+   "field": "extinction_o2_pct",
+   "call": "pipeline_wrong",
+   "gold": "N/A",
+   "pipeline": "13.5",
+   "reason": "Follows from the outcome.",
+   "quote": "no ign at any flow",
+   "source": "psi25_csv row O12 Air display"
+  },
+  {
+   "run_id": "O13b",
+   "field": "outcome",
+   "call": "pipeline_wrong",
+   "gold": "extinction",
+   "pipeline": null,
+   "reason": "The flame stayed lit at pot 0.9, then went out; the rules and the AI both abstained. Counted wrong (conservative).",
+   "quote": "Only stayed lit at 0.9 for less than a minute",
+   "source": "tm:A.5 row O13b Test observations"
+  },
+  {
+   "run_id": "O13b",
+   "field": "extinction_o2_pct",
+   "call": "pipeline_wrong",
+   "gold": "14.4",
+   "pipeline": null,
+   "reason": "Follows from the outcome.",
+   "quote": "Only stayed lit at 0.9 for less than a minute",
+   "source": "tm:A.5 row O13b Test observations"
+  },
+  {
+   "run_id": "O22",
+   "field": "fan_setting_raw",
+   "call": "source_ambiguous",
+   "gold": "87",
+   "pipeline": "5",
+   "reason": "Blowoff onset at pot 5 vs flame out at fan 87 (different display scales). The pipeline asserted a value, so it counts wrong.",
+   "quote": "blowoff pot 5   out at fan 87",
+   "source": "psi25_csv row O22 Fan display"
+  },
+  {
+   "run_id": "T13",
+   "field": "fan_setting_raw",
+   "call": "pipeline_wrong",
+   "gold": "1",
+   "pipeline": null,
+   "reason": "PSI fan cell blank; the guide falls back to the air cell (5 then 1); the rules abstained.",
+   "quote": "flame extinguished quickly after flow change",
+   "source": "tm:A.6 row T13 Test observations"
+  }
+ ]
+}

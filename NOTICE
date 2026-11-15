@@ -1,0 +1,28 @@
+Flame Ledger (ISS fire tests, rebuilt with receipts): NASA Space Apps Challenge 2026, "Flame in Freefall"
+Author: Rokib Al Dhin Raadh. Independent student project; not affiliated with or endorsed by NASA.
+
+-------------------------------------------------------------------------------
+Third-party notice (Apache License 2.0, Section 4)
+-------------------------------------------------------------------------------
+This product includes software derived from ormas-monitor, licensed under the
+Apache License, Version 2.0. A copy of the License is in LICENSES/Apache-2.0.txt.
+
+  pipeline/provenance/chain.py
+      Derived from ormas-monitor src/ormas_monitor/record/chain.py, modified
+      (2026-11-14): Diary renamed ProvenanceLog; hashed time is the run start
+      time; docstrings adapted; signing/seal references removed. The file
+      carries a prominent modification notice in its header.
+
+Contents of the ormas-monitor NOTICE file relevant to the derived file:
+
+  ormas-monitor
+  Copyright 2026 Oxiedo (Rokib Al Dhin Raadh)
+
+  This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+  This product includes software developed at Oxiedo (https://oxiedo.com).
+
+-------------------------------------------------------------------------------
+Other open-source components are installed from npm / PyPI under their own
+licences (MIT, ISC, Apache-2.0, OFL-1.1); see docs/plan/06_reuse.md. No GPL or
+AGPL code ships in the client.

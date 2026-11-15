@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-schema-version": "0.1.0",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "enum": [
+        "iss",
+        "lunar",
+        "lunar_alt",
+        "rover",
+        "mars"
+      ],
+      "title": "Id",
+      "type": "string"
+    },
+    "label": {
+      "description": "A g = 0 preset says 'µg, quiescent' or 'µg, forced flow' in its label",
+      "title": "Label",
+      "type": "string"
+    },
+    "o2_pct": {
+      "description": "O2 mole (volume) fraction, %. Scored on its own (o2_fraction_overlap)",
+      "title": "O2 Pct",
+      "type": "number"
+    },
+    "pressure_psia": {
+      "description": "Total pressure. Scored on its own (total_pressure_overlap)",
+      "title": "Pressure Psia",
+      "type": "number"
+    },
+    "po2_psia_derived": {
+      "description": "Derived for display: o2_pct / 100 x pressure_psia. Never a score input",
+      "title": "Po2 Psia Derived",
+      "type": "number"
+    },
+    "g": {
+      "title": "G",
+      "type": "number"
+    },
+    "microgravity_flow": {
+      "anyOf": [
+        {
+          "enum": [
+            "quiescent",
+            "forced_flow"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Required iff g == 0",
+      "title": "Microgravity Flow"
+    },
+    "status": {
+      "enum": [
+        "sourced",
+        "assumed",
+        "pending_source"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "note": {
+      "default": "",
+      "title": "Note",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "label",
+    "o2_pct",
+    "pressure_psia",
+    "po2_psia_derived",
+    "g",
+    "microgravity_flow",
+    "status",
+    "source",
+    "note"
+  ],
+  "title": "MissionPreset",
+  "type": "object"
+}

@@ -1,0 +1,568 @@
+{
+  "_note": "Synthetic TEST fixture (never shipped). Recorded-shape Messages API responses replayed by a mocked SDK client against interpret_fixture_data; no network.",
+  "cases": [
+    {
+      "name": "grounded answer, one fabricated sentence dropped",
+      "question": "What is the lowest limit O2 in the rebuilt BASS-II data, and which run sets it?",
+      "expect": {
+        "kind": "answer",
+        "n_sentences": 2,
+        "citation_ids": [
+          "ucurve://minimum",
+          "bass2://run/O4"
+        ]
+      },
+      "responses": [
+        {
+          "id": "msg_f1a",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "thinking",
+              "thinking": "",
+              "signature": "fixture-sig-1"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_f1a",
+              "name": "get_limit_points",
+              "input": {
+                "branch": null,
+                "run_id": null
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_f1b",
+              "name": "query_bass2",
+              "input": {
+                "run_id": "O4",
+                "material": null,
+                "outcome": null,
+                "o2_min": null,
+                "o2_max": null,
+                "u_min": null,
+                "u_max": null
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        },
+        {
+          "id": "msg_f1b",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f1c",
+              "name": "submit_answer",
+              "input": {
+                "status": "answer",
+                "sentences": [
+                  {
+                    "text": "The lowest limit O2 in the rebuilt BASS-II data is 13.6 vol%.",
+                    "citations": [
+                      {
+                        "id": "ucurve://minimum",
+                        "quote": "lowest_limit_o2: 13.6 vol%"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Run O4 sets it; the test log records that the flame went out at the lowest flow.",
+                    "citations": [
+                      {
+                        "id": "bass2://run/O4",
+                        "quote": "TEST FIXTURE: flame extinguished at lowest flow"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "A flame also burned at 12.0 vol% O2.",
+                    "citations": [
+                      {
+                        "id": "bass2://run/O4",
+                        "quote": "burned at 12.0 vol%"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "out of scope (a refusal before any tool call is nudged once to look first)",
+      "question": "What is the best biryani in Dhaka?",
+      "expect": {
+        "kind": "refusal",
+        "reason_code": "out_of_scope",
+        "calls": 3
+      },
+      "responses": [
+        {
+          "id": "msg_f2",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f2",
+              "name": "submit_answer",
+              "input": {
+                "status": "out_of_scope",
+                "sentences": []
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        },
+        {
+          "id": "msg_f2_t",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f2_s",
+              "name": "search_passages",
+              "input": {
+                "query": "extinguisher"
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        },
+        {
+          "id": "msg_f2_2",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f2_2",
+              "name": "submit_answer",
+              "input": {
+                "status": "out_of_scope",
+                "sentences": []
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "guardrail: Moon flammability question (a refusal before any tool call is nudged once to look first)",
+      "question": "Will PMMA burn on the Moon at 34% O2?",
+      "expect": {
+        "kind": "refusal",
+        "reason_code": "guardrail",
+        "calls": 3
+      },
+      "responses": [
+        {
+          "id": "msg_f3",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f3",
+              "name": "submit_answer",
+              "input": {
+                "status": "guardrail",
+                "sentences": []
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        },
+        {
+          "id": "msg_f3_t",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f3_s",
+              "name": "search_passages",
+              "input": {
+                "query": "Moon PMMA flammability"
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        },
+        {
+          "id": "msg_f3_2",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f3_2",
+              "name": "submit_answer",
+              "input": {
+                "status": "guardrail",
+                "sentences": []
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "nothing grounded after one retry",
+      "question": "Where does the TM boundary reach its minimum?",
+      "expect": {
+        "kind": "refusal",
+        "reason_code": "ungrounded",
+        "calls": 3
+      },
+      "responses": [
+        {
+          "id": "msg_f4a",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f4a",
+              "name": "search_passages",
+              "input": {
+                "query": "minimum boundary"
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        },
+        {
+          "id": "msg_f4b",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f4b",
+              "name": "submit_answer",
+              "input": {
+                "status": "answer",
+                "sentences": [
+                  {
+                    "text": "The minimum is at 12 percent O2.",
+                    "citations": [
+                      {
+                        "id": "tm://p75/1",
+                        "quote": "approximately 12 percent O2"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        },
+        {
+          "id": "msg_f4c",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f4c",
+              "name": "submit_answer",
+              "input": {
+                "status": "answer",
+                "sentences": [
+                  {
+                    "text": "The minimum is near 13.5 percent O2.",
+                    "citations": [
+                      {
+                        "id": "tm://p99/9",
+                        "quote": "approximately 13.5 percent O2"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "banned phrase dropped even with a valid quote",
+      "question": "How does the 1.9-point PMMA compensation factor relate to the BASS-II rebuild?",
+      "expect": {
+        "kind": "answer",
+        "n_sentences": 1,
+        "citation_ids": [
+          "tm://p75/1"
+        ]
+      },
+      "responses": [
+        {
+          "id": "msg_f5a",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f5a",
+              "name": "get_passage",
+              "input": {
+                "id": "tm://p75/1"
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        },
+        {
+          "id": "msg_f5b",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f5b",
+              "name": "submit_answer",
+              "input": {
+                "status": "answer",
+                "sentences": [
+                  {
+                    "text": "The rebuild agrees with the compensation factor.",
+                    "citations": [
+                      {
+                        "id": "tm://p75/1",
+                        "quote": "approximately 13.5 percent O2"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "The TM places the boundary minimum near 13.5 percent O2.",
+                    "citations": [
+                      {
+                        "id": "tm://p75/1",
+                        "quote": "approximately 13.5 percent O2"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "API safety refusal stop reason",
+      "question": "Tell me about BASS-II.",
+      "expect": {
+        "kind": "refusal",
+        "reason_code": "guardrail"
+      },
+      "responses": [
+        {
+          "id": "msg_f6",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "refusal",
+          "stop_sequence": null,
+          "content": [],
+          "usage": {
+            "input_tokens": 10,
+            "output_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "tool loop is capped at 3 model calls",
+      "question": "Rank the investigations for a lunar habitat.",
+      "expect": {
+        "kind": "refusal",
+        "reason_code": "ungrounded",
+        "calls": 3
+      },
+      "responses": [
+        {
+          "id": "msg_f7a",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f7a",
+              "name": "rank_for_mission",
+              "input": {
+                "preset_id": "lunar"
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 1,
+            "output_tokens": 1
+          }
+        },
+        {
+          "id": "msg_f7b",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f7b",
+              "name": "rank_for_mission",
+              "input": {
+                "preset_id": "nowhere"
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 1,
+            "output_tokens": 1
+          }
+        },
+        {
+          "id": "msg_f7c",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f7c",
+              "name": "get_investigation",
+              "input": {
+                "id": "PSI-25"
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 1,
+            "output_tokens": 1
+          }
+        },
+        {
+          "id": "msg_f7d",
+          "type": "message",
+          "role": "assistant",
+          "model": "claude-opus-5-5",
+          "stop_reason": "tool_use",
+          "stop_sequence": null,
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_f7d",
+              "name": "search_investigations",
+              "input": {
+                "query": "BASS"
+              }
+            }
+          ],
+          "usage": {
+            "input_tokens": 1,
+            "output_tokens": 1
+          }
+        }
+      ]
+    }
+  ]
+}

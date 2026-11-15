@@ -1,0 +1,1013 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-schema-version": "0.1.0",
+  "$defs": {
+    "AnalyticLine": {
+      "additionalProperties": false,
+      "description": "A labelled analytical line from a cited equation. Never mixed with data traces (GUARDRAILS #4).",
+      "properties": {
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "equation": {
+          "title": "Equation",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        },
+        "valid_x": {
+          "anyOf": [
+            {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid X"
+        },
+        "points": {
+          "items": {
+            "$ref": "#/$defs/CurvePoint"
+          },
+          "title": "Points",
+          "type": "array"
+        }
+      },
+      "required": [
+        "line_id",
+        "label",
+        "equation",
+        "source",
+        "valid_x",
+        "points"
+      ],
+      "title": "AnalyticLine",
+      "type": "object"
+    },
+    "Axis": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "formula": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Formula"
+        },
+        "scale_default": {
+          "default": "linear",
+          "enum": [
+            "linear",
+            "log"
+          ],
+          "title": "Scale Default",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "unit",
+        "formula",
+        "scale_default"
+      ],
+      "title": "Axis",
+      "type": "object"
+    },
+    "Band": {
+      "additionalProperties": false,
+      "properties": {
+        "band_id": {
+          "title": "Band Id",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "axis": {
+          "enum": [
+            "x",
+            "y"
+          ],
+          "title": "Axis",
+          "type": "string"
+        },
+        "lo": {
+          "title": "Lo",
+          "type": "number"
+        },
+        "hi": {
+          "title": "Hi",
+          "type": "number"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        },
+        "quote": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quote"
+        }
+      },
+      "required": [
+        "band_id",
+        "label",
+        "axis",
+        "lo",
+        "hi",
+        "source",
+        "quote"
+      ],
+      "title": "Band",
+      "type": "object"
+    },
+    "CurvePoint": {
+      "additionalProperties": false,
+      "properties": {
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ],
+      "title": "CurvePoint",
+      "type": "object"
+    },
+    "Interval": {
+      "additionalProperties": false,
+      "description": "A closed interval with its derivation. Calibrated flows and O2 ranges are ALWAYS intervals, never points.",
+      "properties": {
+        "lo": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Lo"
+        },
+        "hi": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Hi"
+        },
+        "mid": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mid"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "method": {
+          "enum": [
+            "logged_air_display",
+            "calibrated_same_day",
+            "calibrated_bracketed_days",
+            "bound_below_calibration",
+            "cms_explicit",
+            "derived",
+            "none"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "prov": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "title": "Prov",
+          "type": "array"
+        },
+        "transform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Transform"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "enum": [
+                "high",
+                "medium",
+                "low"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        }
+      },
+      "required": [
+        "lo",
+        "hi",
+        "mid",
+        "unit",
+        "method",
+        "prov",
+        "transform",
+        "confidence"
+      ],
+      "title": "Interval",
+      "type": "object"
+    },
+    "LimitPoint": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "not": {
+              "properties": {
+                "geometry_class": {
+                  "const": "rod_concurrent_stagnation"
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "stretch_last_stable_a_per_s": {
+                "type": "null"
+              },
+              "stretch_at_limit_a_per_s": {
+                "type": "null"
+              },
+              "stretch_r": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "excluded_from_hero": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "exclusion_reason": {
+                "minLength": 1,
+                "type": "string"
+              }
+            }
+          }
+        }
+      ],
+      "description": "A derived limit point. Feeds Panel A. Ignition failures are their own layer, never on the extinction boundary\nand never the reported minimum. Stretch fields exist only for rod_concurrent_stagnation.",
+      "properties": {
+        "point_id": {
+          "title": "Point Id",
+          "type": "string"
+        },
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "run_id": {
+          "title": "Run Id",
+          "type": "string"
+        },
+        "adapter": {
+          "enum": [
+            "bass2",
+            "flex"
+          ],
+          "title": "Adapter",
+          "type": "string"
+        },
+        "branch": {
+          "enum": [
+            "quench",
+            "blowoff",
+            "ignition_failure",
+            "extinction_diameter"
+          ],
+          "title": "Branch",
+          "type": "string"
+        },
+        "kind": {
+          "description": "full | leading_edge | local | quench_low_flow | flex_extinction ...",
+          "title": "Kind",
+          "type": "string"
+        },
+        "geometry_class": {
+          "enum": [
+            "rod_concurrent_stagnation",
+            "rod_opposed",
+            "film_opposed",
+            "slab_opposed",
+            "fabric_concurrent",
+            "sphere_section",
+            "nomex_fabric",
+            "candle",
+            "droplet"
+          ],
+          "title": "Geometry Class",
+          "type": "string"
+        },
+        "u_last_stable_cm_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "u_at_limit_cm_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "stretch_last_stable_a_per_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "a = (3/2)(U/r)(r/r0)^0.5 (TM Sec. 6.1) at the last stable flow. rod_concurrent_stagnation only"
+        },
+        "stretch_at_limit_a_per_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Same transform at the flow where the limit occurred. rod_concurrent_stagnation only"
+        },
+        "stretch_r": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/StretchRadius"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required whenever a stretch field is set"
+        },
+        "x_value": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Generic x for non-BASS heroes (e.g. FLEX d_ext/d0)"
+        },
+        "bound_below_calibration": {
+          "default": false,
+          "description": "True iff a flow interval is only an upper bound (method bound_below_calibration, e.g. GMT 177 quench <= 8.56 cm/s). The UI draws an upper-bound glyph, never a dot with symmetric error bars.",
+          "title": "Bound Below Calibration",
+          "type": "boolean"
+        },
+        "o2_pct": {
+          "$ref": "#/$defs/SourcedValue"
+        },
+        "o2_interval": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Interval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "is_reburn": {
+          "default": false,
+          "title": "Is Reburn",
+          "type": "boolean"
+        },
+        "excluded_from_hero": {
+          "default": false,
+          "title": "Excluded From Hero",
+          "type": "boolean"
+        },
+        "exclusion_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Exclusion Reason"
+        },
+        "basis": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "minItems": 1,
+          "title": "Basis",
+          "type": "array"
+        }
+      },
+      "required": [
+        "point_id",
+        "record_id",
+        "run_id",
+        "adapter",
+        "branch",
+        "kind",
+        "geometry_class",
+        "u_last_stable_cm_s",
+        "u_at_limit_cm_s",
+        "stretch_last_stable_a_per_s",
+        "stretch_at_limit_a_per_s",
+        "stretch_r",
+        "x_value",
+        "bound_below_calibration",
+        "o2_pct",
+        "o2_interval",
+        "is_reburn",
+        "excluded_from_hero",
+        "exclusion_reason",
+        "basis"
+      ],
+      "title": "LimitPoint",
+      "type": "object"
+    },
+    "Meta": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_name": {
+          "title": "Schema Name",
+          "type": "string"
+        },
+        "schema_version": {
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "placeholder": {
+          "title": "Placeholder",
+          "type": "boolean"
+        },
+        "placeholder_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Placeholder Reason"
+        },
+        "generated_by": {
+          "title": "Generated By",
+          "type": "string"
+        },
+        "generated_at": {
+          "title": "Generated At",
+          "type": "string"
+        },
+        "adapter": {
+          "anyOf": [
+            {
+              "enum": [
+                "bass2",
+                "flex"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Adapter"
+        },
+        "dataset_status": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dataset Status"
+        },
+        "config": {
+          "additionalProperties": true,
+          "title": "Config",
+          "type": "object"
+        },
+        "inputs_sha256": {
+          "additionalProperties": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "title": "Inputs Sha256",
+          "type": "object"
+        }
+      },
+      "required": [
+        "schema_name",
+        "schema_version",
+        "placeholder",
+        "placeholder_reason",
+        "generated_by",
+        "generated_at",
+        "adapter",
+        "dataset_status",
+        "config",
+        "inputs_sha256"
+      ],
+      "title": "Meta",
+      "type": "object"
+    },
+    "MinimumReport": {
+      "additionalProperties": false,
+      "description": "The honest check (07_data_plan §1.5). Reported as found; never tuned (GUARDRAILS #7).\nlowest_limit_* is taken over non-excluded quench/blowoff/extinction_diameter points only: an ignition failure\nis not an extinction limit and is reported separately (UCurveFile validator enforces this).",
+      "properties": {
+        "lowest_limit_o2": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourcedValue"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "lowest_limit_point_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lowest Limit Point Id"
+        },
+        "lowest_limit_run_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lowest Limit Run Id"
+        },
+        "lowest_ignition_failure_o2": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourcedValue"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "lowest_ignition_failure_point_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lowest Ignition Failure Point Id"
+        },
+        "lowest_ignition_failure_run_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lowest Ignition Failure Run Id"
+        },
+        "ignition_failure_note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ignition Failure Note"
+        },
+        "target": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Band"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "finding": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Finding"
+        }
+      },
+      "required": [
+        "lowest_limit_o2",
+        "lowest_limit_point_id",
+        "lowest_limit_run_id",
+        "lowest_ignition_failure_o2",
+        "lowest_ignition_failure_point_id",
+        "lowest_ignition_failure_run_id",
+        "ignition_failure_note",
+        "target",
+        "finding"
+      ],
+      "title": "MinimumReport",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "description": "Where one value came from. `quote` is verbatim (whitespace collapsed to single spaces, nothing else).",
+      "properties": {
+        "source_id": {
+          "description": "Key in config.SOURCES or a passage/source registry id",
+          "pattern": "^[a-z0-9_]+$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_file": {
+          "description": "Path relative to repo root, or a URL for non-local sources",
+          "title": "Source File",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "locator": {
+          "description": "e.g. csv:row=57;col=Fan display | pdf:page=119;printed=111;table=A.5;row=O8b;col=...",
+          "minLength": 1,
+          "title": "Locator",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id",
+        "source_file",
+        "sha256",
+        "locator",
+        "quote"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "SourcedValue": {
+      "additionalProperties": false,
+      "description": "Every leaf value in a record or card. Derived values carry prov for EVERY input plus a `transform`.",
+      "else": {
+        "properties": {
+          "prov": {
+            "minItems": 1
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "value": {
+            "type": "null"
+          }
+        }
+      },
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "prov": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "title": "Prov",
+          "type": "array"
+        },
+        "transform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Function@version(args), e.g. calibrate.fan_to_cms@v1(block='2014-177', restrictor=2)",
+          "title": "Transform"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "enum": [
+                "high",
+                "medium",
+                "low"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        },
+        "null_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required when value is null. 'unknown' and 'unstated' are different things.",
+          "title": "Null Reason"
+        }
+      },
+      "required": [
+        "value",
+        "unit",
+        "prov",
+        "transform",
+        "confidence",
+        "null_reason"
+      ],
+      "then": {
+        "properties": {
+          "null_reason": {
+            "minLength": 1,
+            "type": "string"
+          }
+        }
+      },
+      "title": "SourcedValue",
+      "type": "object"
+    },
+    "StretchRadius": {
+      "additionalProperties": false,
+      "description": "The rod radius used to turn flow into stretch, recorded so the transform is reproducible (07 §1.2).",
+      "properties": {
+        "r_cm": {
+          "exclusiveMinimum": 0,
+          "title": "R Cm",
+          "type": "number"
+        },
+        "r0_cm": {
+          "description": "TM Sec. 6.1 reference radius, 0.318 cm",
+          "exclusiveMinimum": 0,
+          "title": "R0 Cm",
+          "type": "number"
+        },
+        "convention": {
+          "description": "TM's own rounding (0.318/0.476/0.635) or D/2",
+          "enum": [
+            "tm_rounded",
+            "exact_d_over_2"
+          ],
+          "title": "Convention",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "r_cm",
+        "r0_cm",
+        "convention",
+        "source"
+      ],
+      "title": "StretchRadius",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Panel A. Points are real run ids; lines are analytic; bands are cited. One geometry per file: every\nnon-excluded point matches `geometry` (other geometries go to separate panels, never pooled).",
+  "properties": {
+    "meta": {
+      "$ref": "#/$defs/Meta"
+    },
+    "geometry": {
+      "enum": [
+        "rod_concurrent_stagnation",
+        "rod_opposed",
+        "film_opposed",
+        "slab_opposed",
+        "fabric_concurrent",
+        "sphere_section",
+        "nomex_fabric",
+        "candle",
+        "droplet"
+      ],
+      "title": "Geometry",
+      "type": "string"
+    },
+    "x_axis": {
+      "$ref": "#/$defs/Axis"
+    },
+    "y_axis": {
+      "$ref": "#/$defs/Axis"
+    },
+    "points": {
+      "items": {
+        "$ref": "#/$defs/LimitPoint"
+      },
+      "title": "Points",
+      "type": "array"
+    },
+    "lines": {
+      "items": {
+        "$ref": "#/$defs/AnalyticLine"
+      },
+      "title": "Lines",
+      "type": "array"
+    },
+    "bands": {
+      "items": {
+        "$ref": "#/$defs/Band"
+      },
+      "title": "Bands",
+      "type": "array"
+    },
+    "minimum": {
+      "$ref": "#/$defs/MinimumReport"
+    }
+  },
+  "required": [
+    "meta",
+    "geometry",
+    "x_axis",
+    "y_axis",
+    "points",
+    "lines",
+    "bands",
+    "minimum"
+  ],
+  "title": "UCurveFile",
+  "type": "object"
+}

@@ -1,0 +1,1143 @@
+{
+  "summaries": {
+    "PSI-10": {
+      "sentences": [
+        {
+          "text": "PSI-10 ACME/Flame Design was an International Space Station experiment in the Combustion Integrated Rack that studied soot-inception limits of normal and inverse spherical diffusion flames of gaseous fuels as functions of flow rate, Zst, inert diluent and pressure.",
+          "citation_ids": [
+            "psi://PSI-10",
+            "psi://PSI-10~2",
+            "psi://PSI-10~3",
+            "psi://PSI-10~4"
+          ]
+        },
+        {
+          "text": "Its record says the project could improve efficiency and reduce pollutant emissions in combustors on Earth, for example by contributing to new designs for future coal power plants.",
+          "citation_ids": [
+            "psi://PSI-10~5"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-10",
+          "title": "PSI-10 ACME/Flame Design",
+          "source_id": "psi10_api",
+          "locator": "api:PSI-10#objective;chars=0-382",
+          "cited_text": "Obtain soot-inception limits of quasi-steady normal and inverse spherical diffusion flames as functions of flow rate, Zst, amount of inert (N2 or CO2), and pressure for C2H4 and CH4 flames."
+        },
+        {
+          "id": "psi://PSI-10~2",
+          "title": "PSI-10 ACME/Flame Design",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-10",
+          "cited_text": "Flames of Gaseous Fuels"
+        },
+        {
+          "id": "psi://PSI-10~3",
+          "title": "PSI-10 ACME/Flame Design",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-10",
+          "cited_text": "Combustion Integrated Rack (CIR)"
+        },
+        {
+          "id": "psi://PSI-10~4",
+          "title": "PSI-10 ACME/Flame Design",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-10",
+          "cited_text": "International Space Station (ISS)"
+        },
+        {
+          "id": "psi://PSI-10~5",
+          "title": "PSI-10 ACME/Flame Design",
+          "source_id": "psi10_api",
+          "locator": "api:PSI-10#researchImpacts;chars=0-193",
+          "cited_text": "This project has the potential for improving efficiency and reducing pollutant emissions in terrestrial combustors. For example, it is contributing to novel designs of future coal power plants."
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-20": {
+      "sentences": [
+        {
+          "text": "PSI-20 ACME BRE was an ISS experiment that watched how CH4/N2 and C2H4/N2 gas mixtures burned in long-duration microgravity on porous circular burners 25 and 50 mm across, to find the burning conditions in still microgravity air in terms of material properties.",
+          "citation_ids": [
+            "psi://PSI-20",
+            "psi://PSI-20~2"
+          ]
+        },
+        {
+          "text": "Its record says it is for spacecraft fire safety, because it observed quasi-steady burning matching condensed-phase materials such as PMMA and Nylon in microgravity even without air flow.",
+          "citation_ids": [
+            "psi://PSI-20~3",
+            "psi://PSI-20~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-20",
+          "title": "PSI-20 ACME BRE",
+          "source_id": "psi20_api",
+          "locator": "api:PSI-20#objective;chars=0-325",
+          "cited_text": "The BRE flight program seeks to establish the burning conditions in a quiescent microgravity ambient in terms of material properties."
+        },
+        {
+          "id": "psi://PSI-20~2",
+          "title": "PSI-20 ACME BRE",
+          "source_id": "psi20_api",
+          "locator": "api:PSI-20#objective;chars=0-325",
+          "cited_text": "Observe burning behavior in long-duration microgravity for CH4/N2 and C2H4/N2mixtures on porous circular burners of 25 and 50 mm diameter."
+        },
+        {
+          "id": "psi://PSI-20~3",
+          "title": "PSI-20 ACME BRE",
+          "source_id": "psi20_api",
+          "locator": "api:PSI-20#researchImpacts;chars=0-312",
+          "cited_text": "BRE yielded important data relevant to spacecraft fire safety."
+        },
+        {
+          "id": "psi://PSI-20~4",
+          "title": "PSI-20 ACME BRE",
+          "source_id": "psi20_api",
+          "locator": "api:PSI-20#researchImpacts;chars=0-312",
+          "cited_text": "Quasi-steady burning corresponding to various condensed-phase materials (such as PMMA and Nylon) was observed in microgravity despite the absence of air flow"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-21": {
+      "sentences": [
+        {
+          "text": "PSI-21 ACME CLD Flame was flown on the International Space Station and studied weak coflow diffusion flames of methane and ethylene, measuring flame shape, lift-off heights, temperatures and extinction limits as velocity and fuel dilution varied.",
+          "citation_ids": [
+            "psi://PSI-21",
+            "psi://PSI-21~2"
+          ]
+        },
+        {
+          "text": "Its record says the work is meant to provide benchmark data for rigorously testing computational models, with the goal of better models that have improved soot sub-models for both dilute and sooting flames.",
+          "citation_ids": [
+            "psi://PSI-21~3",
+            "psi://PSI-21~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-21",
+          "title": "PSI-21 ACME CLD Flame",
+          "source_id": "psi21_api",
+          "locator": "api:PSI-21#objective;chars=0-400",
+          "cited_text": "Characterize the behavior of weak coflow diffusion flames of methane and ethylene, as a function of velocity and fuel dilution, through measurement of flame shape, lift-off heights, temperatures and extinction limits."
+        },
+        {
+          "id": "psi://PSI-21~2",
+          "title": "PSI-21 ACME CLD Flame",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-21",
+          "cited_text": "platform: International Space Station (ISS)"
+        },
+        {
+          "id": "psi://PSI-21~3",
+          "title": "PSI-21 ACME CLD Flame",
+          "source_id": "psi21_api",
+          "locator": "api:PSI-21#objective;chars=0-400",
+          "cited_text": "provide the experimental data needed to allow rigorous testing of computational models at the extremes of the fuel dilution spectrum"
+        },
+        {
+          "id": "psi://PSI-21~4",
+          "title": "PSI-21 ACME CLD Flame",
+          "source_id": "psi21_api",
+          "locator": "api:PSI-21#approach;chars=0-334",
+          "cited_text": "generation of improved computational models with improved soot sub-models that are effective for both dilute flames and sooting flames"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-22": {
+      "sentences": [
+        {
+          "text": "PSI-22 ACME E-FIELD Flames, run on the International Space Station, studied how electric fields affect gas-fueled laminar diffusion flames in microgravity, including the link between field voltage and chemi-ion current, how flames respond to field changes, soot formation, and stabilized near-limit lifted flames.",
+          "citation_ids": [
+            "psi://PSI-22",
+            "psi://PSI-22~2"
+          ]
+        },
+        {
+          "text": "Its record says the research is not being conducted to serve any space applications, though its findings could aid future space-based combustion devices, and using electric fields to control flames can reduce harmful pollutants in practical terrestrial combustion.",
+          "citation_ids": [
+            "psi://PSI-22~3",
+            "psi://PSI-22~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-22",
+          "title": "PSI-22 ACME E-FIELD Flames",
+          "source_id": "psi22_api",
+          "locator": "api:PSI-22#approach;chars=0-313",
+          "cited_text": "The E-FIELD flames experiment investigates how electric fields influence the behavior of laminar diffusion flames in microgravity."
+        },
+        {
+          "id": "psi://PSI-22~2",
+          "title": "PSI-22 ACME E-FIELD Flames",
+          "source_id": "psi22_api",
+          "locator": "api:PSI-22#objective;chars=0-275",
+          "cited_text": "better understand the relationship between electric field voltage and chemi-ion current, analyze the dynamic response of flames to electric field changes, evaluate soot formation, and characterize stabilized near-limit lifted flames"
+        },
+        {
+          "id": "psi://PSI-22~3",
+          "title": "PSI-22 ACME E-FIELD Flames",
+          "source_id": "psi22_api",
+          "locator": "api:PSI-22#researchImpacts;chars=0-353",
+          "cited_text": "The E-FIELD Flames research is not being conducted to serve any space applications, but it is possible that its findings could aid the development of future space-based combustion devices (e.g., for solid waste processing)."
+        },
+        {
+          "id": "psi://PSI-22~4",
+          "title": "PSI-22 ACME E-FIELD Flames",
+          "source_id": "psi22_api",
+          "locator": "api:PSI-22#researchImpacts;chars=0-353",
+          "cited_text": "The use of electric fields to control flames can reduce the production of harmful pollutants in practical terrestrial combustion."
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-23": {
+      "sentences": [
+        {
+          "text": "According to its PSI record, PSI-23 ACME s-Flame studied spherical diffusion flames on the ISS: gaseous fuel and diluent mixtures were issued through a spherical porous burner and ignited to obtain a nominally spherical, one-dimensional stabilized flame.",
+          "citation_ids": [
+            "psi://PSI-23"
+          ]
+        },
+        {
+          "text": "The record says the experiments were meant to be compared with detailed computer simulations to assess transport properties and chemical kinetics, and that understanding diffusion flames matters for the power, efficiency, pollutant emissions and reliability of combustion engines and devices.",
+          "citation_ids": [
+            "psi://PSI-23~2",
+            "psi://PSI-23~3"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-23",
+          "title": "PSI-23 ACME s-Flame",
+          "source_id": "psi23_api",
+          "locator": "api:PSI-23#approach;chars=0-251",
+          "cited_text": "mixtures of various gaseous fuels and diluents will be issued into an oxidizing environment through a spherical porous burner and ignited to obtain, nominally, a spherical, one-dimensional stabilized flame"
+        },
+        {
+          "id": "psi://PSI-23~2",
+          "title": "PSI-23 ACME s-Flame",
+          "source_id": "psi23_api",
+          "locator": "api:PSI-23#objective;chars=0-271",
+          "cited_text": "to compare with detailed computational simulation to assess transport properties and detailed chemical kinetics (including chemiluminescence)"
+        },
+        {
+          "id": "psi://PSI-23~3",
+          "title": "PSI-23 ACME s-Flame",
+          "source_id": "psi23_api",
+          "locator": "api:PSI-23#researchImpacts;chars=0-349",
+          "cited_text": "understanding the underlying dynamics and chemistry of diffusion flames is important in improving performance in terms of power, efficiency, pollutant emissions, and reliability"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-25": {
+      "sentences": [
+        {
+          "text": "PSI-25 BASS-II (Burning and Suppression of Solids - II) studied ignition, flame growth, flame spread and extinction limits of solid fuels burning in low-velocity forced flows in microgravity aboard the International Space Station.",
+          "citation_ids": [
+            "psi://PSI-25",
+            "psi://PSI-25~2"
+          ]
+        },
+        {
+          "text": "Its record says the results feed the combustion computer models used to design fire detection and suppression systems, with a main goal of better spacecraft fire safety.",
+          "citation_ids": [
+            "psi://PSI-25~3",
+            "psi://PSI-25~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-25",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi25_api",
+          "locator": "api:PSI-25#objective;chars=0-321",
+          "cited_text": "Study the ignition, flame growth, flame spread, and extinction limits for solid fuels burning in low-velocity forced flows in microgravity."
+        },
+        {
+          "id": "psi://PSI-25~2",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi25_api",
+          "locator": "api:PSI-25#approach;chars=0-304",
+          "cited_text": "microgravity combustion tests were performed aboard the International Space Station"
+        },
+        {
+          "id": "psi://PSI-25~3",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi25_api",
+          "locator": "api:PSI-25#objective;chars=0-321",
+          "cited_text": "BASS-II results contribute to the combustion computational models used in the design of fire detection and suppression systems in microgravity and on Earth."
+        },
+        {
+          "id": "psi://PSI-25~4",
+          "title": "PSI-25 BASS-II",
+          "source_id": "psi25_api",
+          "locator": "api:PSI-25#researchImpacts;chars=0-306",
+          "cited_text": "A primary goal of BASS-II is improved spacecraft fire safety"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-26": {
+      "sentences": [
+        {
+          "text": "PSI-26, Burning and Suppression of Solids (BASS), burned solid fuel samples, including cotton-fiberglass fabric, Nomex and Ultem, aboard the International Space Station inside the Microgravity Science Glovebox to test whether materials in microgravity with adequate ventilation burn as well as or better than in normal gravity.",
+          "citation_ids": [
+            "psi://PSI-26",
+            "psi://PSI-26~2",
+            "psi://PSI-26~3"
+          ]
+        },
+        {
+          "text": "Its record says the goal is to begin to bridge the gap between the normal-gravity NASA-STD-6001 Test 1 method, ground-based microgravity tests and actual material flammability in microgravity, because current spacecraft materials selection relies on 1-g behavior.",
+          "citation_ids": [
+            "psi://PSI-26~4",
+            "psi://PSI-26~5"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-26",
+          "title": "PSI-26 BASS",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-26",
+          "cited_text": "fuel_phase: solid"
+        },
+        {
+          "id": "psi://PSI-26~2",
+          "title": "PSI-26 BASS",
+          "source_id": "psi26_api",
+          "locator": "api:PSI-26#approach;chars=0-357",
+          "cited_text": "The experiment was conducted aboard the International Space Station (ISS) inside the Microgravity Glove Box (MSG)."
+        },
+        {
+          "id": "psi://PSI-26~3",
+          "title": "PSI-26 BASS",
+          "source_id": "psi26_api",
+          "locator": "api:PSI-26#hypothesis;chars=0-400",
+          "cited_text": "BASS experiments were based on the hypothesis that materials in microgravity, with adequate ventilation, burn as well if not better than the same material in normal gravity"
+        },
+        {
+          "id": "psi://PSI-26~4",
+          "title": "PSI-26 BASS",
+          "source_id": "psi26_api",
+          "locator": "api:PSI-26#objective;chars=0-328",
+          "cited_text": "Begin to bridge the gap between the normal gravity NASA-STD-6001 Test#1 method, ground-based microgravity tests, and actual material flammability in microgravity."
+        },
+        {
+          "id": "psi://PSI-26~5",
+          "title": "PSI-26 BASS",
+          "source_id": "psi26_api",
+          "locator": "api:PSI-26#researchImpacts;chars=0-282",
+          "cited_text": "(NASA–STD–6001 Test 1) that segregates material based on 1-g behavior without consideration of low gravity effects"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-39": {
+      "sentences": [
+        {
+          "text": "The PSI-39 Cool Flames Investigation (CFI) burned fuel droplets to examine how n-dodecane and n-dodecane/iso-dodecane mixtures burn at pressures from 0.25 atm to 5 atm, along with the effect of helium dilution on cool flame behavior.",
+          "citation_ids": [
+            "psi://PSI-39",
+            "psi://PSI-39~2"
+          ]
+        },
+        {
+          "text": "Its record says a basic understanding of cool flames matters for understanding how practical fuels and fuel additives ignite, and for developing new fuels and designing advanced engines such as HCCI engines.",
+          "citation_ids": [
+            "psi://PSI-39~3"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-39",
+          "title": "PSI-39 CFI",
+          "source_id": "psi39_api",
+          "locator": "api:PSI-39#objective;chars=0-311",
+          "cited_text": "Examine the combustion behavior of n-dodecane and mixtures of n-dodecane/iso-dodecane at pressures ranging from 0.25 atm to 5 atm. 2) Analyze the effects of helium dilution on cool flame behavior."
+        },
+        {
+          "id": "psi://PSI-39~2",
+          "title": "PSI-39 CFI",
+          "source_id": "psi39_api",
+          "locator": "api:PSI-39#approach;chars=0-289",
+          "cited_text": "facilitates the controlled combustion of fuel droplets"
+        },
+        {
+          "id": "psi://PSI-39~3",
+          "title": "PSI-39 CFI",
+          "source_id": "psi39_api",
+          "locator": "api:PSI-39#researchImpacts;chars=0-321",
+          "cited_text": "A basic understanding of cool flames is important for understanding ignition phenomena of practical fuels and fuel additives. Cool flames play a key role in the development and selection of new fuels and the design of advanced engines such as clean, high-efficiency Homogeneous Charge Compression Ignition (HCCI) engines."
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-47": {
+      "sentences": [
+        {
+          "text": "PSI-47 DAFT / DAFT-2 tested on the ISS whether a TSI P-Trak particle counter, which works by condensing isopropanol around aerosol particles and counting them with a laser, could operate in microgravity, using Arizona Road Dust aerosol.",
+          "citation_ids": [
+            "psi://PSI-47",
+            "psi://PSI-47~2"
+          ]
+        },
+        {
+          "text": "Its record says the goal was to reduce risk for the Smoke Aerosol Measurement Experiment (SAME) and to support new fire and smoke detection systems for the ISS and future spacecraft.",
+          "citation_ids": [
+            "psi://PSI-47~3",
+            "psi://PSI-47~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-47",
+          "title": "PSI-47 DAFT / DAFT-2",
+          "source_id": "psi47_api",
+          "locator": "api:PSI-47#hypothesis;chars=0-228",
+          "cited_text": "The TSI P-Trak operates by condensing isopropanol around aerosol particulates that are subsequently laser counted. It was hypothesized that the P-Trak would not work in microgravity due to two potential failure modes that exist."
+        },
+        {
+          "id": "psi://PSI-47~2",
+          "title": "PSI-47 DAFT / DAFT-2",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-47",
+          "cited_text": "Arizona Road Dust (ARD Fine) in combination with ISS GN2 to create an aerosol for measurement purposes."
+        },
+        {
+          "id": "psi://PSI-47~3",
+          "title": "PSI-47 DAFT / DAFT-2",
+          "source_id": "psi47_api",
+          "locator": "api:PSI-47#objective;chars=0-104",
+          "cited_text": "The focus of DAFT / DAFT-2 was to mitigate the risk for the Smoke Aerosol Measurement Experiment (SAME)."
+        },
+        {
+          "id": "psi://PSI-47~4",
+          "title": "PSI-47 DAFT / DAFT-2",
+          "source_id": "psi47_api",
+          "locator": "api:PSI-47#researchImpacts;chars=0-283",
+          "cited_text": "This research will impact the development of novel fire and smoke detection systems for the International Space Station and future spacecrafts."
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-60": {
+      "sentences": [
+        {
+          "text": "PSI-60 combined computational and experimental methods to derive temperature distributions and soot volume fractions from the Smoke Point in Coflow Experiment (SPICE) data in PSI, using color-ratio pyrometry on raw camera images and detailed soot modeling.",
+          "citation_ids": [
+            "psi://PSI-60",
+            "psi://PSI-60~2"
+          ]
+        },
+        {
+          "text": "Its record says the work is meant to improve understanding of soot formation, flame structure and radiative transport in microgravity and normal gravity, and to support safer fire detection, fire suppression and cleaner combustion technologies for long-duration missions.",
+          "citation_ids": [
+            "psi://PSI-60~3",
+            "psi://PSI-60~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-60",
+          "title": "PSI-60 Computational and Experimental Analysis of SPICE Data Sets",
+          "source_id": "psi60_api",
+          "locator": "api:PSI-60#objective;chars=157-383",
+          "cited_text": "integrate computational and experimental methods to derive temperature distributions and soot volume fractions from the Smoke Point in Coflow Experiment (SPICE) data available in PSI"
+        },
+        {
+          "id": "psi://PSI-60~2",
+          "title": "PSI-60 Computational and Experimental Analysis of SPICE Data Sets",
+          "source_id": "psi60_api",
+          "locator": "api:PSI-60#approach;chars=0-325",
+          "cited_text": "analyzed using color-ratio pyrometry to extract soot temperature fields"
+        },
+        {
+          "id": "psi://PSI-60~3",
+          "title": "PSI-60 Computational and Experimental Analysis of SPICE Data Sets",
+          "source_id": "psi60_api",
+          "locator": "api:PSI-60#researchImpacts;chars=0-380",
+          "cited_text": "This study sought to enhance understanding of soot formation, flame structure, and radiative transport under microgravity and normal gravity"
+        },
+        {
+          "id": "psi://PSI-60~4",
+          "title": "PSI-60 Computational and Experimental Analysis of SPICE Data Sets",
+          "source_id": "psi60_api",
+          "locator": "api:PSI-60#researchImpacts;chars=0-380",
+          "cited_text": "the results support safer fire detection, suppression, and cleaner combustion technologies critical for long-duration missions"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-62": {
+      "sentences": [
+        {
+          "text": "PSI-62 aimed to develop and validate new flamelet generated manifold (FGM) modeling techniques for concurrent flame spread in microgravity, combining high-resolution computational modeling with experimental validation.",
+          "citation_ids": [
+            "psi://PSI-62",
+            "psi://PSI-62~2"
+          ]
+        },
+        {
+          "text": "Its record says the work provides predictive tools for screening new materials' flammability limits, which can lead to the design of safer spacecraft.",
+          "citation_ids": [
+            "psi://PSI-62~3"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-62",
+          "title": "PSI-62 Concurrent Flame Spread Modeling using Flamelet Generated Manifolds in Microgravity with Comparison to BASS Experiments using Two-Color Tomography",
+          "source_id": "psi62_api",
+          "locator": "api:PSI-62#objective;chars=0-380",
+          "cited_text": "The objective of this research was to develop and validate new flamelet generated manifold (FGM) modeling techniques for concurrent flame spread in microgravity."
+        },
+        {
+          "id": "psi://PSI-62~2",
+          "title": "PSI-62 Concurrent Flame Spread Modeling using Flamelet Generated Manifolds in Microgravity with Comparison to BASS Experiments using Two-Color Tomography",
+          "source_id": "psi62_api",
+          "locator": "api:PSI-62#approach;chars=0-315",
+          "cited_text": "The approach combined high-resolution computational modeling with experimental validation to study concurrent flame spread in microgravity."
+        },
+        {
+          "id": "psi://PSI-62~3",
+          "title": "PSI-62 Concurrent Flame Spread Modeling using Flamelet Generated Manifolds in Microgravity with Comparison to BASS Experiments using Two-Color Tomography",
+          "source_id": "psi62_api",
+          "locator": "api:PSI-62#researchImpacts;chars=0-360",
+          "cited_text": "This research provides predictive tools for screening new materials’ flammability limits, which can lead to the design of safer spacecrafts."
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-68": {
+      "sentences": [
+        {
+          "text": "PSI-68 FLEX-2 (Flame Extinguishment Experiment - 2) studied how liquid fuel droplets burn aboard the International Space Station, testing pure fuels and bi-component mixtures over a range of initial conditions.",
+          "citation_ids": [
+            "psi://PSI-68",
+            "psi://PSI-68~2"
+          ]
+        },
+        {
+          "text": "Its record says the goal is to extend FLEX-1 results to fuels and conditions that mimic real combustors and to provide benchmark data for validating numerical simulations and building new theoretical models, with the stated aim of more efficient and cleaner combustion technologies.",
+          "citation_ids": [
+            "psi://PSI-68~3",
+            "psi://PSI-68~4",
+            "psi://PSI-68~5"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-68",
+          "title": "PSI-68 FLEX-2",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-68",
+          "cited_text": "Flame Extinguishment Experiment - 2"
+        },
+        {
+          "id": "psi://PSI-68~2",
+          "title": "PSI-68 FLEX-2",
+          "source_id": "psi68_api",
+          "locator": "api:PSI-68#objective;chars=0-365",
+          "cited_text": "provide benchmark experimental data on bi-component droplet combustion over a wide range of initial conditions"
+        },
+        {
+          "id": "psi://PSI-68~3",
+          "title": "PSI-68 FLEX-2",
+          "source_id": "psi68_api",
+          "locator": "api:PSI-68#objective;chars=0-365",
+          "cited_text": "extend the results of FLEX-1 to fuels and environmental conditions that mimic real combustor conditions"
+        },
+        {
+          "id": "psi://PSI-68~4",
+          "title": "PSI-68 FLEX-2",
+          "source_id": "psi68_api",
+          "locator": "api:PSI-68#objective;chars=0-365",
+          "cited_text": "in order to validate numerical simulations and to develop new theoretical models"
+        },
+        {
+          "id": "psi://PSI-68~5",
+          "title": "PSI-68 FLEX-2",
+          "source_id": "psi68_api",
+          "locator": "api:PSI-68#researchImpacts;chars=0-400",
+          "cited_text": "can lead to more efficient and cleaner combustion technologies"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-69": {
+      "sentences": [
+        {
+          "text": "PSI-69 FLEX (Flame Extinguishment Experiment) ignited relatively large liquid fuel droplets on the International Space Station and watched how they burned, with the main goal of finding the Limiting Oxygen Index as a function of ambient pressure and how a suppressant changes it.",
+          "citation_ids": [
+            "psi://PSI-69"
+          ]
+        },
+        {
+          "text": "Its record says it is for mapping liquid fuel flammability limits in microgravity, measuring how well gaseous suppressants such as CO2, He and SF6 work, and building predictive models, with the stated aim of improving fire safety for future space missions.",
+          "citation_ids": [
+            "psi://PSI-69~2",
+            "psi://PSI-69~3"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-69",
+          "title": "PSI-69 FLEX",
+          "source_id": "psi69_api",
+          "locator": "api:PSI-69#approach;chars=0-373",
+          "cited_text": "The FLEX experiments involve igniting and observing the burning behavior of relatively large droplets. A primary objective of the experiments is to determine the Limiting Oxygen Index (LOI) as a function of ambient pressure and determine how the presence of a suppressant influences the LOI"
+        },
+        {
+          "id": "psi://PSI-69~2",
+          "title": "PSI-69 FLEX",
+          "source_id": "psi69_api",
+          "locator": "api:PSI-69#objective;chars=0-322",
+          "cited_text": "aims to map the flammability limits of liquid fuels in microgravity environments, measure the effectiveness of various gaseous fire suppressants such as CO2, He, and SF6, and develop reliable predictive models for combustion limits under reduced gravity conditions"
+        },
+        {
+          "id": "psi://PSI-69~3",
+          "title": "PSI-69 FLEX",
+          "source_id": "psi69_api",
+          "locator": "api:PSI-69#researchImpacts;chars=0-361",
+          "cited_text": "the mission directly contributes to improved fire safety protocols for future space missions"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-98": {
+      "sentences": [
+        {
+          "text": "PSI-98 SAFFIRE-I burned Sibal, a composite fabric of cotton on a fiberglass substrate, aboard the Cygnus resupply vehicle after it left the ISS, to determine how rapidly a large-scale fire grows in low gravity and to compare low-g flammability limits with those from NASA's normal-gravity material flammability screening test.",
+          "citation_ids": [
+            "psi://PSI-98",
+            "psi://PSI-98~2"
+          ]
+        },
+        {
+          "text": "Its record says the experiment provides a new way to study a realistic fire on an exploration vehicle, a fire-safety question it frames as risky because terrestrial fires and fire standards carry significant uncertainty when used to design spacecraft fire safety systems.",
+          "citation_ids": [
+            "psi://PSI-98~3",
+            "psi://PSI-98~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-98",
+          "title": "PSI-98 SAFFIRE-I",
+          "source_id": "psi98_api",
+          "locator": "api:PSI-98#approach;chars=0-277",
+          "cited_text": "The sample material for Saffire-I is a composite fabric called Sibal consisting of cotton on a fiberglass substrate"
+        },
+        {
+          "id": "psi://PSI-98~2",
+          "title": "PSI-98 SAFFIRE-I",
+          "source_id": "psi98_api",
+          "locator": "api:PSI-98#objective;chars=0-251",
+          "cited_text": "determine how rapidly a large scale fire grows in low-gravity and (2) investigate the low-g flammability limits compared to those obtained in NASA’s normal gravity material flammability screening test"
+        },
+        {
+          "id": "psi://PSI-98~3",
+          "title": "PSI-98 SAFFIRE-I",
+          "source_id": "psi98_api",
+          "locator": "api:PSI-98#researchImpacts;chars=0-323",
+          "cited_text": "The Saffire-I experiment provides a new way to study a realistic fire on an exploration vehicle"
+        },
+        {
+          "id": "psi://PSI-98~4",
+          "title": "PSI-98 SAFFIRE-I",
+          "source_id": "psi98_api",
+          "locator": "api:PSI-98#hypothesis;chars=0-293",
+          "cited_text": "the use of terrestrial fires and fire standards to design spacecraft fire safety systems presents an inherent risk to the vehicle because of the significant level of uncertainty"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-99": {
+      "sentences": [
+        {
+          "text": "SAFFIRE-II was flown on the Cygnus resupply vehicle after it left the ISS, and it burned samples including SIBAL, silicone, structure PMMA, flat PMMA and PMMA with Nomex, with its recorded O2 range (21.5 to 22.1 %) spanning the PSI table cells.",
+          "citation_ids": [
+            "psi://PSI-99",
+            "psi://PSI-99~2",
+            "psi://PSI-99~3"
+          ]
+        },
+        {
+          "text": "According to its record, it aims to find out how fast a large fire grows in low gravity and to compare low-g flammability limits with those from NASA's normal-gravity material screening test, giving a new way to study a realistic fire on an exploration vehicle.",
+          "citation_ids": [
+            "psi://PSI-99~4",
+            "psi://PSI-99~5"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-99",
+          "title": "PSI-99 SAFFIRE-II",
+          "source_id": "psi99_api",
+          "locator": "api:PSI-99#approach;chars=0-382",
+          "cited_text": "The Saffire-II experiment was performed on the Orbital Science’s Cygnus resupply vehicle after it deberthed from the ISS."
+        },
+        {
+          "id": "psi://PSI-99~2",
+          "title": "PSI-99 SAFFIRE-II",
+          "source_id": "psi99_api",
+          "locator": "api:PSI-99#approach;chars=0-382",
+          "cited_text": "the Saffire-II investigation added more samples including SIBAL, silicone, structure PMMA, flat PMMA, and PMMA with Nomex"
+        },
+        {
+          "id": "psi://PSI-99~3",
+          "title": "PSI-99 SAFFIRE-II",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-99",
+          "cited_text": "21.5 to 22.1 %"
+        },
+        {
+          "id": "psi://PSI-99~4",
+          "title": "PSI-99 SAFFIRE-II",
+          "source_id": "psi99_api",
+          "locator": "api:PSI-99#objective;chars=0-236",
+          "cited_text": "The objectives of SAFFIRE-II are to determine how rapidly a large scale fire grows in low-gravity and to investigate the low-g flammability limits compared to those obtained in NASA’s normal gravity material flammability screening test."
+        },
+        {
+          "id": "psi://PSI-99~5",
+          "title": "PSI-99 SAFFIRE-II",
+          "source_id": "psi99_api",
+          "locator": "api:PSI-99#researchImpacts;chars=0-324",
+          "cited_text": "The Saffire-II experiment provides a new way to study a realistic fire on an exploration vehicle"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-100": {
+      "sentences": [
+        {
+          "text": "PSI-100 SAFFIRE-III burned SIBAL fabric on the Cygnus resupply vehicle after it left the ISS, at a flow velocity of 30 cm/s, to determine how fast a large-scale fire grows in low gravity.",
+          "citation_ids": [
+            "psi://PSI-100",
+            "psi://PSI-100~2",
+            "psi://PSI-100~3"
+          ]
+        },
+        {
+          "text": "Its record says it is for comparing low-g flammability limits with those from NASA's normal-gravity material screening test, because using terrestrial fire standards to design spacecraft fire safety systems carries risk from significant uncertainty.",
+          "citation_ids": [
+            "psi://PSI-100~4",
+            "psi://PSI-100~5"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-100",
+          "title": "PSI-100 SAFFIRE-III",
+          "source_id": "psi100_api",
+          "locator": "api:PSI-100#approach;chars=0-349",
+          "cited_text": "The Saffire-III experiments were performed on the Orbital Science’s Cygnus resupply vehicle after it deberthed from the ISS."
+        },
+        {
+          "id": "psi://PSI-100~2",
+          "title": "PSI-100 SAFFIRE-III",
+          "source_id": "psi100_api",
+          "locator": "api:PSI-100#approach;chars=0-349",
+          "cited_text": "the experiments were conducted at a flow velocity of 30 cm/s"
+        },
+        {
+          "id": "psi://PSI-100~3",
+          "title": "PSI-100 SAFFIRE-III",
+          "source_id": "psi100_api",
+          "locator": "api:PSI-100#objective;chars=0-251",
+          "cited_text": "determine how rapidly a large scale fire grows in low-gravity"
+        },
+        {
+          "id": "psi://PSI-100~4",
+          "title": "PSI-100 SAFFIRE-III",
+          "source_id": "psi100_api",
+          "locator": "api:PSI-100#objective;chars=0-251",
+          "cited_text": "investigate the low-g flammability limits compared to those obtained in NASA’s normal gravity material flammability screening test"
+        },
+        {
+          "id": "psi://PSI-100~5",
+          "title": "PSI-100 SAFFIRE-III",
+          "source_id": "psi100_api",
+          "locator": "api:PSI-100#hypothesis;chars=0-293",
+          "cited_text": "the use of terrestrial fires and fire standards to design spacecraft fire safety systems presents an inherent risk to the vehicle because of the significant level of uncertainty"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-101": {
+      "sentences": [
+        {
+          "text": "The record says the results, together with those from the original SAME, could lead to technology for an advanced fire detector for future spacecraft on long-duration missions.",
+          "citation_ids": [
+            "psi://PSI-101~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-101~4",
+          "title": "PSI-101 SAME-R",
+          "source_id": "psi101_api",
+          "locator": "api:PSI-101#researchImpacts;chars=0-205",
+          "cited_text": "the results from SAME-R can lead to technology for an advanced fire detector for future spacecraft that will be used for long duration missions."
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-102": {
+      "sentences": [
+        {
+          "text": "PSI-102 SAME, the Smoke and Aerosol Measurement Experiment, set out to measure how large liquid smoke particles grow in low gravity and to relate the droplet size distribution to how the smoke was generated and transported.",
+          "citation_ids": [
+            "psi://PSI-102",
+            "psi://PSI-102~2"
+          ]
+        },
+        {
+          "text": "Its record says the work is meant to support an advanced fire detector for future long-duration spacecraft, by giving quantitative data on how sensitive existing detectors are to smoke produced in reduced gravity.",
+          "citation_ids": [
+            "psi://PSI-102~3"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-102",
+          "title": "PSI-102 SAME",
+          "source_id": "psi_api",
+          "locator": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-102",
+          "cited_text": "Smoke and Aerosol Measurement Experiment"
+        },
+        {
+          "id": "psi://PSI-102~2",
+          "title": "PSI-102 SAME",
+          "source_id": "psi102_api",
+          "locator": "api:PSI-102#objective;chars=0-246",
+          "cited_text": "One of the major goals of this investigation was to quantify the sizes that the liquid smoke particulate achieves in low gravity and to relate the droplet size distribution to the smoke generation and smoke transport conditions in the experiment."
+        },
+        {
+          "id": "psi://PSI-102~3",
+          "title": "PSI-102 SAME",
+          "source_id": "psi102_api",
+          "locator": "api:PSI-102#researchImpacts;chars=0-336",
+          "cited_text": "The SAME experiment will provide technology for an advanced fire detector for future spacecraft that will be used for long duration missions. SAME will provide quantitative data on the sensitivity of these detectors to reduced gravity smokes"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-106": {
+      "sentences": [
+        {
+          "text": "PSI-106 SLICE (Structure and Liftoff In Combustion Experiment) studied the structure and stability of laminar diffusion flames in microgravity on the ISS, using exchangeable burner tubes in a fan-driven flow duct with fuels such as methane, ethylene and nitrogen-diluted mixtures under controlled coflow air.",
+          "citation_ids": [
+            "psi://PSI-106",
+            "psi://PSI-106~2"
+          ]
+        },
+        {
+          "text": "Its record says the findings are meant to improve numerical flame models, help design lower-emission combustion systems by understanding soot formation, give insights into flame stability to improve fire safety, and inform cleaner, more efficient engines and industrial burners.",
+          "citation_ids": [
+            "psi://PSI-106~3",
+            "psi://PSI-106~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-106",
+          "title": "PSI-106 SLICE",
+          "source_id": "psi106_api",
+          "locator": "api:PSI-106#objective;chars=0-332",
+          "cited_text": "The objective of this investigation is to better understand the structure and stability of laminar diffusion flames in microgravity."
+        },
+        {
+          "id": "psi://PSI-106~2",
+          "title": "PSI-106 SLICE",
+          "source_id": "psi106_api",
+          "locator": "api:PSI-106#approach;chars=0-320",
+          "cited_text": "This setup used several fuels such as methane, ethylene, and nitrogen-diluted mixtures."
+        },
+        {
+          "id": "psi://PSI-106~3",
+          "title": "PSI-106 SLICE",
+          "source_id": "psi106_api",
+          "locator": "api:PSI-106#researchImpacts;chars=0-366",
+          "cited_text": "Improved numerical models for flame behavior lead to more efficient combustion technologies on Earth."
+        },
+        {
+          "id": "psi://PSI-106~4",
+          "title": "PSI-106 SLICE",
+          "source_id": "psi106_api",
+          "locator": "api:PSI-106#researchImpacts;chars=0-366",
+          "cited_text": "Insights into flame stability and behavior to enhance fire safety. 4. Findings will inform the development of cleaner, more efficient engines and industrial burners."
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-107": {
+      "sentences": [
+        {
+          "text": "PSI-107 SPICE (Smoke Point In Co-flow Experiment) studied the laminar smoke-point properties of non-buoyant gas jet diffusion flames under different co-flow conditions in microgravity aboard the ISS, using methane, ethylene, propane, propylene and propylene mixtures.",
+          "citation_ids": [
+            "psi://PSI-107",
+            "psi://PSI-107~2"
+          ]
+        },
+        {
+          "text": "Its record says the work is meant to improve understanding of how soot forms, help design safer spacecraft environments, and refine computational models that predict how flames behave without buoyancy.",
+          "citation_ids": [
+            "psi://PSI-107~3",
+            "psi://PSI-107~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-107",
+          "title": "PSI-107 SPICE",
+          "source_id": "psi107_api",
+          "locator": "api:PSI-107#objective;chars=0-370",
+          "cited_text": "Identify the laminar smoke-point properties of non-buoyant jet diffusion flames under various co-flow conditions in microgravity."
+        },
+        {
+          "id": "psi://PSI-107~2",
+          "title": "PSI-107 SPICE",
+          "source_id": "psi107_api",
+          "locator": "api:PSI-107#approach;chars=0-248",
+          "cited_text": "Fuels tested included methane, ethylene, propane, propylene, and propylene mixtures."
+        },
+        {
+          "id": "psi://PSI-107~3",
+          "title": "PSI-107 SPICE",
+          "source_id": "psi107_api",
+          "locator": "api:PSI-107#researchImpacts;chars=0-368",
+          "cited_text": "Will improve our understanding of soot formation mechanisms and help design safer spacecraft environments."
+        },
+        {
+          "id": "psi://PSI-107~4",
+          "title": "PSI-107 SPICE",
+          "source_id": "psi107_api",
+          "locator": "api:PSI-107#researchImpacts;chars=0-368",
+          "cited_text": "Will contribute to refining our computational models for predicting flame behaviors under non-buoyant conditions."
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-115": {
+      "sentences": [
+        {
+          "text": "PSI-115 used numerical simulation to study how gravity affects pyrolysis smoke growth, simulating dibutyl-phthalate (DBP) particle formation and growth in Earth gravity and microgravity in a geometry similar to the SAME experiments.",
+          "citation_ids": [
+            "psi://PSI-115",
+            "psi://PSI-115~2"
+          ]
+        },
+        {
+          "text": "Its record says the work is meant to quantify how microgravity smoke differs from Earth gravity smoke and why, and that such smoke models could lead to better smoke detection devices.",
+          "citation_ids": [
+            "psi://PSI-115~3",
+            "psi://PSI-115~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-115",
+          "title": "PSI-115 Utilization of the Smoke Aerosol Measurement Experiment Data for Advanced Modeling and Simulation of Smoke Generation in Micro-Gravity",
+          "source_id": "psi115_api",
+          "locator": "api:PSI-115#objective;chars=0-340",
+          "cited_text": "use numerical simulation to explore the influence of gravity on pyrolysis smoke growth from a fundamental perspective"
+        },
+        {
+          "id": "psi://PSI-115~2",
+          "title": "PSI-115 Utilization of the Smoke Aerosol Measurement Experiment Data for Advanced Modeling and Simulation of Smoke Generation in Micro-Gravity",
+          "source_id": "psi115_api",
+          "locator": "api:PSI-115#approach;chars=0-339",
+          "cited_text": "The formation and growth of dibutyl-phthalate (DBP) particles in Earth gravity and microgravity environments was simulated."
+        },
+        {
+          "id": "psi://PSI-115~3",
+          "title": "PSI-115 Utilization of the Smoke Aerosol Measurement Experiment Data for Advanced Modeling and Simulation of Smoke Generation in Micro-Gravity",
+          "source_id": "psi115_api",
+          "locator": "api:PSI-115#objective;chars=0-340",
+          "cited_text": "quantify the differences between microgravity and Earth gravity smoke, and to identify the fluid dynamic mechanisms that cause the differences"
+        },
+        {
+          "id": "psi://PSI-115~4",
+          "title": "PSI-115 Utilization of the Smoke Aerosol Measurement Experiment Data for Advanced Modeling and Simulation of Smoke Generation in Micro-Gravity",
+          "source_id": "psi115_api",
+          "locator": "api:PSI-115#researchImpacts;chars=0-294",
+          "cited_text": "This would directly lead to better smoke detection devices"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-117": {
+      "sentences": [
+        {
+          "text": "PSI-117 was a ground investigation that used flight data from NASA's Flame Extinguishment Experiment (FLEX) and a 3-D OpenFOAM CFD model to study how outside thermal and convective disturbances affected n-alkane droplet cool flames in microgravity.",
+          "citation_ids": [
+            "psi://PSI-117",
+            "psi://PSI-117~2"
+          ]
+        },
+        {
+          "text": "Its record says the work is for improving spacecraft fire-safety modeling of cool-flame and extinction behavior in microgravity, and on Earth for advancing low-temperature combustion understanding relevant to engine knock, efficiency and emissions.",
+          "citation_ids": [
+            "psi://PSI-117~3",
+            "psi://PSI-117~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-117",
+          "title": "PSI-117 Effect of External Thermo-Convective Perturbation on Cool Flame Dynamics: A Multidimensional Multi-Physics CFD Analysis",
+          "source_id": "psi117_api",
+          "locator": "api:PSI-117#objective;chars=0-395",
+          "cited_text": "The objective of this ground investigation was to use flight data obtained from PSI through NASA’s Flame Extinguishment Experiment (FLEX) to quantify how externally imposed thermal and convective perturbations regulated the dynamics and ultimate fate of already established droplet cool flames"
+        },
+        {
+          "id": "psi://PSI-117~2",
+          "title": "PSI-117 Effect of External Thermo-Convective Perturbation on Cool Flame Dynamics: A Multidimensional Multi-Physics CFD Analysis",
+          "source_id": "psi117_api",
+          "locator": "api:PSI-117#approach;chars=0-228",
+          "cited_text": "OpenFOAM was used to develop a 3-D CFD model of n-alkane droplet cool flames in microgravity"
+        },
+        {
+          "id": "psi://PSI-117~3",
+          "title": "PSI-117 Effect of External Thermo-Convective Perturbation on Cool Flame Dynamics: A Multidimensional Multi-Physics CFD Analysis",
+          "source_id": "psi117_api",
+          "locator": "api:PSI-117#researchImpacts;chars=0-378",
+          "cited_text": "Space Benefits: Potential to improve spacecraft fire-safety modeling by resolving cool-flame/extinction behavior in microgravity"
+        },
+        {
+          "id": "psi://PSI-117~4",
+          "title": "PSI-117 Effect of External Thermo-Convective Perturbation on Cool Flame Dynamics: A Multidimensional Multi-Physics CFD Analysis",
+          "source_id": "psi117_api",
+          "locator": "api:PSI-117#researchImpacts;chars=0-378",
+          "cited_text": "Earth Benefits: Advances low-temperature combustion understanding relevant to engine knock, efficiency, and emissions"
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-142": {
+      "sentences": [
+        {
+          "text": "PSI-142 used FLEX experimental data from PSI to run new simulations and ground-based experiments with ozone-sensitized counterflow flames, with the aim of building a new diagram of the flammability limits of diffusional cool flames affected by radiation, diffusion and convection.",
+          "citation_ids": [
+            "psi://PSI-142"
+          ]
+        },
+        {
+          "text": "Its record says it was meant to find what conditions make hot flames transfer to cool flames, and that understanding the warm diffusion flame matters for highly turbulent flows and for microgravity, where residence times can be long.",
+          "citation_ids": [
+            "psi://PSI-142~2",
+            "psi://PSI-142~3"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-142",
+          "title": "PSI-142 Quantitative Studies of Cool Flame Transitions at Radiation / Stretch Extinction Using Counterflow Flames",
+          "source_id": "psi142_api",
+          "locator": "api:PSI-142#objective;chars=0-398",
+          "cited_text": "By using the Flame Extinguishment (FLEX) experimental data from the Physical Sciences Informatics (PSI) system of combustion science, the purpose of this grant was to conduct new simulations and ground-based experiments using ozone-sensitized counterflow flames to: 1) Develop a new diagram of the flammability limits of diffusional cool flames affected by radiation, diffusion, and convection."
+        },
+        {
+          "id": "psi://PSI-142~2",
+          "title": "PSI-142 Quantitative Studies of Cool Flame Transitions at Radiation / Stretch Extinction Using Counterflow Flames",
+          "source_id": "psi142_api",
+          "locator": "api:PSI-142#hypothesis;chars=0-232",
+          "cited_text": "what conditions causes the hot flames transfer to cool flames"
+        },
+        {
+          "id": "psi://PSI-142~3",
+          "title": "PSI-142 Quantitative Studies of Cool Flame Transitions at Radiation / Stretch Extinction Using Counterflow Flames",
+          "source_id": "psi142_api",
+          "locator": "api:PSI-142#researchImpacts;chars=0-376",
+          "cited_text": "Obtaining a fundamental understanding of the warm diffusion flame is particularly relevant to combustion in highly turbulent flow fields and in microgravity environments, owing to the possibility of long residence times."
+        }
+      ],
+      "model": "claude-opus-5-5"
+    },
+    "PSI-159": {
+      "sentences": [
+        {
+          "text": "According to its PSI record, PSI-159 ACME CFI-G ran spherical diffusion flame tests aboard the International Space Station, aiming to find the conditions under which cool diffusion flames occur for propane, n-butane and n-pentane, in both normal and inverse flames.",
+          "citation_ids": [
+            "psi://PSI-159",
+            "psi://PSI-159~2"
+          ]
+        },
+        {
+          "text": "The record says the work is meant to improve understanding of cool flame kinetics, and it links this to the possibility of engines reaching up to 60% thermal efficiency through ultra-lean combustion.",
+          "citation_ids": [
+            "psi://PSI-159~3",
+            "psi://PSI-159~4"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": "psi://PSI-159",
+          "title": "PSI-159 ACME CFI-G",
+          "source_id": "psi159_api",
+          "locator": "api:PSI-159#approach;chars=0-312",
+          "cited_text": "Perform spherical diffusion flame tests aboard the International Space Station."
+        },
+        {
+          "id": "psi://PSI-159~2",
+          "title": "PSI-159 ACME CFI-G",
+          "source_id": "psi159_api",
+          "locator": "api:PSI-159#objective;chars=0-322",
+          "cited_text": "Determine the conditions for which cool diffusion flames occur for propane, n-butane, and n-pentane; normal and inverse flames"
+        },
+        {
+          "id": "psi://PSI-159~3",
+          "title": "PSI-159 ACME CFI-G",
+          "source_id": "psi159_api",
+          "locator": "api:PSI-159#hypothesis;chars=0-394",
+          "cited_text": "contributing to an improved understanding of cool flame kinetics"
+        },
+        {
+          "id": "psi://PSI-159~4",
+          "title": "PSI-159 ACME CFI-G",
+          "source_id": "psi159_api",
+          "locator": "api:PSI-159#researchImpacts;chars=0-349",
+          "cited_text": "These efficiencies may increase to 60% if future engines can take advantage of ultra-lean combustion."
+        }
+      ],
+      "model": "claude-opus-5-5"
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "schema_name": "accuracy_report",
+    "schema_version": "0.1.0",
+    "placeholder": false,
+    "placeholder_reason": null,
+    "generated_by": "pipeline.run@0.1.0-wave1",
+    "generated_at": "2026-11-14T23:12:18+00:00",
+    "adapter": "bass2",
+    "dataset_status": "candidate contribution pending expert review",
+    "config": {
+      "r0_cm": 0.318,
+      "g0_cm_s2": 981.0,
+      "k_candidates": [
+        1.44,
+        0.82
+      ],
+      "u_b_min_cm_s": 17.0,
+      "u_b_max_cm_s": 35.0,
+      "u_b_marks_cm_s": [
+        17.0,
+        20.0,
+        35.0
+      ],
+      "g_presets": [
+        {
+          "id": "one_g",
+          "label": "1 g (buoyant)",
+          "g": 1.0,
+          "flow": "buoyant"
+        },
+        {
+          "id": "mars",
+          "label": "Mars 0.38 g (buoyant)",
+          "g": 0.38,
+          "flow": "buoyant"
+        },
+        {
+          "id": "moon",
+          "label": "Lunar 0.16 g (buoyant)",
+          "g": 0.16,
+          "flow": "buoyant"
+        },
+        {
+          "id": "ug_quiescent",
+          "label": "µg, quiescent",
+          "g": 0.0,
+          "flow": "quiescent"
+        },
+        {
+          "id": "ug_forced_flow",
+          "label": "µg, forced flow",
+          "g": 0.0,
+          "flow": "forced_flow"
+        }
+      ],
+      "eq61": [
+        6.0,
+        -0.5,
+        0.0167,
+        13.4
+      ],
+      "hero_adapter": "bass2",
+      "gold_seed": 20261114,
+      "gold_threshold": 0.8,
+      "llm_model": "claude-opus-5-5",
+      "mission_presets": [
+        {
+          "id": "iss",
+          "label": "ISS cabin (µg, forced flow)",
+          "o2_pct": 21.0,
+          "pressure_psia": 14.7,
+          "g": 0.0,
+          "status": "assumed",
+          "source": "assumed: Earth sea-level air (the challenge text gives 14.7 psi as Earth sea-level pressure)",
+          "note": "Earth sea-level air used until an ISS atmosphere source is quoted. Forced flow = cabin ventilation on; quiescent µg (ventilation off) is not scored separately",
+          "microgravity_flow": "forced_flow",
+          "po2_psia_derived": 3.087
+        },
+        {
+          "id": "lunar",
+          "label": "Lunar habitat (0.16 g)",
+          "o2_pct": 34.0,
+          "pressure_psia": 8.2,
+          "g": 0.16,
+          "status": "sourced",
+          "source": "NTRS 20150021491 (EAWG)",
+          "note": "",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.788
+        },
+        {
+          "id": "lunar_alt",
+          "label": "Lunar alternate atmosphere (0.16 g)",
+          "o2_pct": 28.5,
+          "pressure_psia": 9.6,
+          "g": 0.16,
+          "status": "sourced",
+          "source": "ICES-2026-324",
+          "note": "",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.736
+        },
+        {
+          "id": "rover",
+          "label": "Pressurized rover (0.16 g)",
+          "o2_pct": 34.0,
+          "pressure_psia": 8.2,
+          "g": 0.16,
+          "status": "assumed",
+          "source": "Same as lunar preset. Challenge text: Moon base and rovers 'likely 30% or greater ... 10.2 psi or less'",
+          "note": "No rover-specific atmosphere source opened",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.788
+        },
+        {
+          "id": "mars",
+          "label": "Mars habitat (assumed)",
+          "o2_pct": 34.0,
+          "pressure_psia": 8.2,
+          "g": 0.38,
+          "status": "assumed",
+          "source": "No source: the challenge gives no Mars habitat atmosphere; lunar values reused",
+          "note": "",
+          "microgravity_flow": null,
+          "po2_psia_derived": 2.788
+        }
+      ],
+      "u_b_marks": [
+        {
+          "value_cm_s": 17.0,
+          "label": "17: rod-tip stretch equivalent (ICES-2017-370)",
+          "origin": "M17"
+        },
+        {
+          "value_cm_s": 20.0,
+          "label": "20: Hirano",
+          "origin": "H74"
+        },
+        {
+          "value_cm_s": 35.0,
+          "label": "35: Takahashi via ICES-2025-392",
+          "origin": "I25"
+        }
+      ],
+      "k_variants": [
+        {
+          "k": 0.82,
+          "basis": "a_priori_density_ratio",
+          "independent": true,
+          "label": "K = 0.82, derived by this project from Olson & T'ien 2000 Table 1 (density ratio). K is not fitted on BASS-II, but the line it shifts (Eq. 6.1 intercept, 80 1/s alignment) is, so this variant is only partly independent",
+          "source": "Derived by this project from Olson & T'ien 2000 Table 1 (density ratio): K = a sqrt(R/g) = 16.2 sqrt(2.5/980) = 0.82 (R = 2.5 cm row); all Table 1 rows give K = 0.80 to 0.84. Not printed in any source."
+        },
+        {
+          "k": 1.44,
+          "basis": "calibrated_on_ug_boundary",
+          "independent": false,
+          "label": "K calibrated on this µg boundary; not independent",
+          "source": "ICES-2017-370 Eq. 5 and p.7: a_b = 80 1/s, 17 cm/s, K = 1.44"
+        }
+      ],
+      "pipeline_version": "0.1.0-wave1",
+      "schema_version": "0.1.0"
+    },
+    "inputs_sha256": {}
+  },
+  "label": "candidate contribution pending expert review",
+  "gold_sha256": "df9b979f4037397c831711910a83092ae8607fe6d60c96eb178d79a05e2e7d15",
+  "sample_seed": 20261114,
+  "sample_ids": [
+    "O4",
+    "O8b",
+    "O10",
+    "O12",
+    "O22",
+    "P16",
+    "P22b",
+    "B16",
+    "T15",
+    "F3",
+    "B10",
+    "B7",
+    "B21",
+    "F4",
+    "P9",
+    "P14",
+    "P3b",
+    "M18",
+    "M1",
+    "M10",
+    "M3",
+    "O13b",
+    "O17",
+    "O1",
+    "O8a",
+    "O20",
+    "T22",
+    "T3",
+    "T13",
+    "T11"
+  ],
+  "pipeline_version": "0.1.0-wave1",
+  "n_runs": 30,
+  "n_scored": 110,
+  "micro_accuracy": 0.9090909090909091,
+  "n": 110,
+  "blind_accuracy": 0.9,
+  "adjudicated_accuracy": 0.9090909090909091,
+  "wilson_ci_low": 0.8407019514690314,
+  "wilson_ci_high": 0.9498702119580463,
+  "blind_correct": 99,
+  "adjudicated_correct": 100,
+  "blind_wilson_ci_low": 0.8297634281701123,
+  "blind_wilson_ci_high": 0.9432404649585859,
+  "per_field": {
+    "outcome": {
+      "correct": 27,
+      "total": 30
+    },
+    "extinction_o2_pct": {
+      "correct": 23,
+      "total": 26
+    },
+    "o2_start_pct": {
+      "correct": 30,
+      "total": 30
+    },
+    "fan_setting_raw": {
+      "correct": 19,
+      "total": 24
+    }
+  },
+  "outcome_accuracy": {
+    "correct": 27,
+    "total": 30
+  },
+  "olson_micro": 0.8461538461538461,
+  "random20": 0.92,
+  "purposive10": 0.8571428571428571,
+  "baseline": {
+    "rules_only": 0.8,
+    "rules_plus_llm": 0.9
+  },
+  "coverage": 0.7364341085271318,
+  "join": {
+    "joined": 126,
+    "unmatched": [
+      "O20",
+      "O21",
+      "O22"
+    ],
+    "key_conflicts": 0
+  },
+  "gate": {
+    "threshold": 0.8,
+    "passed": true,
+    "evaluated_at": "2026-11-15T05:12+06:00",
+    "by": "pipeline.gold.score (blind labels)",
+    "join_ok": true
+  }
+}

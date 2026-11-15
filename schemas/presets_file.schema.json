@@ -1,0 +1,329 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-schema-version": "0.1.0",
+  "$defs": {
+    "AnswerOk": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "answer",
+          "title": "Kind",
+          "type": "string"
+        },
+        "question": {
+          "title": "Question",
+          "type": "string"
+        },
+        "sentences": {
+          "items": {
+            "$ref": "#/$defs/CitedSentence"
+          },
+          "minItems": 1,
+          "title": "Sentences",
+          "type": "array"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "minItems": 1,
+          "title": "Citations",
+          "type": "array"
+        },
+        "model": {
+          "title": "Model",
+          "type": "string"
+        },
+        "cached": {
+          "title": "Cached",
+          "type": "boolean"
+        },
+        "receipt_digest": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Receipt Digest"
+        },
+        "not_in_sources": {
+          "description": "Parts of the question the sources do not answer; the UI shows each with the exact refusal string.",
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 3,
+          "title": "Not In Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "kind",
+        "question",
+        "sentences",
+        "citations",
+        "model",
+        "cached",
+        "receipt_digest",
+        "not_in_sources"
+      ],
+      "title": "AnswerOk",
+      "type": "object"
+    },
+    "AnswerRefusal": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "refusal",
+          "title": "Kind",
+          "type": "string"
+        },
+        "question": {
+          "title": "Question",
+          "type": "string"
+        },
+        "text": {
+          "const": "Not in the PSI dataset or indexed NASA reports.",
+          "title": "Text",
+          "type": "string"
+        },
+        "reason_code": {
+          "enum": [
+            "out_of_scope",
+            "ungrounded",
+            "guardrail",
+            "not_implemented",
+            "api_error"
+          ],
+          "title": "Reason Code",
+          "type": "string"
+        },
+        "cached": {
+          "title": "Cached",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "question",
+        "text",
+        "reason_code",
+        "cached"
+      ],
+      "title": "AnswerRefusal",
+      "type": "object"
+    },
+    "Citation": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "description": "Stable receipt id, e.g. psi25://run/O8b, tm20210011385://appA/p118/O8b, script://ranker/lunar",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "locator": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Locator"
+        },
+        "cited_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cited Text"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "source_id",
+        "locator",
+        "cited_text"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "CitedSentence": {
+      "additionalProperties": false,
+      "description": "One sentence of AI-written text. Uncited sentences do not exist in this contract.",
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "citation_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Citation Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "citation_ids"
+      ],
+      "title": "CitedSentence",
+      "type": "object"
+    },
+    "InterpreterAnswer": {
+      "description": "Either every sentence cited, or exactly: 'Not in the PSI dataset or indexed NASA reports.'",
+      "discriminator": {
+        "mapping": {
+          "answer": "#/$defs/AnswerOk",
+          "refusal": "#/$defs/AnswerRefusal"
+        },
+        "propertyName": "kind"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/AnswerOk"
+        },
+        {
+          "$ref": "#/$defs/AnswerRefusal"
+        }
+      ],
+      "title": "InterpreterAnswer"
+    },
+    "Meta": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_name": {
+          "title": "Schema Name",
+          "type": "string"
+        },
+        "schema_version": {
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "placeholder": {
+          "title": "Placeholder",
+          "type": "boolean"
+        },
+        "placeholder_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Placeholder Reason"
+        },
+        "generated_by": {
+          "title": "Generated By",
+          "type": "string"
+        },
+        "generated_at": {
+          "title": "Generated At",
+          "type": "string"
+        },
+        "adapter": {
+          "anyOf": [
+            {
+              "enum": [
+                "bass2",
+                "flex"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Adapter"
+        },
+        "dataset_status": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dataset Status"
+        },
+        "config": {
+          "additionalProperties": true,
+          "title": "Config",
+          "type": "object"
+        },
+        "inputs_sha256": {
+          "additionalProperties": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "title": "Inputs Sha256",
+          "type": "object"
+        }
+      },
+      "required": [
+        "schema_name",
+        "schema_version",
+        "placeholder",
+        "placeholder_reason",
+        "generated_by",
+        "generated_at",
+        "adapter",
+        "dataset_status",
+        "config",
+        "inputs_sha256"
+      ],
+      "title": "Meta",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "$ref": "#/$defs/Meta"
+    },
+    "answers": {
+      "items": {
+        "$ref": "#/$defs/InterpreterAnswer"
+      },
+      "title": "Answers",
+      "type": "array"
+    }
+  },
+  "required": [
+    "meta",
+    "answers"
+  ],
+  "title": "PresetAnswersFile",
+  "type": "object"
+}

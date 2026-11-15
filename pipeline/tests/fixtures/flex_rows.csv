@@ -1,0 +1,7 @@
+FLEX Test #,FLEX Identifier,Test Date,Test GMT,Fuel,Ambient pressure; mmHg,O initial ambient composition; mole fraction,N initial ambient composition; mole fraction,CO initial ambient composition; mole fraction,He initial ambient composition; mole fraction,Droplet initial diameter; mm,Visible flame extinction diameter; mm,Burning rate; mm,Burn time; s,Test end
+1,20CAL08,3/5/2009,17:22:03,Methanol,757.7,0.21,0.79,0,0,1.69,0.89,0.52,4.3,Disruption
+2,20CAL10,3/5/2009,19:20:06,Methanol,762,0.21,0.79,0,0,1.86,0.94,0.6,5,Extinction
+3,20CAL12,3/5/2009,21:17:46,Methanol,764.2,0.21,0.79,0,0,1.61,0.92,0.58,3.2,Extinction
+70,193F001,3/23/2010,7:25:43,Heptane,761,0.15,0.84,0,0,4.67,4.6,0.41,1.6,Extinction
+73,193F001,3/23/2010,7:25:43,Heptane,761,0.15,0.84,0,0,4.64,4.58,0.56,1.5,Extinction
+114,C11M201,9/6/2010,19:14:22,Methanol,0,0.2,0.45,0.35,0,3.23,1.68,0.42,18.9,Extinction

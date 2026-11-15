@@ -1,0 +1,528 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-schema-version": "0.1.0",
+  "$defs": {
+    "Axis": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "formula": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Formula"
+        },
+        "scale_default": {
+          "default": "linear",
+          "enum": [
+            "linear",
+            "log"
+          ],
+          "title": "Scale Default",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "unit",
+        "formula",
+        "scale_default"
+      ],
+      "title": "Axis",
+      "type": "object"
+    },
+    "CompensationFactorRoute": {
+      "additionalProperties": false,
+      "description": "Panel B, route 1 (ICES-2025-392): compensation factor = one-tailed 95 percent confidence interval slope x U_b.\nThe U_b slider drives ONLY this route. Its target is a 1 g -> lunar O2 shift for the paper's 5.2 cm by 14.0 cm\nsamples at 8.2 psia, not a rod minimum. Curve values are this project's arithmetic; Table 2 prints only U_b = 35.",
+      "properties": {
+        "route_id": {
+          "const": "compensation_factor",
+          "title": "Route Id",
+          "type": "string"
+        },
+        "material": {
+          "title": "Material",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "equation": {
+          "title": "Equation",
+          "type": "string"
+        },
+        "equation_source": {
+          "title": "Equation Source",
+          "type": "string"
+        },
+        "target_condition": {
+          "const": "1g→lunar ΔO2, 5.2 cm by 14.0 cm samples, 8.2 psia, one-tailed 95 percent confidence interval",
+          "title": "Target Condition",
+          "type": "string"
+        },
+        "input": {
+          "$ref": "#/$defs/Axis"
+        },
+        "input_range": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Input Range",
+          "type": "array"
+        },
+        "input_marks": {
+          "items": {
+            "$ref": "#/$defs/InputMark"
+          },
+          "minItems": 1,
+          "title": "Input Marks",
+          "type": "array"
+        },
+        "sweep_note": {
+          "const": "Literature-value sweep across published buoyant velocities, not a physical range.",
+          "title": "Sweep Note",
+          "type": "string"
+        },
+        "output": {
+          "$ref": "#/$defs/Axis"
+        },
+        "variants": {
+          "items": {
+            "$ref": "#/$defs/RouteVariant"
+          },
+          "title": "Variants",
+          "type": "array"
+        },
+        "reproduced_by": {
+          "description": "Module/script that reproduces every number, e.g. pipeline.sensitivity.routes",
+          "title": "Reproduced By",
+          "type": "string"
+        },
+        "caption": {
+          "const": "Sensitivity of NASA's published methods to an undetermined input. Not a prediction.",
+          "default": "Sensitivity of NASA's published methods to an undetermined input. Not a prediction.",
+          "title": "Caption",
+          "type": "string"
+        }
+      },
+      "required": [
+        "route_id",
+        "material",
+        "label",
+        "equation",
+        "equation_source",
+        "target_condition",
+        "input",
+        "input_range",
+        "input_marks",
+        "sweep_note",
+        "output",
+        "variants",
+        "reproduced_by",
+        "caption"
+      ],
+      "title": "CompensationFactorRoute",
+      "type": "object"
+    },
+    "CurvePoint": {
+      "additionalProperties": false,
+      "properties": {
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ],
+      "title": "CurvePoint",
+      "type": "object"
+    },
+    "InputMark": {
+      "additionalProperties": false,
+      "description": "A slider mark labelled by where the value comes from (config.U_B_MARKS).",
+      "properties": {
+        "value": {
+          "title": "Value",
+          "type": "number"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "origin": {
+          "description": "Source key: M17 | H74 | I25",
+          "title": "Origin",
+          "type": "string"
+        }
+      },
+      "required": [
+        "value",
+        "label",
+        "origin"
+      ],
+      "title": "InputMark",
+      "type": "object"
+    },
+    "KVariant": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "basis": {
+                "const": "calibrated_on_ug_boundary"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "independent": {
+                "const": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "independent": {
+                "const": false
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "independence_label": {
+                "const": "K calibrated on this µg boundary; not independent"
+              }
+            }
+          }
+        }
+      ],
+      "description": "One discrete buoyant-stretch constant K for the zero-stretch route. A K fitted on the same µg boundary\ncannot test it: calibrated_on_ug_boundary => independent = false + the fixed label. basis 'a_priori_density_ratio'\nmeans \"not fitted on this boundary\"; the K = 0.82 value is derived by this project, never published.",
+      "properties": {
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "k": {
+          "exclusiveMinimum": 0,
+          "title": "K",
+          "type": "number"
+        },
+        "basis": {
+          "enum": [
+            "a_priori_density_ratio",
+            "calibrated_on_ug_boundary"
+          ],
+          "title": "Basis",
+          "type": "string"
+        },
+        "independent": {
+          "title": "Independent",
+          "type": "boolean"
+        },
+        "independence_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Exactly 'K calibrated on this µg boundary; not independent' when not independent",
+          "title": "Independence Label"
+        },
+        "parameters": {
+          "items": {
+            "$ref": "#/$defs/Parameter"
+          },
+          "title": "Parameters",
+          "type": "array"
+        },
+        "estimate_o2_pct": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Route output for this K (vol% O2)",
+          "title": "Estimate O2 Pct"
+        }
+      },
+      "required": [
+        "label",
+        "k",
+        "basis",
+        "independent",
+        "independence_label",
+        "parameters",
+        "estimate_o2_pct"
+      ],
+      "title": "KVariant",
+      "type": "object"
+    },
+    "Parameter": {
+      "additionalProperties": false,
+      "description": "A named route input/output. `method` separates what the cited source PRINTS ('printed': `quote` is verbatim and\nrequired) from what this project COMPUTES ('derived': `transform` gives the formula and inputs, required). A derived\nnumber is never attributed to a paper's table (CLAIMS_LEDGER 'Corrections from PC-0').",
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "number"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        },
+        "quote": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quote"
+        },
+        "method": {
+          "enum": [
+            "printed",
+            "derived"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "transform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required when method = 'derived': formula with its inputs",
+          "title": "Transform"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Caveats, conflicts between sources (each side quoted)",
+          "title": "Note"
+        }
+      },
+      "required": [
+        "name",
+        "value",
+        "unit",
+        "source",
+        "quote",
+        "method",
+        "transform",
+        "note"
+      ],
+      "title": "Parameter",
+      "type": "object"
+    },
+    "RouteVariant": {
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "parameters": {
+          "items": {
+            "$ref": "#/$defs/Parameter"
+          },
+          "title": "Parameters",
+          "type": "array"
+        },
+        "points": {
+          "items": {
+            "$ref": "#/$defs/CurvePoint"
+          },
+          "title": "Points",
+          "type": "array"
+        }
+      },
+      "required": [
+        "label",
+        "parameters",
+        "points"
+      ],
+      "title": "RouteVariant",
+      "type": "object"
+    },
+    "ZeroStretchRoute": {
+      "additionalProperties": false,
+      "description": "Panel B, route 2 (ICES-2017-370 / Marcum 2016 + TM Eq. 6.1): extrapolate the implied 1 g line to zero\nstretch to estimate the µg PMMA rod minimum near 1 atm. Driven by discrete K variants. It has no slider\ninput by construction (no `input` / `input_range` fields; extra keys are rejected).",
+      "properties": {
+        "route_id": {
+          "const": "zero_stretch_extrapolation",
+          "title": "Route Id",
+          "type": "string"
+        },
+        "material": {
+          "title": "Material",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "equation": {
+          "title": "Equation",
+          "type": "string"
+        },
+        "equation_source": {
+          "title": "Equation Source",
+          "type": "string"
+        },
+        "target_condition": {
+          "const": "µg PMMA rod minimum, ~1 atm",
+          "title": "Target Condition",
+          "type": "string"
+        },
+        "line_basis": {
+          "const": "Built from TM Eq. 6.1 (NASA/TM-20210011385), not from digitized 1 g data.",
+          "title": "Line Basis",
+          "type": "string"
+        },
+        "slider_driven": {
+          "const": false,
+          "default": false,
+          "title": "Slider Driven",
+          "type": "boolean"
+        },
+        "output": {
+          "$ref": "#/$defs/Axis"
+        },
+        "k_variants": {
+          "items": {
+            "$ref": "#/$defs/KVariant"
+          },
+          "minItems": 1,
+          "title": "K Variants",
+          "type": "array"
+        },
+        "line_points": {
+          "description": "Implied 1 g line from TM Eq. 6.1 (analytic)",
+          "items": {
+            "$ref": "#/$defs/CurvePoint"
+          },
+          "title": "Line Points",
+          "type": "array"
+        },
+        "observed": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Parameter"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Published observed µg minimum it is compared with, quoted"
+        },
+        "reproduced_by": {
+          "title": "Reproduced By",
+          "type": "string"
+        },
+        "caption": {
+          "const": "Sensitivity of NASA's published methods to an undetermined input. Not a prediction.",
+          "default": "Sensitivity of NASA's published methods to an undetermined input. Not a prediction.",
+          "title": "Caption",
+          "type": "string"
+        }
+      },
+      "required": [
+        "route_id",
+        "material",
+        "label",
+        "equation",
+        "equation_source",
+        "target_condition",
+        "line_basis",
+        "slider_driven",
+        "output",
+        "k_variants",
+        "line_points",
+        "observed",
+        "reproduced_by",
+        "caption"
+      ],
+      "title": "ZeroStretchRoute",
+      "type": "object"
+    }
+  },
+  "description": "Panel B. One of NASA's two published 1g->low-g routes. Separate inputs, separate target conditions; never merged.",
+  "discriminator": {
+    "mapping": {
+      "compensation_factor": "#/$defs/CompensationFactorRoute",
+      "zero_stretch_extrapolation": "#/$defs/ZeroStretchRoute"
+    },
+    "propertyName": "route_id"
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/CompensationFactorRoute"
+    },
+    {
+      "$ref": "#/$defs/ZeroStretchRoute"
+    }
+  ],
+  "title": "SensitivityRoute"
+}
