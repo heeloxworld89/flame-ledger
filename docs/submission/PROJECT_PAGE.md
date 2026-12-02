@@ -8,7 +8,7 @@ Text for the Space Apps project form, one section per field, in the form's order
 
 **Flame Ledger: Space fire evidence, ranked for Moon-base air**
 
-Team **OXIEDO** (Dhaka): Rokib Al Dhin Raadh (team owner) and Tanha Mahazabin.
+Team **OXIEDO** (Dhaka): Rokib Al Dhin Raadh.
 
 ---
 

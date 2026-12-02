@@ -4,7 +4,7 @@
 
 **Live:** https://flame-freefall-psi.vercel.app · **Code:** https://github.com/heeloxworld89/flame-ledger · **30-second film:** https://flame-freefall-psi.vercel.app/?tour=demo (desktop, 1240 px or wider)
 
-NASA Space Apps Challenge 2026, "Flame in Freefall". Team **OXIEDO** (Dhaka): Rokib Al Dhin Raadh (team owner) and Tanha Mahazabin.
+NASA Space Apps Challenge 2026, "Flame in Freefall". Team **OXIEDO** (Dhaka): Rokib Al Dhin Raadh.
 Independent student project; not affiliated with or endorsed by NASA.
 
 A Moon base will likely breathe 30% or more oxygen, and PSI holds no partial-gravity combustion data yet. Flame Ledger

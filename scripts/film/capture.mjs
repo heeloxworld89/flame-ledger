@@ -54,7 +54,7 @@ sh(["-framerate", String(FPS), "-i", FR + "%05d.jpg", "-i", BUILD + "voice.wav",
   "-map", "0:v", "-map", "[a]", "-t", dur, "-vf", "scale=out_range=tv,format=yuv420p", "-color_range", "tv", "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-pix_fmt", "yuv420p", "-r", String(FPS),
   "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-movflags", "+faststart",
   // SI acknowledgement in the file metadata (Space Apps submission guide: SI audio must be acknowledged in text and metadata)
-  "-metadata", "title=Flame Ledger: Space fire evidence, ranked for Moon-base air", "-metadata", "artist=Team OXIEDO (Rokib Al Dhin Raadh, Tanha Mahazabin)",
+  "-metadata", "title=Flame Ledger: Space fire evidence, ranked for Moon-base air", "-metadata", "artist=Team OXIEDO (Rokib Al Dhin Raadh)",
   "-metadata", "comment=Narration voice: AI-generated (ElevenLabs). Recorded from the live site https://flame-freefall-psi.vercel.app playing itself. Independent student project; not affiliated with or endorsed by NASA.",
   OUT + "flame-ledger-30s.mp4"]);
 const probe = execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration:stream=codec_name,width,height,pix_fmt,r_frame_rate", "-of", "json", OUT + "flame-ledger-30s.mp4"]).toString();

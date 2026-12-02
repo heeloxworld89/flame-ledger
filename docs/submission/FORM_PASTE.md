@@ -126,7 +126,7 @@ HONEST LIMITS
 - The Interpreter knows only its indexed sources: the 24 cards, the BASS-II records, and passages from four NASA papers plus PSI records. A fifth paper (Olson & T'ien) is cited in Panel B but isn't indexed, because its scanned text is unreadable.
 - Not a basis for operational decisions. It does not support ventilation, detector or suppression decisions, or material approval.
 
-Team OXIEDO (Dhaka): Rokib Al Dhin Raadh (team owner) and Tanha Mahazabin.
+Team OXIEDO (Dhaka): Rokib Al Dhin Raadh.
 
 ----------
 ## Use of Super Intelligence (SI)
